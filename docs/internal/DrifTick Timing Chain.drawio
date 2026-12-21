@@ -1,0 +1,113 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Timing Chain" id="driftick-timing-chain">
+    <mxGraphModel dx="1294" dy="829" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1290" pageHeight="732" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vcxo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;10 MHz VCXO&lt;/b&gt;" vertex="1">
+          <mxGeometry height="62" width="170" x="54" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="synth" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;CDCE913 PLL&lt;/b&gt;&lt;div&gt;100 MHz VCO (×10)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="85" width="190" x="340" y="87" as="geometry" />
+        </mxCell>
+        <mxCell id="psi" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;STM32 HSE / PSI ×4&lt;/b&gt;&lt;div&gt;100 MHz MCU / timer kernel&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="218" x="650" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="external-timers" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;STM32 external-clock timers&lt;/b&gt;&lt;div&gt;10 MHz cycle counting&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="218" x="650" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="reference" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;10 MHz reference BNC&lt;/b&gt;&lt;div&gt;Output buffer&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="170" x="54" y="97" as="geometry" />
+        </mxCell>
+        <mxCell id="rmii" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;RMII reference&lt;/b&gt;&lt;div&gt;STM32 MAC and PHY&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="218" x="650" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="sample" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;Configurable sampling clock&lt;/b&gt;&lt;div&gt;100 kHz /100 - 10 kHz /1,000&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="220" x="1020" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="local-pps" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;Local 1 PPS&lt;/b&gt;" vertex="1">
+          <mxGeometry height="62" width="220" x="1020" y="367" as="geometry" />
+        </mxCell>
+        <mxCell id="compare" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;PPS phase comparison&lt;/b&gt;&lt;div&gt;STM32 capture + PI control&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="218" x="650" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="gnss" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;GNSS 1 PPS&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="218" x="650" y="626" as="geometry" />
+        </mxCell>
+        <mxCell id="dac" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=14;strokeColor=#666666;strokeWidth=1;fontFamily=Arial;fontSize=14;fontColor=#262626;fillColor=#F5F5F5;spacing=6;" value="&lt;b&gt;DAC + voltage conditioning&lt;/b&gt;" vertex="1">
+          <mxGeometry height="66" width="208" x="331" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="ref" edge="1" parent="1" source="vcxo" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=0.3882352941;exitY=0;exitPerimeter=0;entryX=0.3882352941;entryY=1;entryPerimeter=0;" target="reference" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pll-input" edge="1" parent="1" source="vcxo" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=1;exitY=0.2580645161;exitPerimeter=0;entryX=0;entryY=0.4941176471;entryPerimeter=0;" target="synth" value="10 MHz via level shifter">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="270" y="266" />
+              <mxPoint x="270" y="129" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rmii-div" edge="1" parent="1" source="synth" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=1;exitY=0.7411764706;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="rmii" value="Y2/Y3 - ÷2 - 50 MHz">
+          <mxGeometry relative="1" x="0.28" as="geometry">
+            <mxPoint x="-8" y="-9" as="offset" />
+            <Array as="points">
+              <mxPoint x="555" y="150" />
+              <mxPoint x="555" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hse-div" edge="1" parent="1" source="synth" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=1;exitY=0.2588235294;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="psi" value="Y1 - ÷4 - 25 MHz">
+          <mxGeometry relative="1" x="0.28" as="geometry">
+            <mxPoint y="-9" as="offset" />
+            <Array as="points">
+              <mxPoint x="555" y="109" />
+              <mxPoint x="555" y="87" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sample-div" edge="1" parent="1" source="external-timers" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="sample" value="/N">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pps-div" edge="1" parent="1" source="external-timers" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="local-pps" value="/10,000,000">
+          <mxGeometry relative="1" x="0.4" as="geometry">
+            <mxPoint y="-9" as="offset" />
+            <Array as="points">
+              <mxPoint x="759" y="398" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="local-capture" edge="1" parent="1" source="local-pps" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=0.5;exitY=1;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="compare" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1130" y="539" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gnss-capture" edge="1" parent="1" source="gnss" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;" target="compare" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dac-code" edge="1" parent="1" source="compare" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="dac" value="DAC code">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vcxo-control" edge="1" parent="1" source="dac" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;" target="vcxo" value="Vc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="139" y="539" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="external-clock-input" edge="1" parent="1" source="vcxo" style="edgeStyle=none;rounded=0;html=1;strokeColor=#666666;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#333333;labelBackgroundColor=#FFFFFF;endArrow=blockThin;endSize=7;endFill=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="external-timers" value="10 MHz to timer ETRs">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

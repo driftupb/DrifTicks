@@ -1,0 +1,416 @@
+# DrifTicks — design checkpoint
+
+20 December 2026
+
+*All the ticks, none of the drift.*
+
+We started out looking for a cheap GNSS-disciplined 10 MHz reference and ended up working out most of the timing architecture for DrifTicks. This is a checkpoint before we start drawing the schematic, so we have somewhere to return to when we need to remember why we picked a particular part or ruled another one out.
+
+We've settled, provisionally, on the four main components. The DAC, analog control circuit, clock distribution, Ethernet PHY and power tree are still to be worked out. The [README](README.md) is the shorter introduction to what we're trying to build.
+
+## 1. What we're trying to build
+
+DrifTicks started with a timing problem in our lab at DRIFT. We needed a way to make several acquisition nodes sample at the same known instant, and we wanted to know what that instant was in absolute Unix time.
+
+Our original setup is for vibration sensing (usually at 10 kS/s). An SRS DS345 signal generator drives a DynElec shaker through a TIRA BAA 120 power amplifier. The DAQ nodes we're planning to build will use MCP33131D ADCs with THS4551 analog front ends. We're keeping the timing board separate from the DAQ hardware so we can reuse it elsewhere.
+
+What we'd like to end up with:
+
+- Sample simultaneously at multiple nodes, with the sampling instant known relative to absolute Unix time to within 0.1 ms (100 µs) while timing is valid.
+- Distribute a common, configurable hardware sampling clock over cables up to approximately 2 m, initially targeting 100 kHz. We're aiming for 10 ns of relative sampling skew as a stretch target.
+- Provide a GNSS-disciplined 10 MHz reference that can also drive the DS345 external timebase input.
+- Generate a local 1 PPS and support a hardware trigger for starting or stopping experiments.
+- Transmit absolute time, the identity of the corresponding hardware timing edge, and timing validity over Ethernet.
+- Keep generating clocks during temporary GNSS loss, and report when absolute timing is no longer within the specified uncertainty.
+- Keep the timing board compact, with a target cost below €50. Use SMD components and fit as many suitable right-angle BNC outputs as we can along an approximately 100 mm board edge, subject to connector spacing and the driver circuit.
+
+There are really two different timing problems here. We want to know when a sample was taken to within 100 µs relative to UTC/Unix time, and we want the ADCs to take their samples as close to one another as possible. If the master clock is a little early, all the nodes can still sample together; they just won't be doing it at quite the time we think they are. Conversely, a good absolute timestamp doesn't necessarily mean all the ADCs sampled at the same instant.
+
+We could probably have used NTP-style clock synchronization over Ethernet and let the nodes time their own samples with hardware timers. That might have met the original timestamp requirement, but we'd still be dealing with independent sampling clocks, especially on nodes which aren't on the network. By distributing the clock instead, we get a common, observable sampling edge and, while we're at it, a 10 MHz laboratory reference we can use for other experiments.
+
+## 2. What the board looks like so far
+
+```text
+ GNSS antenna
+      │
+ u-blox MAX-M10M-20B
+      ├── GNSS 1 PPS ─────► STM32 hardware input capture
+      └── UART time/status ► STM32 epoch and validity
+
+                   ┌──────────────────────────────────────────┐
+                   │ STM32C593RET6                            │
+                   │ PPS capture / PI control / Ethernet MAC │
+                   └───┬──────────────────────────────────────┘
+                       │ DAC code
+                       ▼
+                DAC + offset/gain + LP filter
+                       │ Vc
+                       ▼
+              Renesas XLH53V010.000000I
+                    10 MHz VCXO
+                       │
+              On-board clock distribution (TBD)
+                       │
+                       ├──► Reference driver ──► 10 MHz BNC
+                       │
+                       ├──► STM32 timer A (external clock input)
+                       │       └──► Configurable divider
+                       │              └──► Output drivers ──► Sampling BNCs
+                       │
+                       ├──► STM32 timer B (external clock input)
+                       │       └──► Local PPS divider
+                       │              ├──► STM32 phase comparison / PI
+                       │              └──► Output driver ──► 1 PPS BNC
+                       │
+                       └──► 3.3 V → 1.8 V translator ──► CDCE913
+                                  Y1: 25 MHz ──► STM32 HSE → PSI
+                                  Y2: 50 MHz ──► STM32 RMII_REF_CLK
+                                  Y3: 50 MHz ──► Ethernet PHY REF_CLK
+
+ STM32 I2C ──► CDCE913 configuration
+ STM32 RMII ◄──► Ethernet PHY ◄──► Ethernet (Unix time, status)
+ STM32 hardware compare ──► Output driver ──► Trigger BNC
+```
+
+The GNSS module gives us the long-term time reference, and the VCXO gives us a clock that runs continuously at nominally 10 MHz. We feed that clock straight into the external clock inputs of hardware timers within the STM32, which count actual VCXO cycles to produce the sampling clock and our own PPS. The STM32 compares our PPS against the GNSS PPS, firmware works out what correction to apply, and the DAC adjusts the VCXO. Meanwhile the CDCE913 supplies the other clock frequencies we need for the MCU and Ethernet, on a separate branch from the VCXO.
+
+The nice part is that we only have one adjustable oscillator to worry about. The sampling clock doesn't need its own.
+
+### Timing chain
+
+```text
+                         10 MHz VCXO
+                              │
+                   On-board clock distribution
+                              │
+       ┌──────────────────────┼────────────────────────┐
+       │                      │                        │
+   Output buffer          STM32 timers            Level translator
+       │               (external clock)                │
+  10 MHz reference            │                   CDCE913 PLL
+       BNC            ┌───────┴─────────┐         100 MHz VCO
+                      │                 │              │
+                     ÷N          ÷10,000,000     ┌─────┴──────┐
+                      │                 │        │ ÷4         │ ÷2
+             Sampling clock        Local 1 PPS  25 MHz       50 MHz
+              100 kHz: N=100            │        │            │
+               10 kHz: N=1000           │     STM32 PSI    RMII
+                      │                 │        ×4        MAC + PHY
+                  Output drivers       ├──► PPS BNC
+                      │                 │        │
+                 Sampling BNCs          │      100 MHz nominal
+                                        │      MCU/timer kernel clock
+                                        │      (capture and synchronization)
+                                  Phase comparison
+                              GNSS PPS ──►│
+                                         ▼
+                                   STM32 PI loop
+                                         │
+                                    DAC + filter
+                                         │ Vc
+                                         └─────────► 10 MHz VCXO
+```
+
+The important distinction here is that neither the sampling clock nor the comparison PPS is generated by dividing the 100 MHz PSI clock. Both counters count raw 10 MHz VCXO edges. The CDCE913 and PSI still supply the internal clock used by the MCU and timer peripherals, including synchronization of their external inputs. We're avoiding two extra synthesis stages in the output frequency-counting path, not eliminating the MCU's input synchronization latency. We still need to measure propagation delays, relative phase offsets, jitter and startup/relock behavior, and verify alignment at the connectors.
+
+## 3. How we ended up with this architecture
+
+### Dedicated DPLL or a loop of our own?
+
+The first idea was to find a GNSS module and a dedicated DPLL that could lock a MHz-range oscillator to a 1 Hz input. As it turned out, finding inexpensive clock multipliers that accept MHz-range inputs was much easier than finding inexpensive DPLLs that accept PPS. The telecom-oriented timing ICs we looked at offered considerably more functionality than we needed and would have been hard to justify on a €50 board.
+
+This is where the DIY GPSDO designs we looked at were useful. They tend to boil down to a hardware counter or phase detector, an adjustable oscillator and a fairly slow feedback loop. There's plenty to learn from their approach to frequency measurement, PI control, startup, filtering and holdover. We don't necessarily need to carry over the two-layer, through-hole implementation, though. Our requirements are more limited and we can make use of newer SMD parts.
+
+So instead of finding a chip to do the entire job, we're using the STM32 to implement the DPLL. The timers measure phase and generate clock edges in hardware, firmware calculates the correction, and the DAC sets the voltage on the oscillator. We aren't going to be toggling a GPIO in an interrupt for every sample.
+
+### Why not take 10 MHz directly from GNSS?
+
+One rather tempting feature of the MAX-M10M-20B is that we can configure its timepulse output anywhere from 0.25 Hz to 10 MHz [1]. In principle, we could just take a 10 MHz clock straight out of the GNSS module and skip a good part of the circuit we've been discussing.
+
+The reason we're keeping the oscillator is that we want a clock that behaves well between GNSS pulses and carries on running if we lose reception. A narrow-band feedback loop lets the VCXO deal with the short-term timing while GNSS corrects its long-term drift. Simply configuring a 10 MHz timepulse doesn't give us an instrument-grade short-term stability specification, a deterministic phase relationship across receiver states or a useful holdover guarantee. There's also just one TIMEPULSE pin on the MAX-M10M-20B, and we'd rather use it for the 1 PPS reference.
+
+For our purposes, the GNSS PPS itself is a good starting point. The data sheet gives a timepulse accuracy of 30 ns RMS and 60 ns at the 99% level [1]. That's well below our 100 µs absolute-time requirement under valid reception conditions, although it isn't a hard worst-case bound.
+
+### One oscillator or two?
+
+At one point we considered putting two DAC-and-oscillator pairs on the board: one for 10 MHz and another for 100 kHz, with both loops locked to the same PPS. We'd have two tuning curves and two control loops to deal with, and we'd have to get both clocks into phase separately.
+
+We can make this much simpler if we remember that the frequencies we want already divide into one another:
+
+- 10 MHz = 100 × 100 kHz.
+- 100 kHz = 100,000 × 1 Hz.
+
+If we have both timers count the same raw 10 MHz clock, there's no independent oscillator drift between them. A 100 kHz sampling clock is a division by 100, a 10 kHz clock is a division by 1,000, and a 1 PPS is a division by 10,000,000. We can align the counters during acquisition and then let them run continuously. When the sampling divisor divides 10,000,000 exactly, a sampling edge can coincide with every local PPS once we've established the phase relationship. Other integer divisors still give us a clock derived from the same timebase, but won't necessarily have an edge on every PPS. We also need to account for actual timer and output-driver delays. The separate 100 MHz kernel clock remains useful for finer phase measurements and, if needed, trigger scheduling.
+
+## 4. Microcontroller and clock synthesis
+
+### Choosing the MCU
+
+| Option | Reason for considering it | Decision |
+|---|---|---|
+| STM32G431 | Good timers, input capture, hardware output compare, analog peripherals and a conventional clock tree. A reasonable choice for a standalone GPSDO. | Would have been a good fit without Ethernet. We'd need an external network controller, complicating hardware timestamping. |
+| STM32H563 | Ethernet MAC, higher performance and a conventional programmable PLL. More freedom in clock synthesis. | Approximately four times the price of the C593RE when we checked. We'd be paying for performance we don't need. Still a fallback if we run into problems with the C5 clock tree. |
+| STM32C593RE | Ethernet MAC with IEEE 1588 timestamping, hardware timers, Cortex-M33 with FPU, 512 KB flash and 256 KB RAM. Available in a 64-pin LQFP. | Our current pick, STM32C593RET6 [2][3]. |
+
+For this board, we're much more interested in the timer peripherals than how quickly the CPU runs code. The C593 also has the Ethernet MAC and hardware timestamping we'll need if we decide to use PTP later on. That doesn't mean it has a complete Ethernet interface on its own: we still need the PHY, magnetics and software.
+
+### The catch with the STM32C5
+
+The C5 is a little different from the STM32s we were expecting to use. Instead of the usual freely configurable PLL, it has a programmable-speed internal oscillator (PSI), and we only get a particular set of supported reference frequencies. On the HSE side these are 8, 16, 24, 25, 32, 48 and 50 MHz [3][4]. A 10 MHz external clock is within the electrical frequency range of HSE, but that doesn't make it a valid PSI reference for the clock we want.
+
+This is why the 100 MHz PSI setting is particularly convenient. With a 25 or 50 MHz reference, its nominal frequency is exactly 100 MHz, whereas the higher PSI settings have different nominal frequencies with those references than with an 8 MHz-family reference. We don't need any more CPU speed, and 100 MHz is useful for synchronizing the external timer inputs and measuring phase with a nominal 10 ns counter resolution.
+
+Could we just feed the 10 MHz oscillator into an external timer input? Yes, and that's how we'd rather generate the sampling clock and our local PPS. In external clock mode 2, the timer counter can count edges on its ETR input while still using a separate trigger for synchronization/start/reset [4]. The CDCE913 is still needed to get suitable HSE and RMII reference frequencies from the oscillator. It also lets us derive the timer kernel clocks from the same oscillator rather than an unrelated reference. The external counting path and the internal kernel clock are two different things: one sets which edges the counter counts, the other clocks the timer logic and input synchronization.
+
+Another way around the HSE problem would have been to change the entire design to a 25 MHz controlled oscillator. We'd be able to feed HSE directly, derive the RMII clock by multiplication, and still generate 10 MHz by multiplying 25 MHz up to 100 MHz and dividing by 10. There's nothing about a 25 MHz reference that would prevent us from locking that 10 MHz signal to PPS. We'd just have a PLL or timer between the oscillator and the 10 MHz instrument output. Once we found an inexpensive 10 MHz VCXO, we preferred to keep that output direct.
+
+### External PLL options
+
+| Part | Relevant behavior | Decision |
+|---|---|---|
+| Renesas ICS552A-01 [5] | Multiplier with selectable ×5 and multiple buffered outputs. Can make 50 MHz from 10 MHz. | Its specified PLL input range starts at 10.0 MHz, so a VCXO tuned below nominal has no guaranteed input margin. The 3.3 V duty-cycle specification of 40–60% is wider than the intended STM32 HSE duty-cycle limit of 45–55%. |
+| TI CDCS504-Q1 [6] | 3.3 V clock buffer with selectable ×1 or ×4 multiplication. A 10 MHz input can produce 40 MHz. | 40 MHz is not a supported PSI reference frequency, and the part does not directly generate the required 50 MHz RMII reference. |
+| TI CDCE913 [7] | Programmable PLL, one input, three independently routed outputs, and a broad MHz-range input specification. | Our current pick: we can produce both frequencies from 10 MHz, with some input-frequency margin. |
+
+For the CDCE913 we'd start with the following configuration:
+
+| Parameter | Nominal setting |
+|---|---:|
+| Input | 10 MHz |
+| PLL feedback ratio | N/M = 10/1 |
+| PLL calculation fields | P = 1, Q = 20, R = 0 |
+| VCO | 100 MHz |
+| Pdiv1 and Y1 | ÷4 → 25 MHz, STM32 HSE |
+| Pdiv2 and Y2 | ÷2 → 50 MHz, RMII reference |
+| Y3 mux (M3) | Select Pdiv2 → second 50 MHz output |
+| Spread-spectrum modulation | Disabled |
+
+This puts us comfortably inside the CDCE913's 8–160 MHz external clock input range in PLL mode and its 80–230 MHz VCO range. There's a small detail worth keeping in mind for Y2 and Y3: both should come from the same divider. The data sheet specifies a maximum output skew of 60 ps at 50 MHz when the outputs are derived from the same divider and have equal loading [7]. We can't apply that number to the 25 MHz path, or to the delays through the STM32 and the rest of the board.
+
+There is a slight annoyance with the supply voltages. The CDCE913 runs its core at 1.8 V and can run VDDOUT at 3.3 V, but CLKIN has a recommended input range of 0–1.9 V. We'll have to translate the oscillator's 3.3 V output to 1.8 V before feeding it into the chip. Even at 10 MHz we need to pay attention to edge rate, duty cycle and loading. The stated 45–55% output duty cycle applies to a particular VCO/divider condition, so we'll also want to verify it on the divided outputs we're actually using, against the STM32 and PHY requirements.
+
+One thing this means for bring-up is that we can't rely on the CDCE913 already having the correct configuration when the STM32 starts. We can boot from HSI, set up the clock synthesizer over I2C, enable and verify HSE in external-clock bypass mode, then switch to PSI at 100 MHz. Alternatively, we could program the CDCE913's EEPROM during production. Doing that requires holding CLKIN low throughout the EEPROM write, so we'd need to provide a way to do that in circuit. In bypass mode, the active 25 MHz clock goes to OSC_IN and OSC_OUT stays unconnected [4].
+
+The CDCE913 can actually act as a VCXO itself when used with a suitable crystal. That might be a way of getting the component count down in a later revision, but we'd have to choose and characterize a pullable resonator and we'd be taking our master reference through the synthesizer. That's a different approach from the one we've settled on here.
+
+## 5. Finding an oscillator
+
+We initially wanted a 10 MHz VCTCXO with a CMOS-level output, which sounds fairly straightforward until we start looking at the parts that are actually in stock and at their prices. There were occasions where we found something that looked right on the distributor's site, only to find that it didn't have a control input or that the version we wanted wasn't available at 10 MHz. It's worth being clear about the different types of oscillator we were looking for:
+
+| Oscillator type | Use in DrifTicks | Tradeoff |
+|---|---|---|
+| Passive quartz crystal (such as an STM32 HSE crystal) | Requires an external oscillator amplifier and load network. Voltage-controlled pulling would require a separately designed oscillator. | Cheap, but more analog design and characterization. Not the current solution. |
+| Fixed XO | Local free-running clock or a reference for a separate phase-adjustable synthesizer. | Cannot be disciplined directly by the proposed DAC loop. |
+| TCXO | Better free-running temperature stability. | Does not necessarily have any voltage-control input. |
+| VCXO | Direct voltage control of frequency with an adjustable pull range. | Temperature variation and aging must be corrected by the loop; holdover is weaker when the temperature changes. Chosen. |
+| VCTCXO | Combines voltage control with temperature compensation. | Better starting point for holdover and reduced temperature-related correction; affordable stocked 10 MHz CMOS parts were hard to find. Not selected for this checkpoint. |
+| OCXO | Oven reduces resonator temperature variation and can improve holdover and short-term stability, depending on the part. | Cost, power and warm-up are unattractive for the first compact board. |
+| MEMS VCXO / DCXO | Can replace an adjustable quartz oscillator; digital control can eliminate the external DAC. | Viable fallback, but it changes the tuning interface if digital. Compare actual tuning, jitter, close-in phase noise and stock rather than assuming MEMS is inherently better or worse. |
+
+### Some of the parts we came across
+
+- Fox FT2MH [8]: small CMOS TCXO covering 9.6–60 MHz. Its pin 1 is an inhibit/enable input, not a continuous frequency-control input. The term continuous voltage in the data sheet refers to the supply-voltage option. It is not a VCTCXO.
+- Abracon ASEM [9]: compact programmable MEMS XO with CMOS output. Factory-programmable frequency is not the same as a live frequency-control input. This device does not provide the tuning interface needed for the loop.
+- SiTime SiT3807 and SiT3907 [10][11]: analog-controlled MEMS oscillator and digitally controlled MEMS oscillator, respectively. The SiT3907 can steer the frequency over a one-wire tri-level interface without an external DAC; its specified tuning resolution depends on pull range. The analog VCXO option preserves the architecture. Both remain alternatives if availability or measured behavior of the quartz part is unsuitable.
+- SiTime SiT3521 was also considered, but its differential output is not the simple single-ended CMOS interface sought for this design.
+
+We were initially filtering for LVCMOS outputs, but the distributor's distinction between CMOS, HCMOS and LVCMOS isn't enough to tell us whether a part will work. We need to look at the supply voltage, VOH/VOL against the receiver's VIH/VIL, the allowed input swing, output load, edge rate and duty cycle. We could also use a clipped-sine or differential output with a suitable receiver or squaring stage, although there's not much reason to take on that extra circuitry if a single-ended CMOS part is available.
+
+### The part we settled on: Renesas XLH53V010.000000I
+
+Eventually we found the Renesas XLH53V010.000000I at Mouser for roughly €2. It's a 10 MHz, 3.3 V, single-ended quartz-based PLL VCXO in a 5.0 × 3.2 mm SMD package [12][13], which gets us much closer to what we originally wanted.
+
+There is an interesting difference between this part and the little two-pad crystals we're used to putting across an STM32's HSE pins. The crystal itself is a passive resonator and needs an amplifier and a load network to oscillate. The Renesas part contains a quartz resonator and the active oscillator/synthesis circuitry; we just supply power and a control voltage, and get a clock out. Renesas doesn't tell us the internal tuning implementation or the frequency of the crystal itself.
+
+| Parameter | Data sheet / design value |
+|---|---|
+| Frequency | 10 MHz nominal |
+| Supply | 3.3 V ±5% |
+| Output | LVCMOS (listed as HCMOS by Mouser) |
+| Absolute pull range (APR) | ±50 ppm |
+| Typical tuning gain | 85 ppm/V over 0.5 V to VDD |
+| Nominal frequency gain at 10 MHz | 850 Hz/V |
+| Tuning linearity | Better than ±10% |
+| Temperature range | −40 to +85 °C |
+| Output load | 15 pF |
+| Duty cycle | 47–53% at 10 MHz |
+| Rise/fall time | 3 ns maximum, specified load |
+| Startup | 10 ms maximum |
+
+The ±50 ppm APR (absolute pull range) figure tells us how much room we have to correct the frequency about nominal after accounting for the oscillator tolerances. It doesn't mean the oscillator runs to ±50 ppm accuracy without feedback, and it doesn't tell us how much it'll drift during holdover. We also don't have temperature compensation on this part.
+
+We need to be a little careful with the phase-noise figures as well. The data sheet gives a typical integrated phase jitter of 750 fs for a 125 MHz, 3.3 V LVCMOS output, measured from 12 kHz to 20 MHz. We can't simply take that as a guaranteed jitter figure for our 10 MHz oscillator, nor as a bound on its close-in phase noise.
+
+The external connections are fairly simple:
+
+| Pin | Function |
+|---|---|
+| 1 | Vc, analog frequency control |
+| 2 | Enable/disable, internally pulled high |
+| 3 | GND |
+| 4 | 10 MHz output |
+| 5 | NC for this single-ended variant |
+| 6 | VDD |
+
+We'll need the recommended 10 nF bypass capacitor close to pins 6 and 3, along with whatever additional supply filtering and decoupling we decide on. There are no external load capacitors like the ones on a passive HSE crystal. The specified 15 pF output load is a logic-load condition, though, not an invitation to drive a 50 Ω coax directly.
+
+### Do we need temperature compensation?
+
+Do we really need the TC part of VCTCXO if we're already adjusting the frequency while the board is running? For slow temperature changes and aging, the feedback loop should do the correction as long as GNSS is valid and we're within the pull range. Where it won't help us as much is with faster changes in frequency and the periods when we don't have GNSS. Temperature compensation would do some of this work before the loop had to intervene.
+
+Since this is going to spend most of its time in the lab rather than on one of our vehicles, it seems reasonable to start with a cheap VCXO and try to give it a reasonably stable thermal environment. We even discussed thermally coupling the board to a chunk of aluminum. That could slow down temperature changes, though it isn't quite the same as a temperature-compensated oscillator. We also don't want the oscillator riding the temperature changes of the MCU or a regulator. A nearby temperature sensor, some thermal isolation from the heat sources, controlled airflow and a mechanically compliant, electrically insulating thermal interface are things we can consider.
+
+If we find that short-term stability or holdover is actually a problem for our application, we can come back to the VCTCXO or OCXO options.
+
+## 6. How we'll measure and control the clock
+
+The control loop needs a way of finding out how far apart the GNSS PPS and our locally generated PPS are. Since we're counting the actual 10 MHz VCXO edges to generate the local PPS, we could start by capturing the GNSS PPS on another channel of that same externally clocked timer and comparing the capture value with the count at which we generate the local rising edge. This gives us a nominal resolution of 100 ns per count. We'd interpret the difference modulo 10,000,000 counts and handle the wrap around the local PPS boundary. If we want finer measurements, we can capture both PPS edges using a separate internally clocked timer at nominally 100 MHz (10 ns per count), with the corresponding local PPS routed to its capture input. In either case we'd use hardware timestamps rather than rely on when interrupts get serviced. The precise capture routing and timer allocation still need to be verified.
+
+If our oscillator is 1 ppm off at 10 MHz, that's a frequency difference of 10 Hz, or about 1 µs of time error accumulating every second. We can observe this in the change in phase error from one PPS to the next. A proportional-integral (PI) controller can use that error to decide how much to change the DAC code. The loop should be slow enough that we're not constantly steering the oscillator in response to noise on the GNSS pulses. We still need to work out the gains, the filtering and the acquisition-of-lock strategy using the actual oscillator response and capture measurements.
+
+We'll have to do some initial alignment of the local PPS and the sampling clock to get their edges where we want them. Once we're locked, however, there's no reason to reset our dividers every time another GNSS pulse comes in. We'd be putting the incoming PPS noise straight onto our sampling clock, and could even end up with a missing or extra sampling edge. Instead, we can let the clocks run and correct the frequency gradually. Hardware output compare/PWM, synchronized timers and hardware triggering will take care of the output edges.
+
+As a starting point for the firmware, we can use two STM32 timers configured to count the raw 10 MHz VCXO input, with counter prescalers of zero and a nominal 100 MHz internal timer kernel clock. With rising-edge counting and an unprescaled ETR path, the output period is (ARR + 1) VCXO cycles. TIM2 and TIM5 are candidate 32-bit timers [3][4]; we'll need to confirm which pins and synchronization connections are available alongside RMII before assigning them.
+
+| Function | Example timer | Counter clock | ARR | CCR (illustrative) |
+|---|---|---|---:|---|
+| Regenerated 1 PPS | TIM2, 32-bit | External 10 MHz VCXO | 9,999,999 | 100,000 (10 ms high) |
+| Configurable CNVST, 100 kHz example | TIM5, 32-bit | External 10 MHz VCXO | 99 | 50 (50% duty) |
+| Configurable CNVST, 10 kHz example | Same sampling timer | External 10 MHz VCXO | 999 | 500 (50% duty) |
+| GNSS PPS phase capture | Additional channel on PPS timer | External 10 MHz VCXO | PPS timer period | Input capture |
+| Finer phase capture (optional) | Separate capture timer | Internal 100 MHz | Free-running | Capture GNSS and local PPS |
+| Scheduled experiment trigger | Suitable synchronized compare channel | TBD (10 MHz or 100 MHz) | — | Application dependent |
+
+We can configure the sampling frequency by changing the divisor, rather than changing the VCXO or synthesizer configuration. A few useful options:
+
+| Nominal frequency | VCXO division ratio | ARR |
+|---|---:|---:|
+| 1 kHz | 10,000 | 9,999 |
+| 10 kHz | 1,000 | 999 |
+| 50 kHz | 200 | 199 |
+| 100 kHz | 100 | 99 |
+| 1 MHz | 10 | 9 |
+
+The table shows integer division, not a promise that every rate is supported by the completed output-driver and ADC interface. For a requested frequency that isn't an exact integer divisor of 10 MHz, we'd have to choose a nearby achievable frequency or implement a different division scheme. Frequency changes should take effect at a defined boundary without a malformed pulse; if we want each sampling edge to have a known relation to PPS after reconfiguration, we'll need to establish that phase again.
+
+These values are just a starting point; we haven't checked the pin assignment or finalized the timer configuration. We'll need to verify the external input frequency limits, timer interconnections, APB/kernel clock ratios, capture synchronizer latency, external clock polarity/filter/prescaler settings and alternate-function pins. In particular, the timer logic still synchronizes external input edges with its internal clock, so the kernel clock rate and input synchronization matter even when the counter is clocked externally. We also need to handle counter rollover: a free-running 32-bit counter clocked at 10 MHz rolls over in about 429.50 s; at 100 MHz it rolls over in about 42.95 s. If we use a 16-bit timer at 100 MHz for finer phase capture, it rolls over every 655.36 µs, so we need to account for that and handle large offsets during acquisition. We've put down a 50% duty cycle for CNVST as an example, but the pulse that arrives at the ADC will need to meet its actual CNVST timing limits.
+
+Because both output dividers count actual VCXO cycles, locking the local PPS steers the oscillator directly. The 10 MHz reference and our sampling signal share that timebase rather than relying on the synthesized clocks for their division ratios. We still need to synchronize the two timers at initialization, confirm no edges are missed or double-counted, and characterize the delay between the raw VCXO edge, the counter-generated outputs and the connectors. A 100 ns counter tick is not the same as a 100 ns relative skew between DAQ channels: those channels receive copies of the same sampling output. Their relative skew is determined by the fanout, cables and receivers.
+
+## 7. Getting absolute time to the nodes
+
+As useful as a PPS is, it doesn't tell us which second has just begun. That's where the GNSS module's serial interface comes in. We need to choose the appropriate u-blox time messages and work out which pulse they refer to. The time at which a UART message arrives isn't itself the time of the PPS edge.
+
+Once we've associated a Unix second with one of our local PPS edges, we can send that association, an edge sequence/index and the timing validity over Ethernet. The DAQ nodes have the hardware PPS and sampling clock available to them, so they can either count the edges in hardware or start their counters at a scheduled event. That gives them enough information to associate their sample indices with the master epoch.
+
+For instance, if we define the first 100 kHz sampling edge to coincide with the local PPS for Unix second T, the nominal timestamp of sample k is
+
+```text
+t[k] = T + k / 100,000 seconds
+```
+
+Of course, that depends on getting the edge association right, counting continuously and having a valid disciplined clock. For the actual sampling instant we also need to account for fixed channel delays and conversion aperture delay where necessary. We'll have to decide how to handle leap seconds and make our UTC-to-Unix convention explicit.
+
+Another nice thing about the C593 is its IEEE 1588-capable MAC [3], which gives us the option to implement PTP if we need it in other projects. We don't need full PTP just to send the epoch and validity messages. And although the 50 MHz RMII reference comes from our master oscillator, that alone doesn't set the epoch or discipline the Ethernet timestamp counter. If we do implement PTP, we'll need to select its kernel clock and synchronize its time registers with the rest of the board.
+
+We had the Microchip LAN8720A in mind as a possible PHY, as it supports an externally supplied 50 MHz RMII reference [14]. We haven't settled on it yet, nor have we worked out the straps, RMII timing, reset sequence, magnetics or connector.
+
+We'll also need a way to communicate how much we trust the clock. In firmware we should distinguish between startup/acquisition, locked operation, holdover and invalid absolute timing, keeping track of phase error, whether we've hit the end of the DAC's control range, GNSS time validity, how long it's been since the last valid PPS and a conservative time-uncertainty estimate.
+
+During holdover we could simply keep the DAC at its last setting, but that doesn't stop the frequency from changing with temperature. As an example, even a residual error of 1 ppm is enough to accumulate 100 µs of time error in 100 s. That's just to give us a feel for the holdover budget, not a prediction of how the selected oscillator will perform.
+
+## 8. Working out the DAC and control voltage
+
+We still need to pick the DAC. The initial candidate was TI's DAC80501, a 16-bit single-channel voltage-output DAC with an internal 2.5 V reference and SPI/I2C control [15]. We're not particularly interested in updating the DAC at high speed for this application; what we want are small, reasonably clean steps in frequency. We could use the STM32's internal 12-bit DAC for some early tests, but an external DAC and control circuit give us more room to work with in terms of resolution, noise and predictable behavior.
+
+To get a feel for the resolution we might need, suppose we spread the entire 16-bit code range across an illustrative Vc span of 0.5–3.3 V. With the VCXO's typical tuning gain, one code step corresponds to about
+
+```text
+2.8 V / 65,536 = 42.7 µV
+42.7 µV × 850 Hz/V ≈ 0.0363 Hz at 10 MHz
+                   ≈ 3.63 ppb
+```
+
+Doing the same with a 12-bit DAC gets us to about 58 ppb per code. These are ideal quantization steps based on the typical oscillator gain, not the actual frequency accuracy we'll get out of the system.
+
+Rather than limiting ourselves to oscillators with a control-voltage range that matches the DAC, we could add an op-amp. After everything else we're putting on this board, one more op-amp doesn't seem unreasonable. It would let us apply an offset and scale the DAC output to the useful part of Vc. For example, if the DAC gives us 0–2.5 V and we want a nominal 0.5–3.3 V control range, the transfer function would be
+
+```text
+Vc = 0.5 V + 1.12 × VDAC
+```
+
+An example we worked through used a noninverting summing stage with 10 kΩ from the DAC, 56 kΩ from a 2.5 V reference, 3.2 kΩ in feedback and 10 kΩ to ground, giving roughly that transfer function. The OPA333 came up as a possible low-offset amplifier [16]. None of this is a finished circuit yet. In practice we might want a narrower control range or to attenuate the DAC swing; this particular example actually has a gain greater than one.
+
+A few things we still need to look at before choosing the DAC and op-amp:
+
+- Determine the useful Vc range with margin, oscillator gain, and tuning polarity from measurements. Do not drive Vc above the actual VCXO supply voltage, including during startup and power sequencing.
+- Check DAC integral and differential nonlinearity, reference and output noise, output headroom, reset code, and monotonic behavior. Use the actual DAC reference-divider/gain settings rather than assuming every full-scale voltage works at every supply voltage.
+- Check op-amp input/output swing, offset/drift, low-frequency and chopping noise, stability with the RC filter, voltage reference loading and resistor tolerance.
+- Choose filtering and PI-loop parameters together. A filter that removes DAC noise but adds too much control-path lag can destabilize the loop.
+- Provide a known startup voltage, test points for Vc and the oscillator supply, and clamp or otherwise limit the control voltage.
+
+## 9. Getting the clocks onto cables
+
+The oscillator and STM32 can both drive logic inputs on a PCB, but that isn't the same thing as driving a number of terminated coax cables. We'll need either a suitable fanout buffer or separate drivers, with a known termination scheme for each output.
+
+The plan for now is to put right-angle BNCs in a row and distribute the sampling clock in a star, with similar cable lengths. Even though we're only talking about 100 kHz, it's the fast CNVST rising edge that matters to the ADC, so we still need to treat the cables as transmission lines. At a velocity factor of about 0.66, a metre of coax introduces roughly 5 ns of propagation delay. Two metres will therefore shift the edge by about 10 ns. We can deal with a fixed delay shared by all the channels; it's the differences in cable length, driver skew, receiver thresholds and ADC aperture that will affect how simultaneously the ADCs sample. Matching the cables is a good start, but on its own doesn't guarantee the 10 ns skew target.
+
+With 50 Ω coax we could use a series termination at the source with a high-impedance receiver, or a 50 Ω termination at the far end. If we try to drive 3.3 V directly into 50 Ω, we're looking at 66 mA at the high level, so we need to pick the driver for the actual load and account for the heat it produces. This is one reason not to simply split a logic output between several terminated cables.
+
+The DS345 is a slightly different case from the DAQ nodes. Its external timebase input is 1 kΩ and wants a signal above 1 V peak-to-peak, within ±2 ppm of 10 MHz (or a supported subharmonic) [17]. Its input shield is tied to earth ground. We need to be sure we're reading the specifications for the input here, not the separate 10 MHz output, which expects a 50 Ω load. A buffered square wave is the initial plan; if we want a sine output we can look at filtering it later. Before connecting the generator we'll check the levels, its ability to acquire the reference, the ground return and the waveform on the cable.
+
+The actual drivers, source/receiver termination, ESD protection, number of connectors, output-enable scheme and matched-channel routing are all still up for discussion.
+
+## 10. Where we've got to
+
+| Block | Current part / approach | Status |
+|---|---|---|
+| GNSS | u-blox MAX-M10M-20B | Selected provisionally |
+| Microcontroller | STM32C593RET6 | Selected provisionally |
+| Master oscillator | Renesas XLH53V010.000000I | Selected provisionally, approximately €2 at the price seen |
+| Clock synthesis | TI CDCE913 | Selected provisionally |
+| DAC and reference | DAC80501 considered | Open |
+| Vc conditioning | Offset/gain stage and low-pass filter; OPA333 considered | Open |
+| Clock-level translation | 3.3 V to 1.8 V | Open |
+| Ethernet PHY | LAN8720A considered | Open |
+| On-board clock fanout / BNC drivers | Raw 10 MHz to the timers, translator and reference driver; separate cable-output channels with defined termination | Open |
+| Supplies | 3.3 V and 1.8 V required; additional analog rail possible | Open |
+| GNSS antenna/RF circuit, temperature sensor, connectors, passives | To be selected | Open |
+
+We haven't priced the whole BOM yet. The prices we found while looking at parts are indicative only, and we still don't know whether everything, including the PCB and assembly, will fit within €50.
+
+Before we finish the schematic, we still need to:
+
+1. Select the DAC, its voltage reference and analog control circuit. Confirm acceptable startup behavior and control range.
+2. Select the CDCE913 clock input translator and work out the unmultiplied 10 MHz distribution and fanout, oscillator load and supply decoupling.
+3. Check STM32 pin multiplexing in the LQFP64 package, including separate external clock inputs for the two output dividers, PPS capture routing, synchronized timer initialization, and RMII/PTP clock configuration.
+4. Select clock distribution drivers and termination based on the DAQ receiver and DS345 load cases.
+5. Finalize the PHY, GNSS antenna circuit, supplies and thermal layout. Check cost and BNC count.
+
+Once we have a board, we'll start by measuring how the VCXO frequency changes with control voltage and temperature, and how much pull range we actually have. We'll also check the synthesized 25 MHz and 50 MHz clocks, verify that both external-clock timers count the raw 10 MHz correctly, and look at the relation between the local PPS and sampling edges each time the clocks start or relock. We'll test changing the sampling divisor and confirm that no extra or shortened pulses are generated.
+
+From there we can tune the DPLL and measure the GNSS-to-local PPS phase error, the stability of the 10 MHz reference, the skew at the actual ADC inputs and how quickly timing uncertainty grows when GNSS is lost. We'll also need to test that our Ethernet time messages still refer to the correct PPS after a restart, when packets are lost, and when GNSS reception goes away.
+
+Until we've done those measurements, the 100 µs absolute timestamp requirement, 10 ns relative skew target and usable holdover duration are still things we need to verify, rather than results we can claim.
+
+## References
+
+These are the data sheets and product documents we referred to while working through the component choices. We've kept the document revisions and original attachment names so we can easily find the relevant information again.
+
+1. u-blox, *MAX-M10M-20B data sheet*, UBXDOC-963802114-13063, R05, performance and pin definition (attached `MAX_M10M_20B_DataSheet_UBXDOC_963802114_13063.pdf`).
+2. STMicroelectronics, [STM32C593RE product page](https://www.st.com/en/microcontrollers-microprocessors/stm32c593re.html).
+3. STMicroelectronics, [STM32C59xxx data sheet](https://www.st.com/resource/en/datasheet/stm32c593re.pdf), DS15136 Rev 1, February 2026, clock characteristics, timers and Ethernet.
+4. STMicroelectronics, [RM0522 — STM32C5 series reference manual](https://www.st.com/resource/en/reference_manual/rm0522-stm32c5-series-armbased-32bit-mcus-stmicroelectronics.pdf), RCC and PSI frequency settings, HSE and timer sections.
+5. Renesas, *ICS552A-01 Oscillator, Multiplier, and Buffer with 8 Outputs*, 7 June 2024 (attached `REN_552A-01_DST_20240607.pdf`).
+6. Texas Instruments, *CDCS504-Q1 Clock Buffer and Clock Multiplier*, SCAS951, April 2017 (attached `cdcs504-q1.pdf`).
+7. Texas Instruments, *CDCE(L)913 Flexible Low Power LVCMOS Clock Generator*, SCAS849I, August 2024 revision, sections 5, 7 and 8 (attached `cdce913.pdf`).
+8. Fox Electronics, *FT2MH Continuous Voltage SMD TCXO*, 20 November 2023 revision (attached `FT2MH.pdf`).
+9. Abracon, *ASEM series Plastic SMD MEMS Clock Oscillator* (attached `ASEM.pdf`).
+10. SiTime, [SiT3807 voltage-controlled MEMS oscillator](https://www.sitime.com/products/oscillators/specialty-oscillators/vcxo-and-dcxo/sit3807).
+11. SiTime, [SiT3907 digitally controlled oscillator data sheet](https://www.sitime.com/support/resource-library/datasheets/sit3907-datasheet).
+12. Renesas, *XL Family of Low Phase Noise Quartz-based PLL Oscillators*, 2 March 2022, VCXO ordering information and electrical characteristics (attached `REN_XL_Crystal_Oscillators_Datasheet_DST_20220302.pdf`).
+13. Mouser Europe, [XLH53V010.000000I listing](https://eu.mouser.com/en/ProductDetail/Renesas-Electronics/XLH53V010.000000I?qs=itIaUkCn8qA8OBB22chmsQ%3D%3D).
+14. Microchip, [LAN8720A/LAN8720Ai data sheet](https://ww1.microchip.com/downloads/en/devicedoc/00002165b.pdf), DS00002165B, RMII reference clock modes.
+15. Texas Instruments, [DAC80501 product and data sheet](https://www.ti.com/product/DAC80501).
+16. Texas Instruments, [OPA333 product and data sheet](https://www.ti.com/product/OPA333).
+17. Stanford Research Systems, [DS345 operating manual](https://www.thinksrs.com/downloads/pdfs/manuals/DS345m.pdf), timebase input and auxiliary outputs.

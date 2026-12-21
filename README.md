@@ -6,33 +6,47 @@ GNSS-disciplined laboratory timebase and acquisition timing generator developed 
 
 ## Motivation
 
-DrifTicks is intended to synchronize multiple data acquisition nodes and laboratory instruments to a common timebase. The initial application is vibration testing, where a signal generator drives a shaker through a power amplifier while several acquisition nodes record the sensor responses.
+DrifTicks is intended to synchronize multiple data acquisition nodes and laboratory instruments to a common timebase. While our original application is acquisition timing for a vibration sensing setup (usually at 10 kS/s), we're designing it with other projects and laboratory setups in mind, without making it an expensive piece of equipment.
 
-The acquisition nodes should sample at the same known instant and associate their samples with absolute Unix time. Network-based clock synchronization could satisfy the timestamp requirement, but distributing a common hardware sampling clock avoids relying on independent clocks and software scheduling to determine the sampling instant.
+In our use case, the various ADCs and acquisition nodes need to sample at the same known instant and associate their samples with an absolute Unix time.
 
-The timing board is designed as a standalone instrument so that it can also be used as a 10 MHz frequency reference for other laboratory setups.
+Something as simple as NTP could have worked for the network-connected nodes, but things would have become a bit murkier for the others. We'd also still have to make sure that the nodes actually take their samples at the same time, rather than just agree on what time it is.
 
-## Design goals
+This led to the decision to build a common hardware sampling clock and a single source of truth for the timestamps.
 
-- Absolute sample timestamps referenced to Unix time, with an accuracy target of 100 µs.
-- Simultaneous sampling across acquisition nodes, with a provisional relative timing skew target of 10 ns over cable lengths of up to approximately 2 m.
-- A GNSS-disciplined 10 MHz reference output for laboratory instruments.
-- A phase-coherent, configurable sampling clock, initially operating at 100 kHz.
-- A regenerated 1 PPS output and a hardware trigger for starting synchronized experiments at a known time.
-- Distribution of absolute time and synchronization status alongside the timing signals.
-- Continuous clock generation during temporary GNSS loss, with holdover status and timing uncertainty reported to the acquisition system.
-- Low cost, compact hardware and output drivers suitable for cable distribution.
+DrifTicks is designed as a standalone instrument so that it can also be used as a 10 MHz frequency reference for other laboratory setups. Alongside the 10 MHz output, the plan is to have buffered 1 PPS and configurable-frequency outputs, as well as a dedicated trigger channel for starting or stopping acquisitions.
 
 ## Operating principle
 
-A microcontroller disciplines a voltage-controlled, temperature-compensated crystal oscillator (VCTCXO) through a DAC. A digital phase-locked loop compares the locally generated 1 PPS signal with the GNSS reference and adjusts the oscillator frequency to reduce the phase error.
+A VCXO (voltage-controlled crystal oscillator) is a crystal oscillator whose frequency can be adjusted slightly through a control voltage. In our case, we're working with a nominal frequency of 10 MHz and a tuning range on the order of a kilohertz.
 
-The 10 MHz reference, sampling clock and local 1 PPS are derived from the same oscillator. Their phase relationship is established during acquisition of lock and maintained by continuous clock division, without resetting the dividers at every GNSS pulse.
+If we provide this voltage with a DAC (digital-to-analog converter), we can use a microcontroller to adjust the frequency of the resulting clock while it's running. This lets us build a feedback loop around another reference signal, in our case the pulse-per-second (PPS) output of a GNSS module.
 
-The sampling clock is distributed directly to the acquisition nodes in a star topology. The absolute time associated with a PPS edge is sent separately over a data interface, allowing sample timestamps to be reconstructed from their indices without relying on packet arrival times.
+The idea is to generate our own PPS from the local oscillator and compare it with the PPS from the GNSS module. If our PPS is gradually arriving earlier, the local clock is running too fast; if it's gradually arriving later, it's running too slowly. By measuring the error with the microcontroller's hardware timers and adjusting the DAC, we can steer the oscillator towards both the correct frequency and the desired phase.
 
-## Project scope and status
+This is effectively a digital phase-locked loop. We let the local clock run continuously and make small frequency corrections rather than resetting it on every GNSS pulse. That way, short-term variations in the incoming PPS don't immediately translate into jumps in the sampling clock.
 
-DrifTicks covers the master timing source and clock distribution. The acquisition nodes, analog front ends and measurement software are separate projects.
+The nice part is that we only need one adjustable oscillator. We can take the 10 MHz reference directly from the VCXO and feed the same clock into the STM32's external timer inputs. Counting every 100th edge gives us our 100 kHz sampling clock, every 1,000th edge gives us 10 kHz, and every 10,000,000th edge gives us our local PPS. We can change the sampling divisor without changing the oscillator frequency.
 
-The board is currently at the design stage. Absolute timestamp accuracy, output skew, jitter and holdover performance remain to be verified on hardware. The timestamp accuracy target applies while timing is valid; holdover limits and the conditions for declaring time invalid will be established during testing.
+On a separate branch, we'll use a clock synthesizer to generate the reference clocks needed by the microcontroller and Ethernet interface. Those clocks run the internal logic and let us make finer timing measurements, but neither the sampling divider nor the local PPS divider needs to count the synthesized clock. Everything runs from the same timebase, though we'll still have to account for timer input synchronization and the phase offsets through the different paths.
+
+As for absolute time, a PPS tells us when a second begins, but it doesn't tell us *which* second it is. The GNSS module provides that information separately. By associating a Unix timestamp with a known PPS edge and sharing it over Ethernet, we can reconstruct the timestamps of subsequent samples from their indices in the sampling clock, regardless of when the time message actually arrives.
+
+If we temporarily lose GNSS reception, the local oscillator can carry on running with its last frequency correction. This is called holdover. How long we can trust the timestamps in this state depends on how much the oscillator drifts, particularly with temperature. Since we're using a VCXO without temperature compensation for now, this is something we'll need to measure.
+
+## Design goals
+
+- Know when a sample was taken to within 0.1 ms (100 µs) of absolute Unix time while timing is valid.
+- Sample simultaneously at multiple nodes over cables up to approximately 2 m, with a provisional relative skew target of 10 ns.
+- Provide a GNSS-disciplined 10 MHz instrument reference, a configurable sampling clock (initially targeting 100 kHz), a regenerated 1 PPS and a hardware trigger output.
+- Distribute the timing signals through buffered coaxial outputs and communicate absolute time and synchronization status over Ethernet.
+- Keep the clock running through temporary loss of GNSS reception and report when its time can no longer be trusted within the specified uncertainty.
+- Keep the board compact and the cost below €50.
+
+## Current status
+
+We're still at the design stage. We've settled on the general architecture and provisionally selected the GNSS module, microcontroller, VCXO and clock synthesizer. The DAC, analog frequency-control circuit, output drivers, Ethernet PHY and power supplies are still to be worked out.
+
+The acquisition hardware itself is a separate project. We'll need to verify the timing accuracy, output skew, jitter and holdover performance once we have a working board, as well as check whether everything fits within the budget.
+
+The [design checkpoint](DrifTicks-design-checkpoint.md) goes into the component choices, alternatives we considered and the reasoning behind them.
