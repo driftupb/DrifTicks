@@ -26,9 +26,9 @@ The idea is to generate our own PPS from the local oscillator and compare it wit
 
 This is effectively a digital phase-locked loop. We let the local clock run continuously and make small frequency corrections rather than resetting it on every GNSS pulse. That way, short-term variations in the incoming PPS don't immediately translate into jumps in the sampling clock.
 
-The nice part is that we only need one adjustable oscillator. We can take the 10 MHz reference directly from the VCXO and feed the same clock into the STM32's external timer inputs. Counting every 100th edge gives us our 100 kHz sampling clock, every 1,000th edge gives us 10 kHz, and every 10,000,000th edge gives us our local PPS. We can change the sampling divisor without changing the oscillator frequency.
+The nice part is that we only need one adjustable oscillator. We can take the 10 MHz reference directly from the VCXO and derive the sampling clock and our local PPS from the same timebase. Counting every 100th cycle gives us 100 kHz, every 1,000th gives us 10 kHz, and every 10,000,000th gives us our local PPS.
 
-On a separate branch, we'll use a clock synthesizer to generate the reference clocks needed by the microcontroller and Ethernet interface. Those clocks run the internal logic and let us make finer timing measurements, but neither the sampling divider nor the local PPS divider needs to count the synthesized clock. Everything runs from the same timebase, though we'll still have to account for timer input synchronization and the phase offsets through the different paths.
+We'll also use a clock synthesizer to generate the reference clocks needed by the microcontroller and Ethernet interface. We can either count the raw oscillator edges using external timer inputs or use the synthesized 100 MHz timer clock, which has an integer frequency relationship with the oscillator. The latter gives us finer counter resolution and avoids synchronizing the raw 10 MHz input into the timer clock domain. We're leaving provisions to try both on the same board. In either case, we'll start the dividers in hardware and measure the actual phase relationship at the outputs.
 
 As for absolute time, a PPS tells us when a second begins, but it doesn't tell us *which* second it is. The GNSS module provides that information separately. By associating a Unix timestamp with a known PPS edge and sharing it over Ethernet, we can reconstruct the timestamps of subsequent samples from their indices in the sampling clock, regardless of when the time message actually arrives.
 
@@ -45,7 +45,7 @@ If we temporarily lose GNSS reception, the local oscillator can carry on running
 
 ## Current status
 
-We're still at the design stage. We've settled on the general architecture and provisionally selected the GNSS module, microcontroller, VCXO and clock synthesizer. The DAC, analog frequency-control circuit, output drivers, Ethernet PHY and power supplies are still to be worked out.
+We're still at the design stage. We've settled on the general architecture and the five main components, including a 12-bit DAC with an internal voltage reference. We're planning to drive the oscillator through a passive low-pass filter, without an additional amplifier. The board will have optional resistor links, termination footprints and test points so we can try different clock paths and characterize the circuit without having to order another PCB. The output drivers, Ethernet PHY, power supplies and final pin allocation are still to be worked out.
 
 The acquisition hardware itself is a separate project. We'll need to verify the timing accuracy, output skew, jitter and holdover performance once we have a working board, as well as check whether everything fits within the budget.
 
