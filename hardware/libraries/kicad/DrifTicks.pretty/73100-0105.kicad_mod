@@ -1,0 +1,182 @@
+(footprint "73100-0105"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "73100-0105")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at -0.54622 -10.37956 0)
+		(layer "F.SilkS")
+		(uuid "cd0d8cc0-d59a-451d-afa7-8a4d7fa04ea5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "73100-0105"
+		(at -0.54622 -10.37956 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "18758722-20de-4d73-81cc-404cd71faeeb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6bd44317-97ff-4cb8-bba3-c3d4fda11791")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b180ca6a-0585-4b85-a8f8-4340878b2cef")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.825 -21.8)
+		(end 4.825 -21.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a69f9d10-d7cc-4d56-8352-6dd7dd47a7ce")
+	)
+	(fp_line
+		(start -4.825 0)
+		(end -4.825 -15.75)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb55e0fd-08c5-452b-b2a3-e3c4439cb207")
+	)
+	(fp_line
+		(start -4.825 0)
+		(end 4.825 0)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72785b8e-ed12-461c-94ce-2b8b889a21f2")
+	)
+	(fp_line
+		(start 4.825 0)
+		(end 4.825 -15.75)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ef1a4d0-7d76-4e83-93db-4e1b36ac3635")
+	)
+	(fp_line
+		(start -4.825 -21.8)
+		(end 4.825 -21.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2721aa6b-0695-421c-969d-7cb9162f74df")
+	)
+	(fp_line
+		(start -4.825 0)
+		(end -4.825 -21.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5d0ae578-d78f-4559-bfcc-506ef4c36b55")
+	)
+	(fp_line
+		(start 4.825 -21.8)
+		(end 4.825 0)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8d9bef09-9bad-4305-9716-f417f1ddbbaf")
+	)
+	(fp_line
+		(start 4.825 0)
+		(end -4.825 0)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "43b84a2d-5fbf-42c5-b511-8299b6f13968")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.54622 -10.37956 0)
+		(layer "F.Fab")
+		(uuid "ee01777e-e058-44a7-ae19-2e71bb92a562")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -3.8 -17.6)
+		(size 2.8 2.8)
+		(drill 1.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e3d08b44-d402-4147-8689-ea290212733e")
+	)
+	(pad "2" thru_hole circle
+		(at 3.8 -17.6)
+		(size 2.8 2.8)
+		(drill 1.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7b898470-421b-4c3a-bbec-f9ddf8619800")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -25.4)
+		(size 1.55 1.55)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2ff38097-142e-46a5-830f-8e01e5c70c4f")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../libraries/kicad/3dmodels/73100-0105.stp"
+		(offset
+			(xyz 0.01999999925 12.86999969 4.900000022)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)
