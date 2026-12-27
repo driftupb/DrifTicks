@@ -1,0 +1,1952 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b1000003-552c-44f7-9135-6f0d8e8e0f01")
+	(paper "A3")
+	(title_block
+		(title "DrifTicks REV1.1 — Project Architecture")
+		(date "2026-12-27")
+		(rev "1.1")
+		(company "DRIFT")
+		(comment 1 "Sheet 3 of 10 | 00_Project_Architecture.kicad_sch")
+		(comment 2 "Variant: Draft")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 151.13 149.86) (xy 152.4 151.13) (xy 151.13 152.4) (xy 151.13 149.86)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "04105e1d-0f4a-4e6c-834e-ea4fa4677252")
+	)
+	(polyline
+		(pts
+			(xy 149.86 134.62) (xy 151.13 133.35) (xy 152.4 134.62) (xy 151.13 135.89) (xy 149.86 134.62)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0fca98e5-d7e4-40f3-b8b5-957c5f5402ec")
+	)
+	(polyline
+		(pts
+			(xy 302.26 85.09) (xy 303.53 86.36) (xy 302.26 87.63) (xy 302.26 85.09)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "14291ecd-4539-4451-96ca-1ba28639dfc5")
+	)
+	(polyline
+		(pts
+			(xy 300.99 102.87) (xy 302.26 101.6) (xy 303.53 102.87) (xy 302.26 104.14) (xy 300.99 102.87)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1825c3ba-cdad-4096-abf3-7543811644f7")
+	)
+	(polyline
+		(pts
+			(xy 115.57 200.66) (xy 116.84 199.39) (xy 118.11 200.66) (xy 116.84 201.93) (xy 115.57 200.66)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 140 72 97 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1e81c786-4f01-4f22-b57a-14d9c2134a0b")
+	)
+	(rectangle
+		(start 302.26 201.93)
+		(end 396.24 228.6)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 161 171 174 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "30fdc099-2bf2-4526-a1f5-be4f847fc680")
+	)
+	(polyline
+		(pts
+			(xy 255.27 78.74) (xy 256.54 80.01) (xy 255.27 81.28) (xy 255.27 78.74)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "366df8d2-3a72-47c3-94ec-d8f5451d0704")
+	)
+	(polyline
+		(pts
+			(xy 151.13 156.21) (xy 152.4 157.48) (xy 151.13 158.75) (xy 151.13 156.21)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3722f6f1-6ef7-4d5a-9ab4-c504ef525fdb")
+	)
+	(polyline
+		(pts
+			(xy 302.26 172.72) (xy 303.53 173.99) (xy 302.26 175.26) (xy 302.26 172.72)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 149 101 28 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "402e3039-6b33-4bf9-8a41-7469aff74783")
+	)
+	(polyline
+		(pts
+			(xy 115.57 186.69) (xy 116.84 185.42) (xy 118.11 186.69) (xy 116.84 187.96) (xy 115.57 186.69)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 140 72 97 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "42c27649-5b5e-4ec4-b1da-9616e3dd3035")
+	)
+	(polyline
+		(pts
+			(xy 255.27 172.72) (xy 256.54 173.99) (xy 255.27 175.26) (xy 255.27 172.72)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 149 101 28 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "45ba5330-a5ea-41a7-a493-502d25d5000c")
+	)
+	(polyline
+		(pts
+			(xy 149.86 73.66) (xy 151.13 72.39) (xy 152.4 73.66) (xy 151.13 74.93) (xy 149.86 73.66)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 30 111 107 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50ca23a1-3b7e-4d39-861d-c056c3a4581d")
+	)
+	(polyline
+		(pts
+			(xy 255.27 157.48) (xy 256.54 158.75) (xy 255.27 160.02) (xy 255.27 157.48)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 149 101 28 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5ca6e73a-1911-4682-9412-41d1489937eb")
+	)
+	(polyline
+		(pts
+			(xy 116.84 100.33) (xy 118.11 101.6) (xy 116.84 102.87) (xy 116.84 100.33)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 30 111 107 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5eeefb72-ef28-4d1c-89f6-a2cf12bc28bf")
+	)
+	(polyline
+		(pts
+			(xy 151.13 143.51) (xy 152.4 144.78) (xy 151.13 146.05) (xy 151.13 143.51)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "62fc894d-c4db-4487-835b-092122057be5")
+	)
+	(polyline
+		(pts
+			(xy 302.26 113.03) (xy 303.53 114.3) (xy 302.26 115.57) (xy 302.26 113.03)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "69711670-31ec-4638-b80e-945ff10aacdd")
+	)
+	(polyline
+		(pts
+			(xy 116.84 143.51) (xy 118.11 144.78) (xy 116.84 146.05) (xy 116.84 143.51)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "73a3e6c8-eb90-448d-bb0d-4f4088f6b755")
+	)
+	(polyline
+		(pts
+			(xy 306.07 219.71) (xy 307.34 220.98) (xy 306.07 222.25) (xy 306.07 219.71)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 88 59 135 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "772094d1-768b-41d4-a4de-555c9f4ad2a2")
+	)
+	(polyline
+		(pts
+			(xy 302.26 78.74) (xy 303.53 80.01) (xy 302.26 81.28) (xy 302.26 78.74)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7d8614d2-a109-4c2c-8fe2-7a6ca9d6e5b4")
+	)
+	(polyline
+		(pts
+			(xy 255.27 85.09) (xy 256.54 86.36) (xy 255.27 87.63) (xy 255.27 85.09)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7e3be202-fc00-4e75-8420-f50e2c485700")
+	)
+	(polyline
+		(pts
+			(xy 115.57 73.66) (xy 116.84 72.39) (xy 118.11 73.66) (xy 116.84 74.93) (xy 115.57 73.66)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 30 111 107 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "80fbbffa-7774-4d05-95bc-e462bebfb1ac")
+	)
+	(polyline
+		(pts
+			(xy 255.27 113.03) (xy 256.54 114.3) (xy 255.27 115.57) (xy 255.27 113.03)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8caa1fab-978c-4ab2-8463-27656a33d02f")
+	)
+	(polyline
+		(pts
+			(xy 302.26 157.48) (xy 303.53 158.75) (xy 302.26 160.02) (xy 302.26 157.48)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 149 101 28 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8f4d5d32-0a4b-4128-8e87-79e69554ee23")
+	)
+	(polyline
+		(pts
+			(xy 115.57 134.62) (xy 116.84 133.35) (xy 118.11 134.62) (xy 116.84 135.89) (xy 115.57 134.62)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a5878c70-a957-4f9c-94f8-3f205dfae743")
+	)
+	(polyline
+		(pts
+			(xy 116.84 149.86) (xy 118.11 151.13) (xy 116.84 152.4) (xy 116.84 149.86)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a8f98245-da8d-4438-9a81-8e1a550cae55")
+	)
+	(polyline
+		(pts
+			(xy 116.84 156.21) (xy 118.11 157.48) (xy 116.84 158.75) (xy 116.84 156.21)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ab6da372-d4c7-428b-b800-72d6d80aaeff")
+	)
+	(polyline
+		(pts
+			(xy 304.8 213.36) (xy 306.07 212.09) (xy 307.34 213.36) (xy 306.07 214.63) (xy 304.8 213.36)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 88 59 135 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "aea7d00e-a0ce-41f7-a4c1-94473ae40b6f")
+	)
+	(polyline
+		(pts
+			(xy 149.86 200.66) (xy 151.13 199.39) (xy 152.4 200.66) (xy 151.13 201.93) (xy 149.86 200.66)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 140 72 97 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b79bac94-1ac5-4da7-b42d-e58ec6e27cc0")
+	)
+	(polyline
+		(pts
+			(xy 255.27 72.39) (xy 256.54 73.66) (xy 255.27 74.93) (xy 255.27 72.39)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c56d976f-0c6a-4010-b6b0-0c02f0f03902")
+	)
+	(polyline
+		(pts
+			(xy 302.26 72.39) (xy 303.53 73.66) (xy 302.26 74.93) (xy 302.26 72.39)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c6ee9409-06d6-4ae1-b324-e47cb33bef5d")
+	)
+	(polyline
+		(pts
+			(xy 151.13 100.33) (xy 152.4 101.6) (xy 151.13 102.87) (xy 151.13 100.33)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 30 111 107 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c9b30629-656b-4ffe-8668-6a76f2ab9463")
+	)
+	(polyline
+		(pts
+			(xy 149.86 186.69) (xy 151.13 185.42) (xy 152.4 186.69) (xy 151.13 187.96) (xy 149.86 186.69)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 140 72 97 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d175d3a1-3146-45c7-81bc-bed914928fd6")
+	)
+	(polyline
+		(pts
+			(xy 254 102.87) (xy 255.27 101.6) (xy 256.54 102.87) (xy 255.27 104.14) (xy 254 102.87)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d3272197-f06b-4f18-a64a-1741a786cb69")
+	)
+	(polyline
+		(pts
+			(xy 302.26 165.1) (xy 303.53 166.37) (xy 302.26 167.64) (xy 302.26 165.1)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 149 101 28 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d9c421f4-58f0-4eaa-aacb-2b81b5190794")
+	)
+	(polyline
+		(pts
+			(xy 302.26 91.44) (xy 303.53 92.71) (xy 302.26 93.98) (xy 302.26 91.44)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "df9e9f98-b166-4e86-8d74-40c78329a79d")
+	)
+	(polyline
+		(pts
+			(xy 255.27 91.44) (xy 256.54 92.71) (xy 255.27 93.98) (xy 255.27 91.44)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "eb211432-eb42-479a-adb5-b5d20277945f")
+	)
+	(polyline
+		(pts
+			(xy 255.27 165.1) (xy 256.54 166.37) (xy 255.27 167.64) (xy 255.27 165.1)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 149 101 28 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fa9a69b5-6864-4323-abf2-8d49ec494288")
+	)
+	(text "+5V p.10  |  +3V3 p.5–10  (3.3 V-only)"
+		(exclude_from_sim no)
+		(at 154.94 41.91 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6146 1.6146)
+				(color 143 96 44 1)
+			)
+			(justify left top)
+		)
+		(uuid "0836b1a7-75cf-414f-847e-408879023917")
+	)
+	(text "ETH_NRST"
+		(exclude_from_sim no)
+		(at 114.3 101.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 30 111 107 1)
+			)
+			(justify right)
+		)
+		(uuid "0f23b440-08b5-41e7-a9f4-561405886b84")
+	)
+	(text "CLK_10M_TIM2_ETR"
+		(exclude_from_sim no)
+		(at 304.8 86.36 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify left)
+		)
+		(uuid "11f3138b-8be5-44a4-84d2-6959bc5952c2")
+	)
+	(text "LOCAL_1PPS_IN"
+		(exclude_from_sim no)
+		(at 252.73 166.37 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 149 101 28 1)
+			)
+			(justify right)
+		)
+		(uuid "1332ce71-e12c-4e20-a913-524f6950ecf9")
+	)
+	(text "LED_CTRL"
+		(exclude_from_sim no)
+		(at 153.67 200.66 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 140 72 97 1)
+			)
+			(justify left)
+		)
+		(uuid "1410edf1-d5ee-4571-afcc-838e7416d10d")
+	)
+	(text "LED_1_RED / LED_2_GRN\nLED_3_YEL / LED_4_RED"
+		(exclude_from_sim no)
+		(at 29.21 204.47 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5795 1.5795)
+				(color 140 72 97 1)
+			)
+			(justify left top)
+		)
+		(uuid "166c519a-e137-4e5c-85a5-caca1896fcda")
+	)
+	(text "GNSS_EXTINT"
+		(exclude_from_sim no)
+		(at 153.67 151.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 49 92 145 1)
+			)
+			(justify left)
+		)
+		(uuid "1a35ea4f-285d-4624-8734-504644a814c4")
+	)
+	(text "Sheet ports reference global nets; bundles group named signals."
+		(exclude_from_sim no)
+		(at 25.4 231.14 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.755 1.755)
+				(color 76 89 95 1)
+			)
+			(justify left top)
+		)
+		(uuid "1b0ec8a2-e9ee-418f-a495-c9019c7833fa")
+	)
+	(text "LOCAL_1PPS_IN"
+		(exclude_from_sim no)
+		(at 304.8 166.37 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 149 101 28 1)
+			)
+			(justify left)
+		)
+		(uuid "1b92a867-b154-46b4-90e0-accdc337c8eb")
+	)
+	(text "GNSS_RESET_N"
+		(exclude_from_sim no)
+		(at 153.67 157.48 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 49 92 145 1)
+			)
+			(justify left)
+		)
+		(uuid "2da89f25-8743-4f64-b065-02b9df0552fb")
+	)
+	(text "I2C_3V3_SCL / I2C_3V3_SDA"
+		(exclude_from_sim no)
+		(at 306.07 107.95 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5795 1.5795)
+				(color 99 64 151 1)
+			)
+			(justify left top)
+		)
+		(uuid "35d515ac-e47c-427b-8f7f-e4c4a9ca90d6")
+	)
+	(text "GNSS_1PPS"
+		(exclude_from_sim no)
+		(at 114.3 144.78 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 49 92 145 1)
+			)
+			(justify right)
+		)
+		(uuid "3cccfd43-b8ff-4806-8bd3-33ff7078e714")
+	)
+	(text "VBUS_USB (p.5) / VBUS_CAN (p.10)"
+		(exclude_from_sim no)
+		(at 154.94 34.29 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6965 1.6965)
+				(color 143 96 44 1)
+			)
+			(justify left top)
+		)
+		(uuid "3d8f0d10-af3c-479b-a10e-6f1c8a79e3fc")
+	)
+	(text "GNSS_UART"
+		(exclude_from_sim no)
+		(at 153.67 134.62 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 49 92 145 1)
+			)
+			(justify left)
+		)
+		(uuid "3e58a9b3-2085-4642-b34c-a2719e1c9729")
+	)
+	(text "Page 10"
+		(exclude_from_sim no)
+		(at 113.03 213.36 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.691 2.691)
+				(bold yes)
+				(color 140 72 97 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "4076b2da-5be3-4790-98dd-4959e2d97bb6")
+	)
+	(text "TRIG_OUT_IN"
+		(exclude_from_sim no)
+		(at 252.73 173.99 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 149 101 28 1)
+			)
+			(justify right)
+		)
+		(uuid "40a28c45-23a8-4e3d-a7d1-177de6feefce")
+	)
+	(text "Page 5"
+		(exclude_from_sim no)
+		(at 251.46 213.36 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.691 2.691)
+				(bold yes)
+				(color 53 99 62 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "486cdc92-70fa-4a9f-b266-881885e51aa3")
+	)
+	(text "CLK_10M_TIM5_ETR"
+		(exclude_from_sim no)
+		(at 252.73 92.71 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify right)
+		)
+		(uuid "4909ab33-7ea5-41b7-80c7-308a77f5da69")
+	)
+	(text "GNSS_RESET_N"
+		(exclude_from_sim no)
+		(at 114.3 157.48 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 49 92 145 1)
+			)
+			(justify right)
+		)
+		(uuid "4b217e4e-271f-40b7-8e8c-7c1c8bdfe742")
+	)
+	(text "CLK_50M_PHY  →  p. 6"
+		(exclude_from_sim no)
+		(at 306.07 124.46 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6965 1.6965)
+				(color 99 64 151 1)
+			)
+			(justify left top)
+		)
+		(uuid "4f095b96-ad7b-426c-ab02-8c1f69774485")
+	)
+	(text "Page 6"
+		(exclude_from_sim no)
+		(at 113.03 110.49 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.691 2.691)
+				(bold yes)
+				(color 30 111 107 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "549d3025-e4bf-44fc-87b3-a72ee37a4df5")
+	)
+	(text "CLK_10M_HSE"
+		(exclude_from_sim no)
+		(at 252.73 73.66 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify right)
+		)
+		(uuid "6173ef3f-6436-4d1e-8d07-c54afbf68d28")
+	)
+	(text "Interface key"
+		(exclude_from_sim no)
+		(at 306.07 204.47 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.106 2.106)
+				(bold yes)
+				(color 40 79 91 1)
+			)
+			(justify left top)
+		)
+		(uuid "6c5ad7a8-1e99-4bce-8c81-9c2108040aa6")
+	)
+	(text "STM32_DAC_OUT"
+		(exclude_from_sim no)
+		(at 252.73 114.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify right)
+		)
+		(uuid "6f4d2f6d-bda2-45f2-a5af-a4304d5273ba")
+	)
+	(text "GNSS_TXD / GNSS_RXD"
+		(exclude_from_sim no)
+		(at 29.21 139.7 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6614 1.6614)
+				(color 49 92 145 1)
+			)
+			(justify left top)
+		)
+		(uuid "702e9702-d4ab-45df-9a8b-5266b758d9a1")
+	)
+	(text "External interfaces"
+		(exclude_from_sim no)
+		(at 25.4 59.69 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.0475 2.0475)
+				(bold yes)
+				(color 76 89 95 1)
+			)
+			(justify left top)
+		)
+		(uuid "73eb35ca-e4c9-4ea1-b905-c8034d0610ae")
+	)
+	(text "CLK_10M_TIM2_ETR"
+		(exclude_from_sim no)
+		(at 252.73 86.36 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify right)
+		)
+		(uuid "76ff372d-6c87-414f-b541-2eb43e654776")
+	)
+	(text "Clock & timing"
+		(exclude_from_sim no)
+		(at 302.26 59.69 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.0475 2.0475)
+				(bold yes)
+				(color 76 89 95 1)
+			)
+			(justify left top)
+		)
+		(uuid "7b0202ca-1558-431c-8525-558238f22573")
+	)
+	(text "GNSS_UART"
+		(exclude_from_sim no)
+		(at 114.3 134.62 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 49 92 145 1)
+			)
+			(justify right)
+		)
+		(uuid "7d74d6e8-8121-4091-a6af-beffa73a245c")
+	)
+	(text "Page 9"
+		(exclude_from_sim no)
+		(at 392.43 189.23 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.691 2.691)
+				(bold yes)
+				(color 149 101 28 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "7fe93514-cc98-470c-909b-eb9dd6b23b42")
+	)
+	(text "CAN_CTRL"
+		(exclude_from_sim no)
+		(at 114.3 186.69 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 140 72 97 1)
+			)
+			(justify right)
+		)
+		(uuid "803336d3-b4fb-4a30-bffd-ea4ae38dfa14")
+	)
+	(text "CLK_10M_HSE"
+		(exclude_from_sim no)
+		(at 304.8 73.66 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify left)
+		)
+		(uuid "83ebf1e3-b498-4d73-ac4f-31a94059f173")
+	)
+	(text "Controller"
+		(exclude_from_sim no)
+		(at 151.13 59.69 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.0475 2.0475)
+				(bold yes)
+				(color 76 89 95 1)
+			)
+			(justify left top)
+		)
+		(uuid "884475d6-8630-42bd-b68d-0cf36c360cab")
+	)
+	(text "I2C_3V3"
+		(exclude_from_sim no)
+		(at 252.73 102.87 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify right)
+		)
+		(uuid "8971591d-70ac-4731-a683-0dc1f49f6f12")
+	)
+	(text "Named signal bundle"
+		(exclude_from_sim no)
+		(at 325.12 213.36 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6965 1.6965)
+				(color 32 45 51 1)
+			)
+			(justify left)
+		)
+		(uuid "8e61ce85-1f4d-4c25-908d-e22f37181fff")
+	)
+	(text "SAMP_CLK_IN"
+		(exclude_from_sim no)
+		(at 304.8 158.75 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 149 101 28 1)
+			)
+			(justify left)
+		)
+		(uuid "90bb611a-997c-497a-aef9-9c5c0893a3ce")
+	)
+	(text "CAN_TX / CAN_RX / CAN_STB"
+		(exclude_from_sim no)
+		(at 29.21 191.77 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.5795 1.5795)
+				(color 140 72 97 1)
+			)
+			(justify left top)
+		)
+		(uuid "9978aab0-7bd7-4642-bfb8-f5abfe462787")
+	)
+	(text "CLK_50M_MAC"
+		(exclude_from_sim no)
+		(at 252.73 80.01 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify right)
+		)
+		(uuid "99c7c8b0-7ca9-4b6a-87cd-545ede6670ef")
+	)
+	(text "CAN_CTRL"
+		(exclude_from_sim no)
+		(at 153.67 186.69 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 140 72 97 1)
+			)
+			(justify left)
+		)
+		(uuid "9a770be2-a86e-48f9-b148-3fc50ad3ea40")
+	)
+	(text "LED_CTRL"
+		(exclude_from_sim no)
+		(at 114.3 200.66 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 140 72 97 1)
+			)
+			(justify right)
+		)
+		(uuid "a2fc262d-91e5-47ef-a508-26686e4c19e1")
+	)
+	(text "GNSS_EXTINT"
+		(exclude_from_sim no)
+		(at 114.3 151.13 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 49 92 145 1)
+			)
+			(justify right)
+		)
+		(uuid "a407a350-4fef-4c05-8b6b-6a659356f957")
+	)
+	(text "Page 8"
+		(exclude_from_sim no)
+		(at 392.43 130.81 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.691 2.691)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a8e75368-9000-407b-9af3-5afefa31ac0e")
+	)
+	(text "RMII / MDIO"
+		(exclude_from_sim no)
+		(at 114.3 73.66 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 30 111 107 1)
+			)
+			(justify right)
+		)
+		(uuid "adac5840-7d1a-4824-b624-470eb76a76ec")
+	)
+	(text "+3V3"
+		(exclude_from_sim no)
+		(at 205.74 59.69 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.872 1.872)
+				(bold yes)
+				(color 143 96 44 1)
+			)
+			(justify left top)
+		)
+		(uuid "b3f7ae38-ad5d-4b22-a546-3f9921a43572")
+	)
+	(text "RMII / MDIO"
+		(exclude_from_sim no)
+		(at 153.67 73.66 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 30 111 107 1)
+			)
+			(justify left)
+		)
+		(uuid "b45ae844-c9fc-4f7f-bc1c-13fd71285f7c")
+	)
+	(text "GNSS_1PPS"
+		(exclude_from_sim no)
+		(at 153.67 144.78 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 49 92 145 1)
+			)
+			(justify left)
+		)
+		(uuid "b6384af8-3188-44cf-a6e3-9562027d450f")
+	)
+	(text "Page 4"
+		(exclude_from_sim no)
+		(at 251.46 49.53 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.691 2.691)
+				(bold yes)
+				(color 143 96 44 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b644e1cd-1513-40f0-98ea-50fa5357539f")
+	)
+	(text "ETH_NRST"
+		(exclude_from_sim no)
+		(at 153.67 101.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 30 111 107 1)
+			)
+			(justify left)
+		)
+		(uuid "ba59dbe4-b906-4c32-bb4d-34a3eebe00db")
+	)
+	(text "I2C_3V3"
+		(exclude_from_sim no)
+		(at 304.8 102.87 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify left)
+		)
+		(uuid "bc3bdf55-9751-415c-81c4-e3f1a6cac891")
+	)
+	(text "ETH_TXEN, TXD0, TXD1\nETH_CRS_DV, RXD0, RXD1\nETH_MDC, ETH_MDIO"
+		(exclude_from_sim no)
+		(at 29.21 81.28 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.7316 1.7316)
+				(color 30 111 107 1)
+			)
+			(justify left top)
+		)
+		(uuid "c6bd15b6-aa38-46af-aee1-0563ad5518f1")
+	)
+	(text "TRIG_OUT_IN"
+		(exclude_from_sim no)
+		(at 304.8 173.99 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 149 101 28 1)
+			)
+			(justify left)
+		)
+		(uuid "cfee6e28-ce2f-4e24-8a53-e08afdb1ec77")
+	)
+	(text "CLK_50M_PHY  ←  p. 8"
+		(exclude_from_sim no)
+		(at 29.21 101.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6146 1.6146)
+				(color 99 64 151 1)
+			)
+			(justify left top)
+		)
+		(uuid "d197610e-5884-4b59-a472-771c6b1d5bb2")
+	)
+	(text "STM32_DAC_OUT"
+		(exclude_from_sim no)
+		(at 304.8 114.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify left)
+		)
+		(uuid "d1a40f58-f90c-4a22-a3f7-5434c71b5783")
+	)
+	(text "CLK_50M_MAC"
+		(exclude_from_sim no)
+		(at 304.8 80.01 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify left)
+		)
+		(uuid "d912cdd2-a6b3-4e3d-a51b-a6514ff29ddb")
+	)
+	(text "03   Project architecture"
+		(exclude_from_sim no)
+		(at 209.55 20.32 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 6 6)
+				(bold yes)
+				(color 40 79 91 1)
+			)
+		)
+		(uuid "da377964-2646-48bd-a966-6a52f4d864b7")
+	)
+	(text "CLK_10M_VCXO"
+		(exclude_from_sim no)
+		(at 353.06 143.51 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.755 1.755)
+				(color 99 64 151 1)
+			)
+			(justify left)
+		)
+		(uuid "e3fc78db-8cee-4912-adcb-cc5d9e2ce3bc")
+	)
+	(text "CLK_10M_TIM5_ETR"
+		(exclude_from_sim no)
+		(at 304.8 92.71 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 99 64 151 1)
+			)
+			(justify left)
+		)
+		(uuid "e62bc944-a6b9-498e-a7ad-a34baf18de05")
+	)
+	(text "Page 7"
+		(exclude_from_sim no)
+		(at 113.03 163.83 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.691 2.691)
+				(bold yes)
+				(color 49 92 145 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e9fb6bab-e3ea-41a4-9705-95db911a4ef1")
+	)
+	(text "Individual net"
+		(exclude_from_sim no)
+		(at 325.12 220.98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6965 1.6965)
+				(color 32 45 51 1)
+			)
+			(justify left)
+		)
+		(uuid "f3c25b6a-44d4-44de-b8be-f309c16bd132")
+	)
+	(text "SAMP_CLK_IN"
+		(exclude_from_sim no)
+		(at 252.73 158.75 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9422 1.9422)
+				(bold yes)
+				(color 149 101 28 1)
+			)
+			(justify right)
+		)
+		(uuid "f9451143-735f-447c-b147-484c4799f175")
+	)
+	(polyline
+		(pts
+			(xy 116.84 186.69) (xy 151.13 186.69)
+		)
+		(stroke
+			(width 0.92)
+			(type solid)
+			(color 140 72 97 1)
+		)
+		(uuid "107d1c36-8157-43b8-a0c6-4236a4d05d14")
+	)
+	(polyline
+		(pts
+			(xy 255.27 158.75) (xy 302.26 158.75)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 149 101 28 1)
+		)
+		(uuid "1a3969f4-ba9f-4a42-b6ab-458fdba47c3c")
+	)
+	(polyline
+		(pts
+			(xy 116.84 144.78) (xy 151.13 144.78)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(uuid "20ff6142-4e8e-4356-bfd5-3271d38779bd")
+	)
+	(polyline
+		(pts
+			(xy 306.07 220.98) (xy 321.31 220.98)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 88 59 135 1)
+		)
+		(uuid "2f101c91-c536-4ac1-a9cf-28a7e828ff04")
+	)
+	(polyline
+		(pts
+			(xy 116.84 151.13) (xy 151.13 151.13)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(uuid "3d274f95-da16-4b9a-af98-db077df8a034")
+	)
+	(polyline
+		(pts
+			(xy 255.27 73.66) (xy 302.26 73.66)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(uuid "3da7ec3a-1e32-49d2-bdf2-eb0d778d8272")
+	)
+	(polyline
+		(pts
+			(xy 116.84 134.62) (xy 151.13 134.62)
+		)
+		(stroke
+			(width 0.92)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(uuid "6eb01cd0-9f39-4453-80cf-38f97e3b949a")
+	)
+	(polyline
+		(pts
+			(xy 255.27 166.37) (xy 302.26 166.37)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 149 101 28 1)
+		)
+		(uuid "73f2d954-b64e-47a7-80c6-fa3434ef839f")
+	)
+	(polyline
+		(pts
+			(xy 116.84 73.66) (xy 151.13 73.66)
+		)
+		(stroke
+			(width 0.92)
+			(type solid)
+			(color 30 111 107 1)
+		)
+		(uuid "86547c70-758a-4817-9848-304fa5321730")
+	)
+	(polyline
+		(pts
+			(xy 255.27 114.3) (xy 302.26 114.3)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(uuid "9fd9c3cb-e1cf-4186-a289-c5d36906e55b")
+	)
+	(polyline
+		(pts
+			(xy 116.84 157.48) (xy 151.13 157.48)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(uuid "a1d69628-f577-4e11-a87d-99217f866a09")
+	)
+	(polyline
+		(pts
+			(xy 203.2 53.34) (xy 203.2 66.04)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 143 96 44 1)
+		)
+		(uuid "b0368a65-6072-4e27-b9cc-bd4f81180e7d")
+	)
+	(polyline
+		(pts
+			(xy 306.07 213.36) (xy 321.31 213.36)
+		)
+		(stroke
+			(width 0.92)
+			(type solid)
+			(color 88 59 135 1)
+		)
+		(uuid "b7e650ad-4ffb-453b-8e5e-350a5cd9abe4")
+	)
+	(polyline
+		(pts
+			(xy 350.52 134.62) (xy 350.52 151.13)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(uuid "b88ab340-208a-4681-83bc-5dd11247c292")
+	)
+	(polyline
+		(pts
+			(xy 255.27 92.71) (xy 302.26 92.71)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(uuid "b8cb787a-3fce-4814-9c7e-51e0cbfb6d54")
+	)
+	(polyline
+		(pts
+			(xy 255.27 86.36) (xy 302.26 86.36)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(uuid "c3298f28-d2f9-4a80-9627-9623d0c74919")
+	)
+	(polyline
+		(pts
+			(xy 116.84 200.66) (xy 151.13 200.66)
+		)
+		(stroke
+			(width 0.92)
+			(type solid)
+			(color 140 72 97 1)
+		)
+		(uuid "e239d5a9-abf0-43fe-a1af-d0ffe691f977")
+	)
+	(polyline
+		(pts
+			(xy 255.27 102.87) (xy 302.26 102.87)
+		)
+		(stroke
+			(width 0.92)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(uuid "efb88d04-1779-41d5-83d7-fcc12fa90626")
+	)
+	(polyline
+		(pts
+			(xy 255.27 80.01) (xy 302.26 80.01)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(uuid "f940d459-0b95-4aa2-bd07-393ffabc3bdc")
+	)
+	(polyline
+		(pts
+			(xy 116.84 101.6) (xy 151.13 101.6)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 30 111 107 1)
+		)
+		(uuid "fae8b909-f20c-4acd-bf48-4d10e436c99d")
+	)
+	(polyline
+		(pts
+			(xy 255.27 173.99) (xy 302.26 173.99)
+		)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 149 101 28 1)
+		)
+		(uuid "fc663e3b-fe75-403a-b23f-0127e4c74a1a")
+	)
+	(sheet
+		(at 151.13 30.48)
+		(size 104.14 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 143 96 44 1)
+		)
+		(fill
+			(color 243 239 213 1)
+		)
+		(uuid "a1000004-552c-44f7-9135-6f0d8e8e0f01")
+		(property "Sheetname" "Power - OR-ing, eFuse & 3.3V LDO"
+			(at 151.13 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.65 1.65)
+					(bold yes)
+					(color 40 79 91 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_Power.kicad_sch"
+			(at 151.13 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1 1)
+					(color 76 89 95 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DrifTicks-REV1.1"
+				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 151.13 66.04)
+		(size 104.14 151.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 53 99 62 1)
+		)
+		(fill
+			(color 222 239 222 1)
+		)
+		(uuid "a1000005-552c-44f7-9135-6f0d8e8e0f01")
+		(property "Sheetname" "MCU - STM32H725, USB-C & STDC14"
+			(at 151.13 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.65 1.65)
+					(bold yes)
+					(color 40 79 91 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_MCU_USB_Debug.kicad_sch"
+			(at 151.13 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1 1)
+					(color 76 89 95 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DrifTicks-REV1.1"
+				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 66.04)
+		(size 91.44 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 30 111 107 1)
+		)
+		(fill
+			(color 218 240 236 1)
+		)
+		(uuid "a1000006-552c-44f7-9135-6f0d8e8e0f01")
+		(property "Sheetname" "Interface - 10/100 Ethernet PHY"
+			(at 25.4 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.65 1.65)
+					(bold yes)
+					(color 40 79 91 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_Ethernet.kicad_sch"
+			(at 25.4 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1 1)
+					(color 76 89 95 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DrifTicks-REV1.1"
+				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 127)
+		(size 91.44 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 49 92 145 1)
+		)
+		(fill
+			(color 220 235 250 1)
+		)
+		(uuid "a1000007-552c-44f7-9135-6f0d8e8e0f01")
+		(property "Sheetname" "GNSS - MAX-M10M & Active Antenna"
+			(at 25.4 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.65 1.65)
+					(bold yes)
+					(color 40 79 91 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_GNSS_Antenna.kicad_sch"
+			(at 25.4 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1 1)
+					(color 76 89 95 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DrifTicks-REV1.1"
+				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 302.26 66.04)
+		(size 93.98 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 99 64 151 1)
+		)
+		(fill
+			(color 232 223 246 1)
+		)
+		(uuid "a1000008-552c-44f7-9135-6f0d8e8e0f01")
+		(property "Sheetname" "Clock Tree - DAC, VCXO & 50MHz XO"
+			(at 302.26 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.65 1.65)
+					(bold yes)
+					(color 40 79 91 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_ClockTree_DPLL.kicad_sch"
+			(at 302.26 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1 1)
+					(color 76 89 95 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DrifTicks-REV1.1"
+				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 302.26 151.13)
+		(size 93.98 41.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 149 101 28 1)
+		)
+		(fill
+			(color 249 235 208 1)
+		)
+		(uuid "a1000009-552c-44f7-9135-6f0d8e8e0f01")
+		(property "Sheetname" "Outputs - 4x 50 Ohm BNC Drivers"
+			(at 302.26 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.65 1.65)
+					(bold yes)
+					(color 40 79 91 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_BNC_Outputs.kicad_sch"
+			(at 302.26 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1 1)
+					(color 76 89 95 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DrifTicks-REV1.1"
+				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 179.07)
+		(size 91.44 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 140 72 97 1)
+		)
+		(fill
+			(color 247 224 230 1)
+		)
+		(uuid "a1000010-552c-44f7-9135-6f0d8e8e0f01")
+		(property "Sheetname" "CAN-FD, Status LEDs & Mechanical"
+			(at 25.4 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.65 1.65)
+					(bold yes)
+					(color 40 79 91 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "07_CAN_LEDs_Mech.kicad_sch"
+			(at 25.4 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1 1)
+					(color 76 89 95 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DrifTicks-REV1.1"
+				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "3")
+		)
+	)
+)
