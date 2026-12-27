@@ -1,0 +1,40 @@
+* DrifTicks REV1 — Sim 4: 4x Parallel 50-Ohm BNC Output Stage (SN74LVC2G34 + 2x 82R + ESD7L + 1m RG-58)
+* Compares 3 lab loads in parallel identical channels:
+*   Ch1: Hi-Z DAQ (1M || 15pF)
+*   Ch2: DS345 / 1k (1k || 20pF)
+*   Ch3: 50-Ohm terminated scope/counter (50R)
+
+* 10 MHz 3.3V CMOS clock (tr=tf=1.5ns)
+Vclk clk_in 0 PULSE(0 3.3 5n 1.5n 1.5n 48.5n 100n)
+
+* --- Channel 1: Hi-Z DAQ ---
+R_g1a clk_in g1a_out 8
+R_g1b clk_in g1b_out 8
+R22_1 g1a_out bnc_src_hiz 82
+R23_1 g1b_out bnc_src_hiz 82
+C_esd1 bnc_src_hiz 0 0.5p
+T1 bnc_src_hiz 0 bnc_far_hiz 0 Z0=50 TD=5n
+R_hiz bnc_far_hiz 0 1Meg
+C_hiz bnc_far_hiz 0 15p
+
+* --- Channel 2: 1k || 20pF (DS345) ---
+R_g2a clk_in g2a_out 8
+R_g2b clk_in g2b_out 8
+R22_2 g2a_out bnc_src_1k 82
+R23_2 g2b_out bnc_src_1k 82
+C_esd2 bnc_src_1k 0 0.5p
+T2 bnc_src_1k 0 bnc_far_1k 0 Z0=50 TD=5n
+R_1k bnc_far_1k 0 1k
+C_1k bnc_far_1k 0 20p
+
+* --- Channel 3: 50-Ohm Terminated ---
+R_g3a clk_in g3a_out 8
+R_g3b clk_in g3b_out 8
+R22_3 g3a_out bnc_src_50 82
+R23_3 g3b_out bnc_src_50 82
+C_esd3 bnc_src_50 0 0.5p
+T3 bnc_src_50 0 bnc_far_50 0 Z0=50 TD=5n
+R_50 bnc_far_50 0 50
+
+.tran 0 160n 0 0.1n
+.end

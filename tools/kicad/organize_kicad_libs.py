@@ -15,75 +15,24 @@ from pathlib import Path, PurePosixPath
 from zipfile import ZipFile
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from tools.kicad_common.sexp import (
+    TOKEN,
+    children,
+    dump,
+    parse,
+    quoted,
+    value,
+    walk,
+)
+
 LIBRARIES = PROJECT_ROOT / 'hardware/electronics/libraries'
 MODEL_PREFIX = '${HPC_LIBRARY}/3dmodels'
 REMOVE_FIELDS = {'Mouser Price/Stock', 'Manufacturer_Name', 'Height'}
 PART_FIELDS = {'Mouser Part Number', 'Manufacturer_Part_Number'}
 GRAPHICS = {'rectangle', 'polyline', 'circle', 'arc', 'text', 'bezier', 'pin'}
-TOKEN = re.compile(r'\s+|;[^\n]*|"(?:\\.|[^"\\])*"|[()]|[^\s()";]+')
-
-
-def quoted(value: str) -> str:
-    return json.dumps(value, ensure_ascii=False)
-
-
-def value(atom: str) -> str:
-    return json.loads(atom) if atom.startswith('"') else atom
-
-
-def parse(text: str) -> list:
-    """Read balanced KiCad S-expressions, including quoted parentheses and escapes."""
-    stack, roots = [], []
-    position = 0
-    for match in TOKEN.finditer(text.lstrip('\ufeff')):
-        if match.start() != position:
-            raise ValueError('Invalid S-expression token')
-        position = match.end()
-        token = match.group()
-        if token.isspace() or token.startswith(';'):
-            continue
-        if token == '(':
-            node = []
-            (stack[-1] if stack else roots).append(node)
-            stack.append(node)
-        elif token == ')':
-            if not stack:
-                raise ValueError('Unbalanced closing parenthesis')
-            stack.pop()
-        else:
-            if not stack:
-                raise ValueError('Atom outside S-expression')
-            stack[-1].append(token)
-    if stack or len(roots) != 1 or position != len(text.lstrip('\ufeff')):
-        raise ValueError('Expected one balanced S-expression')
-    return roots[0]
-
-
-def dump(node: list, level: int = 0) -> str:
-    head = []
-    children = []
-    for item in node:
-        if isinstance(item, list):
-            children.append(dump(item, level + 1))
-        elif children:
-            children.append('  ' * (level + 1) + item)
-        else:
-            head.append(item)
-    if not children:
-        return '  ' * level + '(' + ' '.join(head) + ')'
-    return ('  ' * level + '(' + ' '.join(head) + '\n' + '\n'.join(children)
-            + '\n' + '  ' * level + ')')
-
-
-def children(node: list, tag: str) -> list[list]:
-    return [x for x in node if isinstance(x, list) and x and x[0] == tag]
-
-
-def walk(node: list):
-    yield node
-    for item in node:
-        if isinstance(item, list):
-            yield from walk(item)
 
 
 def property_node(name: str, text: str, y: float = 0, hidden: bool = True) -> list:

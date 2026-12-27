@@ -1,0 +1,41 @@
+* DrifTicks REV1 — Sim 2A: 3-Pin Active Antenna Supervisor (Open / Normal / Short Sweep)
+* U4 MIC2091-1YM5 (100mA hardware current limit, Ron=0.6R) -> R1=10R (1W) -> Active Antenna
+* R3=560R / R4=100k -> V_ANT_REF = 0.99443 * V_ANT_SW
+* U2 TS3021AILT (Vos_max = +/-2mV) -> U3A NC7WZ07 -> ANT_DETECT
+* V_ANT_SENSE -> U3B NC7WZ07 (V_IL/V_IH ~ 1.65V) -> ANT_SHORT_N
+
+V3v3 v33 0 DC 3.3
+* MIC2091-1YM5 behavioral high-side current-limited switch (100mA limit, Ron=0.6R)
+B_u4 v33 v_ant_sw I=max(0, min(0.100, (V(v33)-V(v_ant_sw))/0.6))
+C5 v_ant_sw 0 2.2u Rser=20m
+
+* R1 10R current sense shunt (1W RCL1218) + L1 27nH + C2 10nF
+R1 v_ant_sw v_ant_sense 10
+C2 v_ant_sense 0 10n
+
+* Reference divider R3=560R, R4=100k
+R3 v_ant_sw v_ant_ref 560
+R4 v_ant_ref 0 100k
+
+* Swept antenna load current: 0mA -> 120mA (over 12ms -> 10mA/ms)
+* Model as voltage-controlled conductance so when MIC2091 limits at 100mA, v_ant_sense collapses cleanly!
+V_isweep i_cmd 0 PWL(0 0 12m 0.120)
+B_ant v_ant_sense 0 I=min(V(i_cmd), V(v_ant_sense)/2.0)
+
+* U2 TS3021AILT comparator (nominal Vos=0, plus +/-2mV corner outputs!)
+* Polarity: IN+ = V_ANT_REF, IN- = V_ANT_SENSE -> OUT HIGH when V_ANT_REF > V_ANT_SENSE (I_ANT > I_OPEN -> antenna present!)
+B_det_nom ant_det_nom 0 V=if(V(v_ant_ref) > V(v_ant_sense), 3.3, 0)
+B_det_lo  ant_det_lo  0 V=if((V(v_ant_ref) - 2m) > V(v_ant_sense), 3.3, 0)
+B_det_hi  ant_det_hi  0 V=if((V(v_ant_ref) + 2m) > V(v_ant_sense), 3.3, 0)
+
+* U3B NC7WZ07 open-drain buffer (active-LOW short detect when V_ANT_SENSE < 1.65V)
+B_short ant_short_n 0 V=if(V(v_ant_sense) > 1.65, 3.3, 0)
+
+* U4 MIC2091 FAULT_N (active-LOW when in 100mA current limit, i.e., V(v33)-V(v_ant_sw) > 0.15V)
+B_fault ant_fault_n 0 V=if((V(v33)-V(v_ant_sw)) > 0.15, 0, 3.3)
+
+* Instantaneous R1 power dissipation (W)
+B_pr1 p_r1 0 V=(V(v_ant_sw)-V(v_ant_sense))*(V(v_ant_sw)-V(v_ant_sense))/10.0
+
+.tran 0 12m 0 5u
+.end

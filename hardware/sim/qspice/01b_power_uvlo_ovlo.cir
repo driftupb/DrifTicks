@@ -1,0 +1,19 @@
+* DrifTicks REV1 — Sim 1B: TPS259630 UVLO (4.26V) & OVLO (5.50V) Protection Window
+* Sweeps OR_5V from 0V -> 6.5V -> 0V to verify exact trip thresholds & downstream +5V clamping
+
+Vin or_5v 0 PWL(0 0 25m 6.5 50m 0)
+R68 or_5v en_uvlo 27k
+R69 en_uvlo ovlo 2.4k
+R70 ovlo 0 8.2k
+
+* TPS259630 comparator window with realistic 50mV hysteresis on UVLO/OVLO (~15mV at pin)
+B_ef_en ef_en 0 V=if((V(en_uvlo)>1.20) & (V(ovlo)<1.20), 1, 0)
+R_ef_filt ef_en ef_filt 1k
+C_ef_filt ef_filt 0 10n
+B_ef_i or_5v v5_out I=if(V(ef_filt)>0.5, max(0, min(1.0, (V(or_5v)-V(v5_out))/0.089)), 0)
+
+C9 v5_out 0 4.7u Rser=15m
+R_load v5_out 0 25
+
+.tran 0 50m 0 20u
+.end

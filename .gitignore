@@ -1,2 +1,12 @@
+/archive/
 /hardware/DriftTicks-REV1/DrifTicks-REV1-backups
 *.zip
+__pycache__/
+*.pyc
+~*.lck
+*.kicad_prl
+*.bak
+*.qraw
+*.log
+*.aux
+

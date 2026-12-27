@@ -1,0 +1,12 @@
+* DrifTicks REV1 — Sim 3A & 3B: VCXO Disciplining Loop Filter (R13=1k, C15=2.2uF)
+* DAC60501 -> R12(0R) -> R13(1k) + C15(2.2uF) -> XLH53V010 VC input (100k || 10pF)
+
+Vdac dac_out 0 PULSE(0 1.65 0.5m 1u 1u 30m 60m) AC 1
+R12 dac_out r13_in 10m
+R13 r13_in vcxo_vc 1k
+C15 vcxo_vc 0 2.2u Rser=20m
+R_vcxo vcxo_vc 0 100k
+C_vcxo vcxo_vc 0 10p
+
+.tran 0 28m 0 20u
+.end

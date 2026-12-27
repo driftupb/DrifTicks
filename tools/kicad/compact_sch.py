@@ -12,18 +12,31 @@ Key layout principles encoded:
 from __future__ import annotations
 
 import copy
+import base64
 import json
 import math
 import re
 import subprocess
+import sys
 import uuid
 from pathlib import Path
 
-from organize_kicad_libs import children, dump, parse, quoted, value
+_REPO_ROOT = str(Path(__file__).resolve().parents[2])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
-KICAD_SYM_DEFAULT = Path(r"C:\Program Files\KiCad\10.0\share\kicad\symbols")
-KICAD_FP_DEFAULT = Path(r"C:\Program Files\KiCad\10.0\share\kicad\footprints")
-KICAD_CLI_DEFAULT = Path(r"C:\Program Files\KiCad\10.0\bin\kicad-cli.exe")
+from tools.kicad_common.kicad_env import (
+    DEFAULT_KICAD_ROOT,
+    find_kicad_cli,
+    find_kicad_share_dir,
+    run_kicad_cli,
+    stage_kicad_project,
+)
+from tools.kicad_common.sexp import children, dump, parse, quoted, value
+
+KICAD_SYM_DEFAULT = find_kicad_share_dir("symbols", "KICAD10_SYMBOL_DIR")
+KICAD_FP_DEFAULT = find_kicad_share_dir("footprints", "KICAD10_FOOTPRINT_DIR")
+KICAD_CLI_DEFAULT = Path(find_kicad_cli() or str(DEFAULT_KICAD_ROOT / "bin" / "kicad-cli.exe"))
 
 
 def fmt(v: float) -> str:
@@ -140,9 +153,13 @@ class CompactSchBuilder:
         date: str = "",
         comments: list[str] | None = None,
         kicad_sym_dir: Path = KICAD_SYM_DEFAULT,
+        instance_path: str | None = None,
+        page_num: str = "1",
     ):
         self.project_name = project_name
         self.root_uuid = root_uuid
+        self.instance_path = instance_path or f"/{root_uuid}"
+        self.page_num = page_num
         self.paper = paper
         self.title = title
         self.rev = rev
@@ -194,9 +211,12 @@ class CompactSchBuilder:
         val_offset: tuple[float, float, str] = (2.54, 1.27, "left"),
         in_bom: bool = True,
         on_board: bool = True,
+        dnp: bool = False,
         hide_ref: bool = False,
         hide_val: bool = False,
     ) -> dict[str, tuple[float, float]]:
+        if dnp:
+            in_bom = False
         rx, ry, rj = x + ref_offset[0], y + ref_offset[1], ref_offset[2]
         vx, vy, vj = x + val_offset[0], y + val_offset[1], val_offset[2]
         mirror_str = f"\n\t\t(mirror {mirror})" if mirror else ""
@@ -244,14 +264,14 @@ class CompactSchBuilder:
             f'\t\t(exclude_from_sim no)\n'
             f'\t\t(in_bom {"yes" if in_bom else "no"})\n'
             f'\t\t(on_board {"yes" if on_board else "no"})\n'
-            f'\t\t(dnp no)\n'
+            f'\t\t(dnp {"yes" if dnp else "no"})\n'
             f'\t\t(fields_autoplaced no)\n'
             f'\t\t(uuid "{uid()}")\n'
             + "\n".join(props) + "\n"
             + "\n".join(pin_lines) + "\n"
             f'\t\t(instances\n'
             f'\t\t\t(project {q(self.project_name)}\n'
-            f'\t\t\t\t(path "/{self.root_uuid}"\n'
+            f'\t\t\t\t(path {q(self.instance_path)}\n'
             f'\t\t\t\t\t(reference {q(ref)})\n'
             f'\t\t\t\t\t(unit {unit})\n'
             f'\t\t\t\t)\n'
@@ -418,6 +438,198 @@ class CompactSchBuilder:
             f'\t\t\t)\n\t\t\t(justify left top)\n\t\t)\n\t\t(uuid "{uid()}")\n\t)'
         )
 
+    def text_ex(
+        self,
+        text: str,
+        x: float,
+        y: float,
+        size: float = 1.5,
+        bold: bool = False,
+        rgb: tuple[int, int, int] = (10, 10, 12),
+        justify: str = "left",
+        rot: int = 0,
+    ) -> None:
+        r, g, b = rgb
+        b_str = "\n\t\t\t\t(bold yes)" if bold else ""
+        j_str = f"\n\t\t\t(justify {justify})" if justify and justify != "center" else ""
+        self.elements.append(
+            f'\t(text {q(text)}\n\t\t(exclude_from_sim no)\n\t\t(at {fmt(x)} {fmt(y)} {rot})\n'
+            f'\t\t(effects\n\t\t\t(font\n\t\t\t\t(size {fmt(size)} {fmt(size)}){b_str}\n\t\t\t\t(color {r} {g} {b} 1)\n'
+            f'\t\t\t){j_str}\n\t\t)\n\t\t(uuid "{uid()}")\n\t)'
+        )
+
+    def rect(
+        self,
+        x1: float,
+        y1: float,
+        x2: float,
+        y2: float,
+        stroke_rgb: tuple[int, int, int] = (180, 180, 180),
+        stroke_w: float = 0.35,
+        stroke_type: str = "solid",
+        fill_rgba: tuple[int, int, int, float] | None = None,
+    ) -> None:
+        r, g, b = stroke_rgb
+        if fill_rgba is not None:
+            fr, fg, fb, fa = fill_rgba
+            fill_str = f'\t\t(fill\n\t\t\t(type color)\n\t\t\t(color {fr} {fg} {fb} {fa})\n\t\t)\n'
+        else:
+            fill_str = '\t\t(fill\n\t\t\t(type none)\n\t\t)\n'
+        self.elements.append(
+            f'\t(rectangle\n\t\t(start {fmt(x1)} {fmt(y1)})\n\t\t(end {fmt(x2)} {fmt(y2)})\n'
+            f'\t\t(stroke\n\t\t\t(width {fmt(stroke_w)})\n\t\t\t(type {stroke_type})\n\t\t\t(color {r} {g} {b} 1)\n\t\t)\n'
+            f'{fill_str}\t\t(uuid "{uid()}")\n\t)'
+        )
+
+    def polyline(
+        self,
+        pts: list[tuple[float, float]],
+        stroke_rgb: tuple[int, int, int] = (71, 71, 73),
+        stroke_w: float = 0.25,
+        stroke_type: str = "solid",
+    ) -> None:
+        r, g, b = stroke_rgb
+        pts_str = " ".join(f'(xy {fmt(x)} {fmt(y)})' for x, y in pts)
+        self.elements.append(
+            f'\t(polyline\n\t\t(pts {pts_str})\n'
+            f'\t\t(stroke\n\t\t\t(width {fmt(stroke_w)})\n\t\t\t(type {stroke_type})\n\t\t\t(color {r} {g} {b} 1)\n\t\t)\n'
+            f'\t\t(uuid "{uid()}")\n\t)'
+        )
+
+    def note_box(
+        self,
+        x: float,
+        y: float,
+        w: float,
+        h: float,
+        kind: str,
+        title: str,
+        lines: list[str],
+        size: float = 1.15,
+        line_step: float = 2.6,
+    ) -> None:
+        """Amulet-style 5-color Design Note box + DRIFT Onyx/Chartreuse variant."""
+        styles = {
+            "info":     ((150, 150, 155), (250, 250, 250, 1.0), (50, 50, 55)),
+            "debug":    ((230, 126,  34), (254, 249, 240, 1.0), (160, 75, 10)),
+            "caution":  ((212, 172,  13), (254, 252, 235, 1.0), (130, 100, 0)),
+            "critical": ((192,  57,  43), (253, 242, 242, 1.0), (165, 25, 25)),
+            "layout":   (( 31,  97, 141), (240, 247, 252, 1.0), ( 20, 75, 120)),
+            "drift":    (( 10,  10,  12), (247, 255, 214, 1.0), ( 10, 10,  12)),
+        }
+        stroke_rgb, fill_rgba, title_rgb = styles.get(kind, styles["info"])
+        self.rect(x, y, round(x + w, 4), round(y + h, 4), stroke_rgb=stroke_rgb, stroke_w=0.6, fill_rgba=fill_rgba)
+        self.text_ex(title, round(x + 2.0, 4), round(y + 2.6, 4), size=size + 0.1, bold=True, rgb=title_rgb, justify="left")
+        for i, ln in enumerate(lines):
+            self.text_ex(ln, round(x + 2.0, 4), round(y + 5.6 + i * line_step, 4), size=size, bold=False, rgb=(30, 30, 35), justify="left")
+
+    def page_frame(self, title: str, page_num: int, paper: str = "A4") -> None:
+        """Amulet/DRIFT sheet banner: centered title + Chartreuse accent bar + subtle frame."""
+        w = 420.0 if paper == "A3" else 297.0
+        h = 297.0 if paper == "A3" else 210.0
+        cx = round(w / 2.0, 4)
+        self.text_ex(f"[{page_num}] {title}", cx, 16.51, size=3.4 if paper == "A3" else 2.8, bold=True, rgb=(10, 10, 12), justify="center")
+        bar_hw = 58.0 if paper == "A3" else 42.0
+        self.rect(round(cx - bar_hw, 4), 19.6, round(cx + bar_hw, 4), 20.6, stroke_rgb=(204, 255, 0), stroke_w=0.1, fill_rgba=(204, 255, 0, 1.0))
+        self.rect(15.24, 22.86, round(w - 15.24, 4), round(h - 43.18 if paper == "A4" else h - 38.10, 4), stroke_rgb=(200, 200, 205), stroke_w=0.35)
+
+    def image(self, png_path: Path, x: float, y: float, scale: float = 1.0) -> None:
+        b64 = base64.b64encode(png_path.read_bytes()).decode("ascii")
+        chunks = [f'"{b64[i:i+76]}"' for i in range(0, len(b64), 76)]
+        data_str = "\n\t\t\t".join(chunks)
+        self.elements.append(
+            f'\t(image\n\t\t(at {fmt(x)} {fmt(y)})\n\t\t(scale {fmt(scale)})\n\t\t(uuid "{uid()}")\n'
+            f'\t\t(data\n\t\t\t{data_str}\n\t\t)\n\t)'
+        )
+
+    def hlabel(
+        self,
+        name: str,
+        x: float,
+        y: float,
+        shape: str = "bidirectional",
+        rot: int = 0,
+        justify: str = "left",
+    ) -> None:
+        self.elements.append(
+            f'\t(hierarchical_label {q(name)}\n\t\t(shape {shape})\n'
+            f'\t\t(at {fmt(x)} {fmt(y)} {rot})\n\t\t(fields_autoplaced yes)\n'
+            f'\t\t(effects\n\t\t\t(font\n\t\t\t\t(size 1.27 1.27)\n\t\t\t)\n'
+            f'\t\t\t(justify {justify})\n\t\t)\n\t\t(uuid "{uid()}")\n\t)'
+        )
+
+    def glabel(
+        self,
+        name: str,
+        x: float,
+        y: float,
+        shape: str = "bidirectional",
+        rot: int = 0,
+        justify: str = "left",
+    ) -> None:
+        self.elements.append(
+            f'\t(global_label {q(name)}\n\t\t(shape {shape})\n'
+            f'\t\t(at {fmt(x)} {fmt(y)} {rot})\n\t\t(fields_autoplaced yes)\n'
+            f'\t\t(effects\n\t\t\t(font\n\t\t\t\t(size 1.27 1.27)\n\t\t\t)\n'
+            f'\t\t\t(justify {justify})\n\t\t)\n\t\t(uuid "{uid()}")\n\t)'
+        )
+
+    def sheet_block(
+        self,
+        name: str,
+        filename: str,
+        x: float,
+        y: float,
+        w: float,
+        h: float,
+        fill_rgba: tuple[int, int, int, float],
+        stroke_rgb: tuple[int, int, int],
+        pins: list[tuple[str, str, str, float]],
+        sheet_uuid: str,
+        page_num: str,
+    ) -> dict[str, tuple[float, float]]:
+        """Place a KiCad 10 hierarchical (sheet ...) block.
+        `pins` is a list of `(pin_name, shape, side, y_offset)` where `side` is 'L' or 'R'.
+        Returns `{pin_name: (px, py)}` for wiring on the parent sheet!
+        """
+        sr, sg, sb = stroke_rgb
+        fr, fg, fb, fa = fill_rgba
+        pin_coords: dict[str, tuple[float, float]] = {}
+        pin_blocks: list[str] = []
+        for pname, pshape, side, dy in pins:
+            px = x if side == "L" else round(x + w, 4)
+            py = round(y + dy, 4)
+            rot = 180 if side == "L" else 0
+            just = "left" if side == "L" else "right"
+            pin_coords[pname] = (px, py)
+            pin_blocks.append(
+                f'\t\t(pin {q(pname)} {pshape}\n'
+                f'\t\t\t(at {fmt(px)} {fmt(py)} {rot})\n'
+                f'\t\t\t(effects\n\t\t\t\t(font\n\t\t\t\t\t(size 1.143 1.143)\n\t\t\t\t)\n'
+                f'\t\t\t\t(justify {just})\n\t\t\t)\n\t\t\t(uuid "{uid()}")\n\t\t)'
+            )
+        pins_str = ("\n" + "\n".join(pin_blocks)) if pin_blocks else ""
+        block = (
+            f'\t(sheet\n\t\t(at {fmt(x)} {fmt(y)})\n\t\t(size {fmt(w)} {fmt(h)})\n'
+            f'\t\t(exclude_from_sim no)\n\t\t(in_bom yes)\n\t\t(on_board yes)\n\t\t(dnp no)\n'
+            f'\t\t(fields_autoplaced no)\n'
+            f'\t\t(stroke\n\t\t\t(width 0.35)\n\t\t\t(type solid)\n\t\t\t(color {sr} {sg} {sb} 1)\n\t\t)\n'
+            f'\t\t(fill\n\t\t\t(color {fr} {fg} {fb} {fa})\n\t\t)\n'
+            f'\t\t(uuid "{sheet_uuid}")\n'
+            f'\t\t(property "Sheetname" {q(name)}\n\t\t\t(at {fmt(x)} {fmt(round(y - 1.27, 4))} 0)\n'
+            f'\t\t\t(effects\n\t\t\t\t(font\n\t\t\t\t\t(size 1.4 1.4)\n\t\t\t\t\t(bold yes)\n\t\t\t\t\t(color {sr} {sg} {sb} 1)\n\t\t\t\t)\n'
+            f'\t\t\t\t(justify left bottom)\n\t\t\t)\n\t\t)\n'
+            f'\t\t(property "Sheetfile" {q(filename)}\n\t\t\t(at {fmt(x)} {fmt(round(y + h + 1.27, 4))} 0)\n'
+            f'\t\t\t(effects\n\t\t\t\t(font\n\t\t\t\t\t(size 1.0 1.0)\n\t\t\t\t\t(color 90 90 95 1)\n\t\t\t\t)\n'
+            f'\t\t\t\t(justify left top)\n\t\t\t)\n\t\t){pins_str}\n'
+            f'\t\t(instances\n\t\t\t(project {q(self.project_name)}\n'
+            f'\t\t\t\t(path "/{self.root_uuid}"\n\t\t\t\t\t(page {q(page_num)})\n\t\t\t\t)\n'
+            f'\t\t\t)\n\t\t)\n'
+            f'\t)'
+        )
+        self.elements.append(block)
+        return pin_coords
+
     def _split_wires_at_junctions(self) -> list[str]:
         """Split every horizontal/vertical wire at any (junction) strictly inside it
         so KiCad GUI and netlister always treat 4-way & T-junctions as connected endpoints."""
@@ -502,7 +714,7 @@ class CompactSchBuilder:
             f'\t)\n'
             f'\t(lib_symbols\n{lib_str}\n\t)\n'
             f'{elems_str}\n'
-            f'\t(sheet_instances\n\t\t(path "/"\n\t\t\t(page "1")\n\t\t)\n\t)\n'
+            f'\t(sheet_instances\n\t\t(path "/"\n\t\t\t(page {q(self.page_num)})\n\t\t)\n\t)\n'
             f'\t(embedded_fonts no)\n)\n'
         )
         path.write_text(content, encoding="utf-8")
@@ -606,8 +818,12 @@ def audit_schematic(
             fp_path = (proj_fp_dir / f"{fname}.kicad_mod") if (proj_fp_dir and flib == proj_fp_dir.stem) else (KICAD_FP_DEFAULT / f"{flib}.pretty" / f"{fname}.kicad_mod")
             if not fp_path.exists():
                 constraint_violations.append(f"{ref}: footprint missing on disk: {fp}")
-        if re.search(r"\b(0402|0201|01005|1005Metric|0603Metric)\b", fp):
-            constraint_violations.append(f"{ref}: passive < 0603: {fp}")
+        val_str = props.get("Value", "").strip()
+        is_zero_ohm = bool(re.match(r"^0R(\b|\s|$)", val_str, re.IGNORECASE))
+        if re.search(r"\b(0201|01005|0603Metric)\b", fp):
+            constraint_violations.append(f"{ref}: passive < 0402: {fp}")
+        elif not is_zero_ohm and re.search(r"\b(0402|1005Metric)\b", fp):
+            constraint_violations.append(f"{ref}: non-0R passive < 0603: {fp}")
         if ref not in allowed_lga and re.search(r"(BGA|LGA|DFN|QFN|WLCSP|CSP)", fp, re.IGNORECASE):
             constraint_violations.append(f"{ref}: prohibited package: {fp}")
 
@@ -630,11 +846,15 @@ def audit_schematic(
                 crossings += 1
 
     erc_errors, erc_warnings = -1, -1
-    if erc_json_out is not None and KICAD_CLI_DEFAULT.exists():
-        subprocess.run(
-            [str(KICAD_CLI_DEFAULT), "sch", "erc", "--format", "json", "--severity-all", "--output", str(erc_json_out), str(sch_path)],
-            capture_output=True, text=True
-        )
+    cli_exe = find_kicad_cli() or (str(KICAD_CLI_DEFAULT) if KICAD_CLI_DEFAULT.exists() else None)
+    if erc_json_out is not None and cli_exe:
+        with stage_kicad_project(sch_path, prefix="compact_erc_") as (staged_sch, stage_dir):
+            run_kicad_cli(
+                ["sch", "erc", "--format", "json", "--severity-all", "--output", str(erc_json_out), str(staged_sch)],
+                kicad_cli=cli_exe,
+                timeout=120,
+                cwd=stage_dir,
+            )
         if erc_json_out.exists():
             d = json.loads(erc_json_out.read_text(encoding="utf-8"))
             vs = [v for sh in d.get("sheets", []) for v in sh.get("violations", [])]
@@ -680,7 +900,7 @@ def audit_schematic(
                         gnd_wire_collisions += 1
             continue
 
-        if ref.startswith("#"):
+        if ref.startswith("#") and lib_id != "power:PWR_FLAG":
             continue
 
         gb = _lib_sym_graphics_bbox(ls)
@@ -721,7 +941,7 @@ def audit_schematic(
         if val == "GND":
             sym_boxes.append((f"{ref}(GND)", cx - 1.20, cy + 1.20, cx + 1.20, cy + 2.50))
             continue
-        if ref.startswith("#"):
+        if ref.startswith("#") and lib_id != "power:PWR_FLAG":
             continue
         ls = lib_map.get(lib_id)
         if not ls:
@@ -752,11 +972,14 @@ def audit_schematic(
 
     # Export and parse netlist if requested
     nets = {}
-    if netlist_out is not None and KICAD_CLI_DEFAULT.exists():
-        subprocess.run(
-            [str(KICAD_CLI_DEFAULT), "sch", "export", "netlist", "--output", str(netlist_out), str(sch_path)],
-            capture_output=True, text=True
-        )
+    if netlist_out is not None and cli_exe:
+        with stage_kicad_project(sch_path, prefix="compact_net_") as (staged_sch, stage_dir):
+            run_kicad_cli(
+                ["sch", "export", "netlist", "--output", str(netlist_out), str(staged_sch)],
+                kicad_cli=cli_exe,
+                timeout=120,
+                cwd=stage_dir,
+            )
         if netlist_out.exists():
             ntxt = netlist_out.read_text(encoding="utf-8")
             if "(nets" in ntxt:

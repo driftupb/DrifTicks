@@ -1,0 +1,2012 @@
+# Step 0 — freshly generated versus live (26 December 2026)
+
+Direction: regenerated 15.3 -> captured live. UUID and instance-path noise excluded from layout comparison. All manual live files preserved as migration input.
+
+## component differences
+- C1:
+  - generated: {'value': '47p', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://product.samsungsem.com/mlcc/CL10C470JB8NNN.do', 'fields': {'MPN': 'CL10C470JB8NNNC', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://product.samsungsem.com/mlcc/CL10C470JB8NNN.do', 'Description': '47pF 50V C0G 5% 0603 Samsung RF DC block capacitor'}, 'properties': {'MPN': 'CL10C470JB8NNNC', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '47p', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://product.samsungsem.com/mlcc/CL10C470JB8NNN.do', 'fields': {'MPN': 'CL10C470JB8NNNC', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://product.samsungsem.com/mlcc/CL10C470JB8NNN.do', 'Description': '47pF 50V C0G 5% 0603 Samsung RF DC block capacitor'}, 'properties': {'MPN': 'CL10C470JB8NNNC', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C10:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C11:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C12:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C13:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C14:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C15:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C16:
+  - generated: {'value': '10n', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'fields': {'MPN': 'GCM188R71H103KA37J', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'Description': '10nF 50V X7R 10% 0603 Murata AEC-Q200 bypass capacitor'}, 'properties': {'MPN': 'GCM188R71H103KA37J', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '10n', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'fields': {'MPN': 'GCM188R71H103KA37J', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'Description': '10nF 50V X7R 10% 0603 Murata AEC-Q200 bypass capacitor'}, 'properties': {'MPN': 'GCM188R71H103KA37J', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C17:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C18:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C19:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C2:
+  - generated: {'value': '10n', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'fields': {'MPN': 'GCM188R71H103KA37J', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'Description': '10nF 50V X7R 10% 0603 Murata AEC-Q200 bypass capacitor'}, 'properties': {'MPN': 'GCM188R71H103KA37J', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '10n', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'fields': {'MPN': 'GCM188R71H103KA37J', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'Description': '10nF 50V X7R 10% 0603 Murata AEC-Q200 bypass capacitor'}, 'properties': {'MPN': 'GCM188R71H103KA37J', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C20:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C21:
+  - generated: {'value': '100n', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf', 'fields': {'MPN': 'C0603C104K5RAC7867', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf', 'Description': '100nF 50V X7R 10% 0603 KEMET MLCC (datasheet-mandated RC/reset filter)'}, 'properties': {'MPN': 'C0603C104K5RAC7867', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '100n', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf', 'fields': {'MPN': 'C0603C104K5RAC7867', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf', 'Description': '100nF 50V X7R 10% 0603 KEMET MLCC (datasheet-mandated RC/reset filter)'}, 'properties': {'MPN': 'C0603C104K5RAC7867', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C22:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C23:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C24:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C25:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C26:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C27:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C28:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C29:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C3:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C30:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C31:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C32:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C33:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C34:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C35:
+  - generated: {'value': '470p', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/72/1/KEM_C1003_C0G_SMD.pdf', 'fields': {'MPN': 'C0603C471J5GACTU', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/72/1/KEM_C1003_C0G_SMD.pdf', 'Description': '470pF 50V C0G 5% 0603 KEMET LAN8742A VDDCR high-freq bypass capacitor'}, 'properties': {'MPN': 'C0603C471J5GACTU', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '470p', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/72/1/KEM_C1003_C0G_SMD.pdf', 'fields': {'MPN': 'C0603C471J5GACTU', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/72/1/KEM_C1003_C0G_SMD.pdf', 'Description': '470pF 50V C0G 5% 0603 KEMET LAN8742A VDDCR high-freq bypass capacitor'}, 'properties': {'MPN': 'C0603C471J5GACTU', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C36:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C37:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C38:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C39:
+  - generated: {'value': '100n', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf', 'fields': {'MPN': 'C0603C104K5RAC7867', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf', 'Description': '100nF 50V X7R 10% 0603 KEMET MLCC (datasheet-mandated RC/reset filter)'}, 'properties': {'MPN': 'C0603C104K5RAC7867', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '100n', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf', 'fields': {'MPN': 'C0603C104K5RAC7867', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf', 'Description': '100nF 50V X7R 10% 0603 KEMET MLCC (datasheet-mandated RC/reset filter)'}, 'properties': {'MPN': 'C0603C104K5RAC7867', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C4:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C40:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C41:
+  - generated: {'value': '10n', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'fields': {'MPN': 'GCM188R71H103KA37J', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'Description': '10nF 50V X7R 10% 0603 Murata AEC-Q200 bypass capacitor'}, 'properties': {'MPN': 'GCM188R71H103KA37J', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '10n', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'fields': {'MPN': 'GCM188R71H103KA37J', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCM188R71H103KA37-01.pdf', 'Description': '10nF 50V X7R 10% 0603 Murata AEC-Q200 bypass capacitor'}, 'properties': {'MPN': 'GCM188R71H103KA37J', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C42:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C43:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C5:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C6:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C7:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C8:
+  - generated: {'value': '2u2', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '2u2', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'fields': {'MPN': 'GRM188R6YA225KA12D', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/1/GRM188R6YA225KA12-04A.pdf', 'Description': '2.2uF 35V X5R 10% 0603 Murata decoupling capacitor'}, 'properties': {'MPN': 'GRM188R6YA225KA12D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- C9:
+  - generated: {'value': '4u7', 'footprint': 'Capacitor_SMD:C_0603_1608Metric', 'datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61C475KAAJ-01.pdf', 'fields': {'MPN': 'GRM188R61C475KAAJ', 'Footprint': 'Capacitor_SMD:C_0603_1608Metric', 'Datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61C475KAAJ-01.pdf', 'Description': '4.7uF 16V X5R 10% 0603 Murata bulk MLCC'}, 'properties': {'MPN': 'GRM188R61C475KAAJ', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+  - live: {'value': '4u7', 'footprint': 'DrifTicks:C_0603_1608Metric', 'datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61C475KAAJ-01.pdf', 'fields': {'MPN': 'GRM188R61C475KAAJ', 'Footprint': 'DrifTicks:C_0603_1608Metric', 'Datasheet': 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R61C475KAAJ-01.pdf', 'Description': '4.7uF 16V X5R 10% 0603 Murata bulk MLCC'}, 'properties': {'MPN': 'GRM188R61C475KAAJ', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'cap capacitor', 'ki_fp_filters': 'C_*'}}
+- D1:
+  - generated: {'value': 'ESD7L5.0DT5G', 'footprint': 'Package_TO_SOT_SMD:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'Package_TO_SOT_SMD:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF (series pin1-2) 5V 10.4V-clamp silicon RF ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+  - live: {'value': 'ESD7L5.0DT5G', 'footprint': 'DrifTicks:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'DrifTicks:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF (series pin1-2) 5V 10.4V-clamp silicon RF ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+- D10:
+  - generated: {'value': 'SMAJ6.0A', 'footprint': 'Diode_SMD:D_SMA', 'datasheet': 'https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_smaj_datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d', 'fields': {'MPN': 'SMAJ6.0A', 'Footprint': 'Diode_SMD:D_SMA', 'Datasheet': 'https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_smaj_datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d', 'Description': 'Littelfuse 6V unidirectional TVS, 400W pulse, SMA'}, 'properties': {'MPN': 'SMAJ6.0A', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'diode', 'ki_fp_filters': 'TO-???* *_Diode_* *SingleDiode* D_*'}}
+  - live: {'value': 'SMAJ6.0A', 'footprint': 'DrifTicks:D_SMA', 'datasheet': 'https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_smaj_datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d', 'fields': {'MPN': 'SMAJ6.0A', 'Footprint': 'DrifTicks:D_SMA', 'Datasheet': 'https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_smaj_datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d', 'Description': 'Littelfuse 6V unidirectional TVS, 400W pulse, SMA'}, 'properties': {'MPN': 'SMAJ6.0A', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'diode', 'ki_fp_filters': 'TO-???* *_Diode_* *SingleDiode* D_*'}}
+- D11:
+  - generated: {'value': 'ESD7L5.0DT5G', 'footprint': 'Package_TO_SOT_SMD:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'Package_TO_SOT_SMD:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF/0.5pF 5V ultra-low-cap silicon ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+  - live: {'value': 'ESD7L5.0DT5G', 'footprint': 'DrifTicks:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'DrifTicks:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF/0.5pF 5V ultra-low-cap silicon ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+- D12:
+  - generated: {'value': 'ESD7L5.0DT5G', 'footprint': 'Package_TO_SOT_SMD:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'Package_TO_SOT_SMD:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF/0.5pF 5V ultra-low-cap silicon ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+  - live: {'value': 'ESD7L5.0DT5G', 'footprint': 'DrifTicks:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'DrifTicks:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF/0.5pF 5V ultra-low-cap silicon ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+- D13:
+  - generated: {'value': 'ESD7L5.0DT5G', 'footprint': 'Package_TO_SOT_SMD:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'Package_TO_SOT_SMD:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF/0.5pF 5V ultra-low-cap silicon ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+  - live: {'value': 'ESD7L5.0DT5G', 'footprint': 'DrifTicks:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'DrifTicks:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF/0.5pF 5V ultra-low-cap silicon ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+- D14:
+  - generated: {'value': 'ESD7L5.0DT5G', 'footprint': 'Package_TO_SOT_SMD:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'Package_TO_SOT_SMD:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF/0.5pF 5V ultra-low-cap silicon ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+  - live: {'value': 'ESD7L5.0DT5G', 'footprint': 'DrifTicks:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'DrifTicks:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF/0.5pF 5V ultra-low-cap silicon ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+- D15:
+  - generated: {'value': 'ESD7L5.0DT5G', 'footprint': 'Package_TO_SOT_SMD:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'Package_TO_SOT_SMD:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF/0.5pF 5V ultra-low-cap silicon ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+  - live: {'value': 'ESD7L5.0DT5G', 'footprint': 'DrifTicks:SOT-723', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'fields': {'MPN': 'ESD7L5.0DT5G', 'Footprint': 'DrifTicks:SOT-723', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/esd7l5.0d-d.pdf', 'Description': '0.25pF/0.5pF 5V ultra-low-cap silicon ESD TVS diode, SOT-723'}, 'properties': {'MPN': 'ESD7L5.0DT5G', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'diode TVS thyrector'}}
+- D16:
+  - generated: {'value': 'SMAJ6.0A', 'footprint': 'Diode_SMD:D_SMA', 'datasheet': 'https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_smaj_datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d', 'fields': {'MPN': 'SMAJ6.0A', 'Footprint': 'Diode_SMD:D_SMA', 'Datasheet': 'https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_smaj_datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d', 'Description': 'Littelfuse 6V unidirectional TVS, 400W pulse, SMA'}, 'properties': {'MPN': 'SMAJ6.0A', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'diode', 'ki_fp_filters': 'TO-???* *_Diode_* *SingleDiode* D_*'}}
+  - live: {'value': 'SMAJ6.0A', 'footprint': 'DrifTicks:D_SMA', 'datasheet': 'https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_smaj_datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d', 'fields': {'MPN': 'SMAJ6.0A', 'Footprint': 'DrifTicks:D_SMA', 'Datasheet': 'https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_smaj_datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d', 'Description': 'Littelfuse 6V unidirectional TVS, 400W pulse, SMA'}, 'properties': {'MPN': 'SMAJ6.0A', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'diode', 'ki_fp_filters': 'TO-???* *_Diode_* *SingleDiode* D_*'}}
+- D17:
+  - generated: {'value': 'B120-E3', 'footprint': 'Diode_SMD:D_SMA', 'datasheet': 'https://www.vishay.com/docs/88946/b120.pdf', 'fields': {'MPN': 'B120-E3/61T', 'Footprint': 'Diode_SMD:D_SMA', 'Datasheet': 'https://www.vishay.com/docs/88946/b120.pdf', 'Description': '20V 1A negative transient clamp'}, 'properties': {'MPN': 'B120-E3/61T', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'diode Schottky', 'ki_fp_filters': 'TO-???* *_Diode_* *SingleDiode* D_*'}}
+  - live: {'value': 'B120-E3', 'footprint': 'DrifTicks:D_SMA', 'datasheet': 'https://www.vishay.com/docs/88946/b120.pdf', 'fields': {'MPN': 'B120-E3/61T', 'Footprint': 'DrifTicks:D_SMA', 'Datasheet': 'https://www.vishay.com/docs/88946/b120.pdf', 'Description': '20V 1A negative transient clamp'}, 'properties': {'MPN': 'B120-E3/61T', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'diode Schottky', 'ki_fp_filters': 'TO-???* *_Diode_* *SingleDiode* D_*'}}
+- D18:
+  - generated: {'value': 'PWR_5V', 'footprint': 'LED_SMD:LED_0603_1608Metric', 'datasheet': 'https://www.we-online.com/components/products/datasheet/150060YS75000.pdf', 'fields': {'MPN': '150060YS75000', 'Footprint': 'LED_SMD:LED_0603_1608Metric', 'Datasheet': 'https://www.we-online.com/components/products/datasheet/150060YS75000.pdf', 'Description': 'Yellow 0603 SMD LED (+5V power indicator)'}, 'properties': {'MPN': '150060YS75000', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+  - live: {'value': 'PWR_5V', 'footprint': 'DrifTicks:LED_0603_1608Metric', 'datasheet': 'https://www.we-online.com/components/products/datasheet/150060YS75000.pdf', 'fields': {'MPN': '150060YS75000', 'Footprint': 'DrifTicks:LED_0603_1608Metric', 'Datasheet': 'https://www.we-online.com/components/products/datasheet/150060YS75000.pdf', 'Description': 'Yellow 0603 SMD LED (+5V power indicator)'}, 'properties': {'MPN': '150060YS75000', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+- D2:
+  - generated: {'value': 'PWR_3V3', 'footprint': 'LED_SMD:LED_0603_1608Metric', 'datasheet': 'https://www.we-online.com/components/products/datasheet/150060GS75000.pdf', 'fields': {'MPN': '150060GS75000', 'Footprint': 'LED_SMD:LED_0603_1608Metric', 'Datasheet': 'https://www.we-online.com/components/products/datasheet/150060GS75000.pdf', 'Description': 'Green 0603 SMD LED (+3V3 power indicator)'}, 'properties': {'MPN': '150060GS75000', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+  - live: {'value': 'PWR_3V3', 'footprint': 'DrifTicks:LED_0603_1608Metric', 'datasheet': 'https://www.we-online.com/components/products/datasheet/150060GS75000.pdf', 'fields': {'MPN': '150060GS75000', 'Footprint': 'DrifTicks:LED_0603_1608Metric', 'Datasheet': 'https://www.we-online.com/components/products/datasheet/150060GS75000.pdf', 'Description': 'Green 0603 SMD LED (+3V3 power indicator)'}, 'properties': {'MPN': '150060GS75000', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+- D3:
+  - generated: {'value': 'USBLC6-2SC6Y', 'footprint': 'Package_TO_SOT_SMD:SOT-23-6', 'datasheet': 'https://www.st.com/resource/en/datasheet/usblc6-2.pdf', 'fields': {'MPN': 'USBLC6-2SC6Y', 'Footprint': 'Package_TO_SOT_SMD:SOT-23-6', 'Datasheet': 'https://www.st.com/resource/en/datasheet/usblc6-2.pdf', 'Description': 'STMicroelectronics ultra-low-cap USB 2.0 ESD protection (VBUS + D+/D-), SOT-23-6'}, 'properties': {'MPN': 'USBLC6-2SC6Y', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'usb ethernet video', 'ki_fp_filters': 'SOT?23*'}}
+  - live: {'value': 'USBLC6-2SC6Y', 'footprint': 'DrifTicks:SOT-23-6', 'datasheet': 'https://www.st.com/resource/en/datasheet/usblc6-2.pdf', 'fields': {'MPN': 'USBLC6-2SC6Y', 'Footprint': 'DrifTicks:SOT-23-6', 'Datasheet': 'https://www.st.com/resource/en/datasheet/usblc6-2.pdf', 'Description': 'STMicroelectronics ultra-low-cap USB 2.0 ESD protection (VBUS + D+/D-), SOT-23-6'}, 'properties': {'MPN': 'USBLC6-2SC6Y', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'usb ethernet video', 'ki_fp_filters': 'SOT?23*'}}
+- D4:
+  - generated: {'value': 'PWR_1V8', 'footprint': 'LED_SMD:LED_0603_1608Metric', 'datasheet': 'https://www.we-online.com/components/products/datasheet/150060RS75000.pdf', 'fields': {'MPN': '150060RS75000', 'Footprint': 'LED_SMD:LED_0603_1608Metric', 'Datasheet': 'https://www.we-online.com/components/products/datasheet/150060RS75000.pdf', 'Description': 'Red AlGaInP 0603 SMD LED (+1V8 power indicator)'}, 'properties': {'MPN': '150060RS75000', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+  - live: {'value': 'PWR_1V8', 'footprint': 'DrifTicks:LED_0603_1608Metric', 'datasheet': 'https://www.we-online.com/components/products/datasheet/150060RS75000.pdf', 'fields': {'MPN': '150060RS75000', 'Footprint': 'DrifTicks:LED_0603_1608Metric', 'Datasheet': 'https://www.we-online.com/components/products/datasheet/150060RS75000.pdf', 'Description': 'Red AlGaInP 0603 SMD LED (+1V8 power indicator)'}, 'properties': {'MPN': '150060RS75000', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+- D5:
+  - generated: {'value': 'NUP2105LT1G', 'footprint': 'Package_TO_SOT_SMD:SOT-23', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf', 'fields': {'MPN': 'NUP2105LT1G', 'Footprint': 'Package_TO_SOT_SMD:SOT-23', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf', 'Description': 'onsemi dual bidirectional CAN bus ESD protection diode, SOT-23'}, 'properties': {'MPN': 'NUP2105LT1G', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'can esd protection suppression transient', 'ki_fp_filters': 'SOT?23*'}}
+  - live: {'value': 'NUP2105LT1G', 'footprint': 'DrifTicks:SOT-23', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf', 'fields': {'MPN': 'NUP2105LT1G', 'Footprint': 'DrifTicks:SOT-23', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf', 'Description': 'onsemi dual bidirectional CAN bus ESD protection diode, SOT-23'}, 'properties': {'MPN': 'NUP2105LT1G', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'can esd protection suppression transient', 'ki_fp_filters': 'SOT?23*'}}
+- D6:
+  - generated: {'value': 'LED_1_HB_RED', 'footprint': 'LED_THT:LED_D3.0mm', 'datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'fields': {'MPN': 'WP710A10ID', 'Footprint': 'LED_THT:LED_D3.0mm', 'Datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'Description': 'Red 3mm THT diffused LED (MCU Heartbeat, PC7)'}, 'properties': {'MPN': 'WP710A10ID', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+  - live: {'value': 'LED_1_HB_RED', 'footprint': 'DrifTicks:LED_D3.0mm', 'datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'fields': {'MPN': 'WP710A10ID', 'Footprint': 'DrifTicks:LED_D3.0mm', 'Datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'Description': 'Red 3mm THT diffused LED (MCU Heartbeat, PC7)'}, 'properties': {'MPN': 'WP710A10ID', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+- D7:
+  - generated: {'value': 'LED_2_GRN', 'footprint': 'LED_THT:LED_D3.0mm', 'datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'fields': {'MPN': 'WP710A10GD', 'Footprint': 'LED_THT:LED_D3.0mm', 'Datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'Description': 'Green 3mm THT diffused LED (Status, PC8)'}, 'properties': {'MPN': 'WP710A10GD', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+  - live: {'value': 'LED_2_GRN', 'footprint': 'DrifTicks:LED_D3.0mm', 'datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'fields': {'MPN': 'WP710A10GD', 'Footprint': 'DrifTicks:LED_D3.0mm', 'Datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'Description': 'Green 3mm THT diffused LED (Status, PC8)'}, 'properties': {'MPN': 'WP710A10GD', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+- D8:
+  - generated: {'value': 'LED_3_YEL', 'footprint': 'LED_THT:LED_D3.0mm', 'datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'fields': {'MPN': 'WP710A10YD', 'Footprint': 'LED_THT:LED_D3.0mm', 'Datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'Description': 'Yellow 3mm THT diffused LED (Status, PC9)'}, 'properties': {'MPN': 'WP710A10YD', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+  - live: {'value': 'LED_3_YEL', 'footprint': 'DrifTicks:LED_D3.0mm', 'datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'fields': {'MPN': 'WP710A10YD', 'Footprint': 'DrifTicks:LED_D3.0mm', 'Datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'Description': 'Yellow 3mm THT diffused LED (Status, PC9)'}, 'properties': {'MPN': 'WP710A10YD', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+- D9:
+  - generated: {'value': 'LED_4_RED', 'footprint': 'LED_THT:LED_D3.0mm', 'datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'fields': {'MPN': 'WP710A10ID', 'Footprint': 'LED_THT:LED_D3.0mm', 'Datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'Description': 'Red 3mm THT diffused LED (Fault/Status, PC12)'}, 'properties': {'MPN': 'WP710A10ID', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+  - live: {'value': 'LED_4_RED', 'footprint': 'DrifTicks:LED_D3.0mm', 'datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'fields': {'MPN': 'WP710A10ID', 'Footprint': 'DrifTicks:LED_D3.0mm', 'Datasheet': 'https://www.kingbrightusa.com/images/catalog/SPEC/WP710A10ID.pdf', 'Description': 'Red 3mm THT diffused LED (Fault/Status, PC12)'}, 'properties': {'MPN': 'WP710A10ID', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'LED diode', 'ki_fp_filters': 'LED* LED_SMD:* LED_THT:*'}}
+- FB1:
+  - generated: {'value': 'BLM18HE152SN1D', 'footprint': 'Inductor_SMD:L_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'fields': {'MPN': 'BLM18HE152SN1D', 'Footprint': 'Inductor_SMD:L_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'Description': '1500 Ohm @ 100MHz / 1800 Ohm @ 1GHz 500mA 0603 RF ferrite bead'}, 'properties': {'MPN': 'BLM18HE152SN1D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'L ferrite bead inductor filter', 'ki_fp_filters': 'Inductor_* L_* *Ferrite*'}}
+  - live: {'value': 'BLM18HE152SN1D', 'footprint': 'DrifTicks:L_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'fields': {'MPN': 'BLM18HE152SN1D', 'Footprint': 'DrifTicks:L_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'Description': '1500 Ohm @ 100MHz / 1800 Ohm @ 1GHz 500mA 0603 RF ferrite bead'}, 'properties': {'MPN': 'BLM18HE152SN1D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'L ferrite bead inductor filter', 'ki_fp_filters': 'Inductor_* L_* *Ferrite*'}}
+- FB2:
+  - generated: {'value': 'BLM18HE152SN1D', 'footprint': 'Inductor_SMD:L_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'fields': {'MPN': 'BLM18HE152SN1D', 'Footprint': 'Inductor_SMD:L_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'Description': '1500 Ohm @ 100MHz / 1800 Ohm @ 1GHz 500mA 0603 RF ferrite bead'}, 'properties': {'MPN': 'BLM18HE152SN1D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'L ferrite bead inductor filter', 'ki_fp_filters': 'Inductor_* L_* *Ferrite*'}}
+  - live: {'value': 'BLM18HE152SN1D', 'footprint': 'DrifTicks:L_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'fields': {'MPN': 'BLM18HE152SN1D', 'Footprint': 'DrifTicks:L_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'Description': '1500 Ohm @ 100MHz / 1800 Ohm @ 1GHz 500mA 0603 RF ferrite bead'}, 'properties': {'MPN': 'BLM18HE152SN1D', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'L ferrite bead inductor filter', 'ki_fp_filters': 'Inductor_* L_* *Ferrite*'}}
+- FB3:
+  - generated: {'value': 'BLM18HE152SN1D', 'footprint': 'Inductor_SMD:L_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'fields': {'MPN': 'BLM18HE152SN1D', 'Footprint': 'Inductor_SMD:L_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'Description': '1500 Ohm @ 100MHz / 1800 Ohm @ 1GHz 500mA 0603 RF ferrite bead'}, 'properties': {'MPN': 'BLM18HE152SN1D', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'L ferrite bead inductor filter', 'ki_fp_filters': 'Inductor_* L_* *Ferrite*'}}
+  - live: {'value': 'BLM18HE152SN1D', 'footprint': 'DrifTicks:L_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'fields': {'MPN': 'BLM18HE152SN1D', 'Footprint': 'DrifTicks:L_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/2/ENFA0004.pdf', 'Description': '1500 Ohm @ 100MHz / 1800 Ohm @ 1GHz 500mA 0603 RF ferrite bead'}, 'properties': {'MPN': 'BLM18HE152SN1D', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'L ferrite bead inductor filter', 'ki_fp_filters': 'Inductor_* L_* *Ferrite*'}}
+- H1:
+  - generated: {'value': 'M3_GND', 'footprint': 'MountingHole:MountingHole_3.2mm_M3_DIN965_Pad', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'M3_MOUNTING_HOLE', 'Footprint': 'MountingHole:MountingHole_3.2mm_M3_DIN965_Pad', 'Datasheet': 'https://www.kicad.org/', 'Description': 'M3 (3.2mm drill) plated mounting hole with ground pad'}, 'properties': {'MPN': 'M3_MOUNTING_HOLE', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'mounting hole', 'ki_fp_filters': 'MountingHole*Pad*'}}
+  - live: {'value': 'M3_GND', 'footprint': 'DrifTicks:MountingHole_3.2mm_M3_DIN965_Pad', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'M3_MOUNTING_HOLE', 'Footprint': 'DrifTicks:MountingHole_3.2mm_M3_DIN965_Pad', 'Datasheet': 'https://www.kicad.org/', 'Description': 'M3 (3.2mm drill) plated mounting hole with ground pad'}, 'properties': {'MPN': 'M3_MOUNTING_HOLE', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'mounting hole', 'ki_fp_filters': 'MountingHole*Pad*'}}
+- H2:
+  - generated: {'value': 'M3_GND', 'footprint': 'MountingHole:MountingHole_3.2mm_M3_DIN965_Pad', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'M3_MOUNTING_HOLE', 'Footprint': 'MountingHole:MountingHole_3.2mm_M3_DIN965_Pad', 'Datasheet': 'https://www.kicad.org/', 'Description': 'M3 (3.2mm drill) plated mounting hole with ground pad'}, 'properties': {'MPN': 'M3_MOUNTING_HOLE', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'mounting hole', 'ki_fp_filters': 'MountingHole*Pad*'}}
+  - live: {'value': 'M3_GND', 'footprint': 'DrifTicks:MountingHole_3.2mm_M3_DIN965_Pad', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'M3_MOUNTING_HOLE', 'Footprint': 'DrifTicks:MountingHole_3.2mm_M3_DIN965_Pad', 'Datasheet': 'https://www.kicad.org/', 'Description': 'M3 (3.2mm drill) plated mounting hole with ground pad'}, 'properties': {'MPN': 'M3_MOUNTING_HOLE', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'mounting hole', 'ki_fp_filters': 'MountingHole*Pad*'}}
+- H3:
+  - generated: {'value': 'M3_GND', 'footprint': 'MountingHole:MountingHole_3.2mm_M3_DIN965_Pad', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'M3_MOUNTING_HOLE', 'Footprint': 'MountingHole:MountingHole_3.2mm_M3_DIN965_Pad', 'Datasheet': 'https://www.kicad.org/', 'Description': 'M3 (3.2mm drill) plated mounting hole with ground pad'}, 'properties': {'MPN': 'M3_MOUNTING_HOLE', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'mounting hole', 'ki_fp_filters': 'MountingHole*Pad*'}}
+  - live: {'value': 'M3_GND', 'footprint': 'DrifTicks:MountingHole_3.2mm_M3_DIN965_Pad', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'M3_MOUNTING_HOLE', 'Footprint': 'DrifTicks:MountingHole_3.2mm_M3_DIN965_Pad', 'Datasheet': 'https://www.kicad.org/', 'Description': 'M3 (3.2mm drill) plated mounting hole with ground pad'}, 'properties': {'MPN': 'M3_MOUNTING_HOLE', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'mounting hole', 'ki_fp_filters': 'MountingHole*Pad*'}}
+- H4:
+  - generated: {'value': 'M3_GND', 'footprint': 'MountingHole:MountingHole_3.2mm_M3_DIN965_Pad', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'M3_MOUNTING_HOLE', 'Footprint': 'MountingHole:MountingHole_3.2mm_M3_DIN965_Pad', 'Datasheet': 'https://www.kicad.org/', 'Description': 'M3 (3.2mm drill) plated mounting hole with ground pad'}, 'properties': {'MPN': 'M3_MOUNTING_HOLE', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'mounting hole', 'ki_fp_filters': 'MountingHole*Pad*'}}
+  - live: {'value': 'M3_GND', 'footprint': 'DrifTicks:MountingHole_3.2mm_M3_DIN965_Pad', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'M3_MOUNTING_HOLE', 'Footprint': 'DrifTicks:MountingHole_3.2mm_M3_DIN965_Pad', 'Datasheet': 'https://www.kicad.org/', 'Description': 'M3 (3.2mm drill) plated mounting hole with ground pad'}, 'properties': {'MPN': 'M3_MOUNTING_HOLE', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'mounting hole', 'ki_fp_filters': 'MountingHole*Pad*'}}
+- J1:
+  - generated: {'value': 'SMA_ANT', 'footprint': 'Connector_Coaxial:SMA_Molex_73251-1153_EdgeMount_Horizontal', 'datasheet': 'https://www.molex.com/en-us/products/part-detail/732511153', 'fields': {'MPN': '73251-1153', 'Footprint': 'Connector_Coaxial:SMA_Molex_73251-1153_EdgeMount_Horizontal', 'Datasheet': 'https://www.molex.com/en-us/products/part-detail/732511153', 'Description': '50 Ohm SMA female edge-mount RF connector'}, 'properties': {'MPN': '73251-1153', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF', 'ki_fp_filters': '*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*'}}
+  - live: {'value': 'SMA_ANT', 'footprint': 'DrifTicks:SMA_Molex_73251-1153_EdgeMount_Horizontal', 'datasheet': 'https://www.molex.com/en-us/products/part-detail/732511153', 'fields': {'MPN': '73251-1153', 'Footprint': 'DrifTicks:SMA_Molex_73251-1153_EdgeMount_Horizontal', 'Datasheet': 'https://www.molex.com/en-us/products/part-detail/732511153', 'Description': '50 Ohm SMA female edge-mount RF connector'}, 'properties': {'MPN': '73251-1153', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF', 'ki_fp_filters': '*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*'}}
+- J6:
+  - generated: {'value': 'USB4105-GF-A', 'footprint': 'Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal', 'datasheet': 'https://www.mouser.com/catalog/specsheets/Global_Connector_Technology_usb4105.pdf', 'fields': {'MPN': 'USB4105-GF-A', 'Footprint': 'Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/Global_Connector_Technology_usb4105.pdf', 'Description': 'GCT USB4105-GF-A 16-pin USB 2.0 Type-C horizontal top-mount receptacle'}, 'properties': {'MPN': 'USB4105-GF-A', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'usb universal serial bus type-C USB2.0', 'ki_fp_filters': 'USB*C*Receptacle*'}}
+  - live: {'value': 'USB4105-GF-A', 'footprint': 'DrifTicks:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal', 'datasheet': 'https://www.mouser.com/catalog/specsheets/Global_Connector_Technology_usb4105.pdf', 'fields': {'MPN': 'USB4105-GF-A', 'Footprint': 'DrifTicks:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/Global_Connector_Technology_usb4105.pdf', 'Description': 'GCT USB4105-GF-A 16-pin USB 2.0 Type-C horizontal top-mount receptacle'}, 'properties': {'MPN': 'USB4105-GF-A', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'usb universal serial bus type-C USB2.0', 'ki_fp_filters': 'USB*C*Receptacle*'}}
+- J8:
+  - generated: {'value': 'CAN_JST', 'footprint': 'Connector_JST:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal', 'datasheet': 'https://www.mouser.com/datasheet/3/1070/1/eXH.pdf', 'fields': {'MPN': 'S4B-XH-A(LF)(SN)', 'Footprint': 'Connector_JST:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal', 'Datasheet': 'https://www.mouser.com/datasheet/3/1070/1/eXH.pdf', 'Description': 'JST XH 1x4 2.50mm right-angle shrouded CAN header (IMU reuse)'}, 'properties': {'MPN': 'S4B-XH-A(LF)(SN)', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'connector', 'ki_fp_filters': 'Connector*:*_1x??_*'}}
+  - live: {'value': 'CAN_JST', 'footprint': 'DrifTicks:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal', 'datasheet': 'https://www.mouser.com/datasheet/3/1070/1/eXH.pdf', 'fields': {'MPN': 'S4B-XH-A(LF)(SN)', 'Footprint': 'DrifTicks:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal', 'Datasheet': 'https://www.mouser.com/datasheet/3/1070/1/eXH.pdf', 'Description': 'JST XH 1x4 2.50mm right-angle shrouded CAN header (IMU reuse)'}, 'properties': {'MPN': 'S4B-XH-A(LF)(SN)', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'connector', 'ki_fp_filters': 'Connector*:*_1x??_*'}}
+- JP1:
+  - generated: {'value': 'TERM_120R', 'footprint': 'Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'SOLDER_JUMPER_2P', 'Footprint': 'Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '2-pin open solder jumper for optional 120 Ohm CAN-FD bus termination'}, 'properties': {'MPN': 'SOLDER_JUMPER_2P', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'Jumper SPST', 'ki_fp_filters': 'Jumper* TestPoint*2Pads* TestPoint*Bridge*'}}
+  - live: {'value': 'TERM_120R', 'footprint': 'DrifTicks:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'SOLDER_JUMPER_2P', 'Footprint': 'DrifTicks:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '2-pin open solder jumper for optional 120 Ohm CAN-FD bus termination'}, 'properties': {'MPN': 'SOLDER_JUMPER_2P', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'Jumper SPST', 'ki_fp_filters': 'Jumper* TestPoint*2Pads* TestPoint*Bridge*'}}
+- L1:
+  - generated: {'value': '27nH', 'footprint': 'Inductor_SMD:L_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/2/JELF243A_0024.pdf', 'fields': {'MPN': 'LQW18AN27NJ00D', 'Footprint': 'Inductor_SMD:L_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/2/JELF243A_0024.pdf', 'Description': '27nH 5% 500mA 0603 wirewound RF Bias-T inductor (IM L3)'}, 'properties': {'MPN': 'LQW18AN27NJ00D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'inductor choke coil reactor magnetic', 'ki_fp_filters': 'Choke_* *Coil* Inductor_* L_*'}}
+  - live: {'value': '27nH', 'footprint': 'DrifTicks:L_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/76/2/JELF243A_0024.pdf', 'fields': {'MPN': 'LQW18AN27NJ00D', 'Footprint': 'DrifTicks:L_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/76/2/JELF243A_0024.pdf', 'Description': '27nH 5% 500mA 0603 wirewound RF Bias-T inductor (IM L3)'}, 'properties': {'MPN': 'LQW18AN27NJ00D', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'inductor choke coil reactor magnetic', 'ki_fp_filters': 'Choke_* *Coil* Inductor_* L_*'}}
+- R1:
+  - generated: {'value': '10R', 'footprint': 'Resistor_SMD:R_1218_3246Metric', 'datasheet': 'https://www.vishay.com/docs/20046/rcle3.pdf', 'fields': {'MPN': 'RCL121810R0FKEK', 'Footprint': 'Resistor_SMD:R_1218_3246Metric', 'Datasheet': 'https://www.vishay.com/docs/20046/rcle3.pdf', 'Description': '10 Ohm 1% 1W Vishay wide terminal shunt'}, 'properties': {'MPN': 'RCL121810R0FKEK', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10R', 'footprint': 'DrifTicks:R_1218_3246Metric', 'datasheet': 'https://www.vishay.com/docs/20046/rcle3.pdf', 'fields': {'MPN': 'RCL121810R0FKEK', 'Footprint': 'DrifTicks:R_1218_3246Metric', 'Datasheet': 'https://www.vishay.com/docs/20046/rcle3.pdf', 'Description': '10 Ohm 1% 1W Vishay wide terminal shunt'}, 'properties': {'MPN': 'RCL121810R0FKEK', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R10:
+  - generated: {'value': '5.23k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-075K23L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '5.23k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-075K23L', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '5.23k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-075K23L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '5.23k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-075K23L', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R11:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R12:
+  - generated: {'value': '0R', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R13:
+  - generated: {'value': '1k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-071KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '1k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-071KL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '1k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-071KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '1k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-071KL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R14:
+  - generated: {'value': '33R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0733RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '33 Ohm 1% 0.1W 0603 YAGEO clock series damping resistor'}, 'properties': {'MPN': 'RC0603FR-0733RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '33R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0733RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '33 Ohm 1% 0.1W 0603 YAGEO clock series damping resistor'}, 'properties': {'MPN': 'RC0603FR-0733RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R15:
+  - generated: {'value': '33R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0733RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '33 Ohm 1% 0.1W 0603 YAGEO clock series damping resistor'}, 'properties': {'MPN': 'RC0603FR-0733RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '33R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0733RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '33 Ohm 1% 0.1W 0603 YAGEO clock series damping resistor'}, 'properties': {'MPN': 'RC0603FR-0733RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R16:
+  - generated: {'value': '33R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0733RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '33 Ohm 1% 0.1W 0603 YAGEO clock series damping resistor'}, 'properties': {'MPN': 'RC0603FR-0733RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '33R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0733RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '33 Ohm 1% 0.1W 0603 YAGEO clock series damping resistor'}, 'properties': {'MPN': 'RC0603FR-0733RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R17:
+  - generated: {'value': '200k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07200KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '200k 1% 0.1W 0603 YAGEO PCA9306 VREF2 bias resistor'}, 'properties': {'MPN': 'RC0603FR-07200KL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '200k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07200KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '200k 1% 0.1W 0603 YAGEO PCA9306 VREF2 bias resistor'}, 'properties': {'MPN': 'RC0603FR-07200KL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R18:
+  - generated: {'value': '4.7k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-074K7L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '4.7k 1% 0.1W 0603 YAGEO I2C pull-up resistor'}, 'properties': {'MPN': 'RC0603FR-074K7L', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '4.7k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-074K7L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '4.7k 1% 0.1W 0603 YAGEO I2C pull-up resistor'}, 'properties': {'MPN': 'RC0603FR-074K7L', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R19:
+  - generated: {'value': '4.7k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-074K7L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '4.7k 1% 0.1W 0603 YAGEO I2C pull-up resistor'}, 'properties': {'MPN': 'RC0603FR-074K7L', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '4.7k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-074K7L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '4.7k 1% 0.1W 0603 YAGEO I2C pull-up resistor'}, 'properties': {'MPN': 'RC0603FR-074K7L', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R20:
+  - generated: {'value': '4.7k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-074K7L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '4.7k 1% 0.1W 0603 YAGEO I2C pull-up resistor'}, 'properties': {'MPN': 'RC0603FR-074K7L', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '4.7k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-074K7L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '4.7k 1% 0.1W 0603 YAGEO I2C pull-up resistor'}, 'properties': {'MPN': 'RC0603FR-074K7L', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R21:
+  - generated: {'value': '4.7k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-074K7L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '4.7k 1% 0.1W 0603 YAGEO I2C pull-up resistor'}, 'properties': {'MPN': 'RC0603FR-074K7L', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '4.7k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-074K7L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '4.7k 1% 0.1W 0603 YAGEO I2C pull-up resistor'}, 'properties': {'MPN': 'RC0603FR-074K7L', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R22:
+  - generated: {'value': '82R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '82R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R23:
+  - generated: {'value': '82R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '82R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R24:
+  - generated: {'value': '100k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07100KL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '100k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07100KL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R25:
+  - generated: {'value': '82R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '82R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R26:
+  - generated: {'value': '100k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07100KL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '100k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07100KL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R27:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R28:
+  - generated: {'value': '5.1k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-075K1L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '5.1k 1% 0.1W 0603 YAGEO USB-C CC pull-down resistor'}, 'properties': {'MPN': 'RC0603FR-075K1L', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '5.1k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-075K1L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '5.1k 1% 0.1W 0603 YAGEO USB-C CC pull-down resistor'}, 'properties': {'MPN': 'RC0603FR-075K1L', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R29:
+  - generated: {'value': '5.1k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-075K1L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '5.1k 1% 0.1W 0603 YAGEO USB-C CC pull-down resistor'}, 'properties': {'MPN': 'RC0603FR-075K1L', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '5.1k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-075K1L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '5.1k 1% 0.1W 0603 YAGEO USB-C CC pull-down resistor'}, 'properties': {'MPN': 'RC0603FR-075K1L', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R3:
+  - generated: {'value': '560R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07560RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '560 Ohm 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07560RL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '560R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07560RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '560 Ohm 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07560RL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R30:
+  - generated: {'value': '100R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100 Ohm 1% 0.1W 0603 YAGEO 1V8 LED current-limit resistor'}, 'properties': {'MPN': 'RC0603FR-07100RL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '100R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100 Ohm 1% 0.1W 0603 YAGEO 1V8 LED current-limit resistor'}, 'properties': {'MPN': 'RC0603FR-07100RL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R31:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R32:
+  - generated: {'value': '120R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07120RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '120 Ohm 1% 0.1W 0603 YAGEO CAN-FD termination resistor'}, 'properties': {'MPN': 'RC0603FR-07120RL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '120R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07120RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '120 Ohm 1% 0.1W 0603 YAGEO CAN-FD termination resistor'}, 'properties': {'MPN': 'RC0603FR-07120RL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R33:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R34:
+  - generated: {'value': '1M', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-071ML', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '1M 1% 0.1W 0603 YAGEO USB-C shield-to-GND bleed resistor'}, 'properties': {'MPN': 'RC0603FR-071ML', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '1M', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-071ML', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '1M 1% 0.1W 0603 YAGEO USB-C shield-to-GND bleed resistor'}, 'properties': {'MPN': 'RC0603FR-071ML', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R35:
+  - generated: {'value': '0R', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R36:
+  - generated: {'value': '0R', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R37:
+  - generated: {'value': '330R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07330RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '330 Ohm 1% 0.1W 0603 YAGEO status LED current-limit resistor'}, 'properties': {'MPN': 'RC0603FR-07330RL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '330R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07330RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '330 Ohm 1% 0.1W 0603 YAGEO status LED current-limit resistor'}, 'properties': {'MPN': 'RC0603FR-07330RL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R38:
+  - generated: {'value': '330R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07330RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '330 Ohm 1% 0.1W 0603 YAGEO status LED current-limit resistor'}, 'properties': {'MPN': 'RC0603FR-07330RL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '330R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07330RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '330 Ohm 1% 0.1W 0603 YAGEO status LED current-limit resistor'}, 'properties': {'MPN': 'RC0603FR-07330RL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R39:
+  - generated: {'value': '330R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07330RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '330 Ohm 1% 0.1W 0603 YAGEO status LED current-limit resistor'}, 'properties': {'MPN': 'RC0603FR-07330RL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '330R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07330RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '330 Ohm 1% 0.1W 0603 YAGEO status LED current-limit resistor'}, 'properties': {'MPN': 'RC0603FR-07330RL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R4:
+  - generated: {'value': '100k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07100KL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '100k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07100KL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R40:
+  - generated: {'value': '330R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07330RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '330 Ohm 1% 0.1W 0603 YAGEO status LED current-limit resistor'}, 'properties': {'MPN': 'RC0603FR-07330RL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '330R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07330RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '330 Ohm 1% 0.1W 0603 YAGEO status LED current-limit resistor'}, 'properties': {'MPN': 'RC0603FR-07330RL', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R41:
+  - generated: {'value': '12.1k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0712K1L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '12.1k 1% 0.1W 0603 YAGEO LAN8742A RBIAS resistor'}, 'properties': {'MPN': 'RC0603FR-0712K1L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '12.1k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0712K1L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '12.1k 1% 0.1W 0603 YAGEO LAN8742A RBIAS resistor'}, 'properties': {'MPN': 'RC0603FR-0712K1L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R42:
+  - generated: {'value': '49.9R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0749R9L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '49.9 Ohm 1% 0.1W 0603 YAGEO Ethernet MDI termination resistor'}, 'properties': {'MPN': 'RC0603FR-0749R9L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '49.9R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0749R9L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '49.9 Ohm 1% 0.1W 0603 YAGEO Ethernet MDI termination resistor'}, 'properties': {'MPN': 'RC0603FR-0749R9L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R43:
+  - generated: {'value': '49.9R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0749R9L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '49.9 Ohm 1% 0.1W 0603 YAGEO Ethernet MDI termination resistor'}, 'properties': {'MPN': 'RC0603FR-0749R9L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '49.9R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0749R9L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '49.9 Ohm 1% 0.1W 0603 YAGEO Ethernet MDI termination resistor'}, 'properties': {'MPN': 'RC0603FR-0749R9L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R44:
+  - generated: {'value': '49.9R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0749R9L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '49.9 Ohm 1% 0.1W 0603 YAGEO Ethernet MDI termination resistor'}, 'properties': {'MPN': 'RC0603FR-0749R9L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '49.9R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0749R9L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '49.9 Ohm 1% 0.1W 0603 YAGEO Ethernet MDI termination resistor'}, 'properties': {'MPN': 'RC0603FR-0749R9L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R45:
+  - generated: {'value': '49.9R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0749R9L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '49.9 Ohm 1% 0.1W 0603 YAGEO Ethernet MDI termination resistor'}, 'properties': {'MPN': 'RC0603FR-0749R9L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '49.9R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0749R9L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '49.9 Ohm 1% 0.1W 0603 YAGEO Ethernet MDI termination resistor'}, 'properties': {'MPN': 'RC0603FR-0749R9L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R46:
+  - generated: {'value': '470R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07470RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '470 Ohm 1% 0.1W 0603 YAGEO Ethernet MagJack LED resistor'}, 'properties': {'MPN': 'RC0603FR-07470RL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '470R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07470RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '470 Ohm 1% 0.1W 0603 YAGEO Ethernet MagJack LED resistor'}, 'properties': {'MPN': 'RC0603FR-07470RL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R47:
+  - generated: {'value': '470R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07470RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '470 Ohm 1% 0.1W 0603 YAGEO Ethernet MagJack LED resistor'}, 'properties': {'MPN': 'RC0603FR-07470RL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '470R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07470RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '470 Ohm 1% 0.1W 0603 YAGEO Ethernet MagJack LED resistor'}, 'properties': {'MPN': 'RC0603FR-07470RL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R48:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R5:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R50:
+  - generated: {'value': '1.5k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-071K5L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '1.5k 1% 0.1W 0603 YAGEO MDIO pull-up resistor'}, 'properties': {'MPN': 'RC0603FR-071K5L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '1.5k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-071K5L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '1.5k 1% 0.1W 0603 YAGEO MDIO pull-up resistor'}, 'properties': {'MPN': 'RC0603FR-071K5L', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R51:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R52:
+  - generated: {'value': '82R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '82R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R53:
+  - generated: {'value': '100k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07100KL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '100k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07100KL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R54:
+  - generated: {'value': '0R (DNP)', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'exclude_from_bom': True, 'dnp': True, 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R (DNP)', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'exclude_from_bom': True, 'dnp': True, 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R55:
+  - generated: {'value': '0R (DNP)', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'exclude_from_bom': True, 'dnp': True, 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R (DNP)', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'exclude_from_bom': True, 'dnp': True, 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R56:
+  - generated: {'value': '0R (DNP)', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'exclude_from_bom': True, 'dnp': True, 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R (DNP)', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'exclude_from_bom': True, 'dnp': True, 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R57:
+  - generated: {'value': '0R', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R58:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R59:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R6:
+  - generated: {'value': '18k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/508/1/PYu-AF_51_RoHS_L_9.pdf', 'fields': {'MPN': 'AF0603FR-0718KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/508/1/PYu-AF_51_RoHS_L_9.pdf', 'Description': '18k 1% 0.1W 0603 YAGEO anti-sulfur resistor'}, 'properties': {'MPN': 'AF0603FR-0718KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '18k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/datasheet/3/508/1/PYu-AF_51_RoHS_L_9.pdf', 'fields': {'MPN': 'AF0603FR-0718KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/datasheet/3/508/1/PYu-AF_51_RoHS_L_9.pdf', 'Description': '18k 1% 0.1W 0603 YAGEO anti-sulfur resistor'}, 'properties': {'MPN': 'AF0603FR-0718KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R60:
+  - generated: {'value': '82R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '82R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R61:
+  - generated: {'value': '82R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '82R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R62:
+  - generated: {'value': '82R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '82R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R63:
+  - generated: {'value': '82R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '82R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0782RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '82 Ohm 1% 0.1W 0603 YAGEO dual-gate parallel BNC source resistor'}, 'properties': {'MPN': 'RC0603FR-0782RL', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R64:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R65:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R66:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R67:
+  - generated: {'value': '100k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07100KL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '100k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-07100KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '100k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-07100KL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R68:
+  - generated: {'value': '27k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0727KL', 'fields': {'MPN': 'RC0603FR-0727KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0727KL', 'Description': '27k 1% 0603 eFuse threshold divider'}, 'properties': {'MPN': 'RC0603FR-0727KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '27k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0727KL', 'fields': {'MPN': 'RC0603FR-0727KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-0727KL', 'Description': '27k 1% 0603 eFuse threshold divider'}, 'properties': {'MPN': 'RC0603FR-0727KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R69:
+  - generated: {'value': '2.4k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-072K4L', 'fields': {'MPN': 'RC0603FR-072K4L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-072K4L', 'Description': '2.4k 1% 0603 eFuse threshold divider'}, 'properties': {'MPN': 'RC0603FR-072K4L', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '2.4k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-072K4L', 'fields': {'MPN': 'RC0603FR-072K4L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-072K4L', 'Description': '2.4k 1% 0603 eFuse threshold divider'}, 'properties': {'MPN': 'RC0603FR-072K4L', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R7:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R70:
+  - generated: {'value': '8.2k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-078K2L', 'fields': {'MPN': 'RC0603FR-078K2L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-078K2L', 'Description': '8.2k 1% 0603 eFuse threshold divider'}, 'properties': {'MPN': 'RC0603FR-078K2L', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '8.2k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-078K2L', 'fields': {'MPN': 'RC0603FR-078K2L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.yageogroup.com/component-documentation/download/specsheet/RC0603FR-078K2L', 'Description': '8.2k 1% 0603 eFuse threshold divider'}, 'properties': {'MPN': 'RC0603FR-078K2L', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R71:
+  - generated: {'value': '909R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF9090V', 'fields': {'MPN': 'ERJ-3EKF9090V', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF9090V', 'Description': '909 ohm 1% 0603 current limit'}, 'properties': {'MPN': 'ERJ-3EKF9090V', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '909R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF9090V', 'fields': {'MPN': 'ERJ-3EKF9090V', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF9090V', 'Description': '909 ohm 1% 0603 current limit'}, 'properties': {'MPN': 'ERJ-3EKF9090V', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R72:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R73:
+  - generated: {'value': '2.2k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-072K2L', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '2.2k 1% 0603 LED current limiting resistor'}, 'properties': {'MPN': 'RC0603FR-072K2L', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '2.2k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-072K2L', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '2.2k 1% 0603 LED current limiting resistor'}, 'properties': {'MPN': 'RC0603FR-072K2L', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R74:
+  - generated: {'value': '22R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0722RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '22 ohm 1% 0603 USB FS series termination resistor'}, 'properties': {'MPN': 'RC0603FR-0722RL', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '22R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0722RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '22 ohm 1% 0603 USB FS series termination resistor'}, 'properties': {'MPN': 'RC0603FR-0722RL', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R75:
+  - generated: {'value': '22R', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0722RL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '22 ohm 1% 0603 USB FS series termination resistor'}, 'properties': {'MPN': 'RC0603FR-0722RL', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '22R', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0722RL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '22 ohm 1% 0603 USB FS series termination resistor'}, 'properties': {'MPN': 'RC0603FR-0722RL', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R76:
+  - generated: {'value': '0R', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R77:
+  - generated: {'value': '0R', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R78:
+  - generated: {'value': '0R', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R79:
+  - generated: {'value': '0R', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R8:
+  - generated: {'value': '1k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-071KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '1k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-071KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '1k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-071KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '1k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-071KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R80:
+  - generated: {'value': '0R', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R81:
+  - generated: {'value': '0R', 'footprint': 'Resistor_SMD:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'Resistor_SMD:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '0R', 'footprint': 'DrifTicks:R_0402_1005Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0402JR-070RL', 'Footprint': 'DrifTicks:R_0402_1005Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '0 Ohm 0402 YAGEO jumper / current-shunt link'}, 'properties': {'MPN': 'RC0402JR-070RL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- R9:
+  - generated: {'value': '10k', 'footprint': 'Resistor_SMD:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'Resistor_SMD:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+  - live: {'value': '10k', 'footprint': 'DrifTicks:R_0603_1608Metric', 'datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'fields': {'MPN': 'RC0603FR-0710KL', 'Footprint': 'DrifTicks:R_0603_1608Metric', 'Datasheet': 'https://www.mouser.com/catalog/specsheets/YAGEO_PYu_RC_Group_51_RoHS_L_12.pdf', 'Description': '10k 1% 0.1W 0603 YAGEO resistor'}, 'properties': {'MPN': 'RC0603FR-0710KL', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'R res resistor', 'ki_fp_filters': 'R_*'}}
+- TP1:
+  - generated: {'value': 'VBUS_USB', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'VBUS_USB', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP10:
+  - generated: {'value': 'NRST', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'NRST', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP100:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP101:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP102:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP103:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP104:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP105:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP106:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP107:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP108:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP11:
+  - generated: {'value': 'DBG_PA3', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'DBG_PA3', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP12:
+  - generated: {'value': 'DBG_PA5', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'DBG_PA5', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP13:
+  - generated: {'value': 'DBG_PA6', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'DBG_PA6', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP14:
+  - generated: {'value': 'DBG_PA10', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'DBG_PA10', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'MCU - STM32C593, USB-C & STDC14', 'Sheetfile': '02_MCU_USB_Debug.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP15:
+  - generated: {'value': 'VDD_ETH_3V3', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'VDD_ETH_3V3', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP16:
+  - generated: {'value': 'ETH_VDDCR', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'ETH_VDDCR', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP17:
+  - generated: {'value': 'TXEN', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'TXEN', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP18:
+  - generated: {'value': 'TXD0', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'TXD0', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP19:
+  - generated: {'value': 'TXD1', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'TXD1', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP2:
+  - generated: {'value': 'VBUS_CAN', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'VBUS_CAN', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP20:
+  - generated: {'value': 'CRS_DV', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'CRS_DV', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP21:
+  - generated: {'value': 'RXD0', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'RXD0', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP22:
+  - generated: {'value': 'RXD1', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'RXD1', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP23:
+  - generated: {'value': 'MDC', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'MDC', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP24:
+  - generated: {'value': 'ETH_NRST', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'ETH_NRST', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Interface - 10/100 Ethernet PHY', 'Sheetfile': '03_Ethernet.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP25:
+  - generated: {'value': 'GNSS_TXD', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GNSS_TXD', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP26:
+  - generated: {'value': 'GNSS_RXD', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GNSS_RXD', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP27:
+  - generated: {'value': 'GNSS_1PPS', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GNSS_1PPS', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP28:
+  - generated: {'value': 'EXTINT', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'EXTINT', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP29:
+  - generated: {'value': 'RESET_N', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'RESET_N', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP3:
+  - generated: {'value': 'OR_5V', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'OR_5V', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP30:
+  - generated: {'value': 'ANT_FAULT', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'ANT_FAULT', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP31:
+  - generated: {'value': 'VDD_ANT_FILT', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'VDD_ANT_FILT', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP32:
+  - generated: {'value': 'V_ANT_SW', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'V_ANT_SW', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP33:
+  - generated: {'value': 'ANT_DET', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'ANT_DET', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP34:
+  - generated: {'value': 'ANT_SHORT', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'ANT_SHORT', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP35:
+  - generated: {'value': 'DAC_VREF', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'DAC_VREF', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP36:
+  - generated: {'value': 'VCXO_VC', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'VCXO_VC', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP37:
+  - generated: {'value': 'VDD_VCXO', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'VDD_VCXO', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP38:
+  - generated: {'value': 'CLK_10M', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'CLK_10M', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP39:
+  - generated: {'value': '10M_1V8', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': '10M_1V8', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP4:
+  - generated: {'value': 'EFUSE_FLT', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'EFUSE_FLT', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP40:
+  - generated: {'value': '50M_MAC', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': '50M_MAC', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP41:
+  - generated: {'value': '50M_PHY', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': '50M_PHY', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP42:
+  - generated: {'value': '25M_HSE', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': '25M_HSE', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP43:
+  - generated: {'value': 'I2C3_SCL', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'I2C3_SCL', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP44:
+  - generated: {'value': 'I2C3_SDA', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'I2C3_SDA', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP45:
+  - generated: {'value': 'I2C18_SCL', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'I2C18_SCL', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP46:
+  - generated: {'value': 'I2C18_SDA', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'I2C18_SDA', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP47:
+  - generated: {'value': 'CAN_TX', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'CAN_TX', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP48:
+  - generated: {'value': 'CAN_RX', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'CAN_RX', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP49:
+  - generated: {'value': 'CAN_P', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: None
+- TP5:
+  - generated: {'value': '+5V', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': '+5V', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP50:
+  - generated: {'value': 'CAN_N', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: None
+- TP51:
+  - generated: {'value': 'LED_1', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'LED_1', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP52:
+  - generated: {'value': 'LED_2', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'LED_2', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP53:
+  - generated: {'value': 'LED_3', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'LED_3', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP54:
+  - generated: {'value': 'LED_4', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'LED_4', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP55:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP56:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP57:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP58:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP59:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP6:
+  - generated: {'value': '3V3_LDO', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': '3V3_LDO', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP60:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP61:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP62:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP63:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP64:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP65:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP66:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP67:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP68:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP69:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP7:
+  - generated: {'value': '+3V3', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': '+3V3', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP70:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP71:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP72:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP73:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP74:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP75:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP76:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP77:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP78:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP79:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP8:
+  - generated: {'value': '1V8_LDO', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': '1V8_LDO', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP80:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP81:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP82:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP83:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP84:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP85:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP86:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP87:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP88:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP89:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP9:
+  - generated: {'value': '+1V8', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': '+1V8', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP90:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP91:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP92:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP93:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP94:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP95:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP96:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP97:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP98:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- TP99:
+  - generated: {'value': 'GND', 'footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'TestPoint:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+  - live: {'value': 'GND', 'footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'datasheet': 'https://www.kicad.org/', 'fields': {'MPN': 'TP_PAD_1MM', 'Footprint': 'DrifTicks:TestPoint_Pad_D1.0mm', 'Datasheet': 'https://www.kicad.org/', 'Description': '1.0mm circular exposed copper probe test point pad'}, 'properties': {'MPN': 'TP_PAD_1MM', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch', 'ki_keywords': 'test point tp', 'ki_fp_filters': 'Pin* Test*'}}
+- U10:
+  - generated: {'value': 'SN74LVC2G34DBVT', 'footprint': 'Package_TO_SOT_SMD:SOT-23-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'fields': {'MPN': 'SN74LVC2G34DBVT', 'Footprint': 'Package_TO_SOT_SMD:SOT-23-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'Description': 'TI Dual Buffer Gate, 1.65V-5.5V, +/-24mA per gate, SOT-23-6'}, 'properties': {'MPN': 'SN74LVC2G34DBVT', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'Dual Buffer LVC CMOS', 'ki_fp_filters': 'SG-* SOT*'}}
+  - live: {'value': 'SN74LVC2G34DBVT', 'footprint': 'DrifTicks:SOT-23-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'fields': {'MPN': 'SN74LVC2G34DBVT', 'Footprint': 'DrifTicks:SOT-23-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'Description': 'TI Dual Buffer Gate, 1.65V-5.5V, +/-24mA per gate, SOT-23-6'}, 'properties': {'MPN': 'SN74LVC2G34DBVT', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'Dual Buffer LVC CMOS', 'ki_fp_filters': 'SG-* SOT*'}}
+- U11:
+  - generated: {'value': 'SN74LVC2G34DBVT', 'footprint': 'Package_TO_SOT_SMD:SOT-23-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'fields': {'MPN': 'SN74LVC2G34DBVT', 'Footprint': 'Package_TO_SOT_SMD:SOT-23-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'Description': 'TI Dual Buffer Gate, 1.65V-5.5V, +/-24mA per gate, SOT-23-6'}, 'properties': {'MPN': 'SN74LVC2G34DBVT', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'Dual Buffer LVC CMOS', 'ki_fp_filters': 'SG-* SOT*'}}
+  - live: {'value': 'SN74LVC2G34DBVT', 'footprint': 'DrifTicks:SOT-23-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'fields': {'MPN': 'SN74LVC2G34DBVT', 'Footprint': 'DrifTicks:SOT-23-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'Description': 'TI Dual Buffer Gate, 1.65V-5.5V, +/-24mA per gate, SOT-23-6'}, 'properties': {'MPN': 'SN74LVC2G34DBVT', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'Dual Buffer LVC CMOS', 'ki_fp_filters': 'SG-* SOT*'}}
+- U12:
+  - generated: {'value': 'SN74LVC2G34DBVT', 'footprint': 'Package_TO_SOT_SMD:SOT-23-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'fields': {'MPN': 'SN74LVC2G34DBVT', 'Footprint': 'Package_TO_SOT_SMD:SOT-23-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'Description': 'TI Dual Buffer Gate, 1.65V-5.5V, +/-24mA per gate, SOT-23-6'}, 'properties': {'MPN': 'SN74LVC2G34DBVT', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'Dual Buffer LVC CMOS', 'ki_fp_filters': 'SG-* SOT*'}}
+  - live: {'value': 'SN74LVC2G34DBVT', 'footprint': 'DrifTicks:SOT-23-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'fields': {'MPN': 'SN74LVC2G34DBVT', 'Footprint': 'DrifTicks:SOT-23-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'Description': 'TI Dual Buffer Gate, 1.65V-5.5V, +/-24mA per gate, SOT-23-6'}, 'properties': {'MPN': 'SN74LVC2G34DBVT', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'Dual Buffer LVC CMOS', 'ki_fp_filters': 'SG-* SOT*'}}
+- U13:
+  - generated: {'value': 'LDL212DR', 'footprint': 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm', 'datasheet': 'https://www.st.com/resource/en/datasheet/ldl212.pdf', 'fields': {'MPN': 'LDL212DR', 'Footprint': 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm', 'Datasheet': 'https://www.st.com/resource/en/datasheet/ldl212.pdf', 'Description': 'ST 1.2A low-noise adjustable LDO, SOIC-8 (IMU board reuse)'}, 'properties': {'MPN': 'LDL212DR', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch'}}
+  - live: {'value': 'LDL212DR', 'footprint': 'DrifTicks:SOIC-8_3.9x4.9mm_P1.27mm', 'datasheet': 'https://www.st.com/resource/en/datasheet/ldl212.pdf', 'fields': {'MPN': 'LDL212DR', 'Footprint': 'DrifTicks:SOIC-8_3.9x4.9mm_P1.27mm', 'Datasheet': 'https://www.st.com/resource/en/datasheet/ldl212.pdf', 'Description': 'ST 1.2A low-noise adjustable LDO, SOIC-8 (IMU board reuse)'}, 'properties': {'MPN': 'LDL212DR', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch'}}
+- U14:
+  - generated: {'value': 'LDL212DR', 'footprint': 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm', 'datasheet': 'https://www.st.com/resource/en/datasheet/ldl212.pdf', 'fields': {'MPN': 'LDL212DR', 'Footprint': 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm', 'Datasheet': 'https://www.st.com/resource/en/datasheet/ldl212.pdf', 'Description': 'ST 1.2A low-noise adjustable LDO, SOIC-8 (IMU board reuse)'}, 'properties': {'MPN': 'LDL212DR', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch'}}
+  - live: {'value': 'LDL212DR', 'footprint': 'DrifTicks:SOIC-8_3.9x4.9mm_P1.27mm', 'datasheet': 'https://www.st.com/resource/en/datasheet/ldl212.pdf', 'fields': {'MPN': 'LDL212DR', 'Footprint': 'DrifTicks:SOIC-8_3.9x4.9mm_P1.27mm', 'Datasheet': 'https://www.st.com/resource/en/datasheet/ldl212.pdf', 'Description': 'ST 1.2A low-noise adjustable LDO, SOIC-8 (IMU board reuse)'}, 'properties': {'MPN': 'LDL212DR', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch'}}
+- U15:
+  - generated: {'value': 'PCA9306DCUR', 'footprint': 'Package_SO:VSSOP-8_2.3x2mm_P0.5mm', 'datasheet': 'https://www.ti.com/lit/ds/symlink/pca9306.pdf', 'fields': {'MPN': 'PCA9306DCUR', 'Footprint': 'Package_SO:VSSOP-8_2.3x2mm_P0.5mm', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/pca9306.pdf', 'Description': 'TI dual bidirectional I2C 3.3V-to-1.8V voltage-level translator, VSSOP-8'}, 'properties': {'MPN': 'PCA9306DCUR', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'Dual bidirectional I2C Bus and SMBus voltage level translator', 'ki_fp_filters': 'SSOP*2.95x2.8mm*P0.65mm* VSSOP*2.3x2mm*P0.5mm* X2SON*1.4x1mm*P0.35mm*'}}
+  - live: {'value': 'PCA9306DCUR', 'footprint': 'DrifTicks:VSSOP-8_2.3x2mm_P0.5mm', 'datasheet': 'https://www.ti.com/lit/ds/symlink/pca9306.pdf', 'fields': {'MPN': 'PCA9306DCUR', 'Footprint': 'DrifTicks:VSSOP-8_2.3x2mm_P0.5mm', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/pca9306.pdf', 'Description': 'TI dual bidirectional I2C 3.3V-to-1.8V voltage-level translator, VSSOP-8'}, 'properties': {'MPN': 'PCA9306DCUR', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'Dual bidirectional I2C Bus and SMBus voltage level translator', 'ki_fp_filters': 'SSOP*2.95x2.8mm*P0.65mm* VSSOP*2.3x2mm*P0.5mm* X2SON*1.4x1mm*P0.35mm*'}}
+- U16:
+  - generated: {'value': 'TCAN1472VDDFRQ1', 'footprint': 'Package_TO_SOT_SMD:SOT-23-8', 'datasheet': 'https://www.ti.com/lit/ds/symlink/tcan1472-q1.pdf', 'fields': {'MPN': 'TCAN1472VDDFRQ1', 'Footprint': 'Package_TO_SOT_SMD:SOT-23-8', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/tcan1472-q1.pdf', 'Description': 'TI 8Mbps Automotive CAN-FD Transceiver, SOT-23-8'}, 'properties': {'MPN': 'TCAN1472VDDFRQ1', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch'}}
+  - live: {'value': 'TCAN1472VDDFRQ1', 'footprint': 'DrifTicks:SOT-23-8', 'datasheet': 'https://www.ti.com/lit/ds/symlink/tcan1472-q1.pdf', 'fields': {'MPN': 'TCAN1472VDDFRQ1', 'Footprint': 'DrifTicks:SOT-23-8', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/tcan1472-q1.pdf', 'Description': 'TI 8Mbps Automotive CAN-FD Transceiver, SOT-23-8'}, 'properties': {'MPN': 'TCAN1472VDDFRQ1', 'Sheetname': 'CAN-FD, Status LEDs & Mechanical', 'Sheetfile': '07_CAN_LEDs_Mech.kicad_sch'}}
+- U17:
+  - generated: {'value': 'LM66100DCKR', 'footprint': 'Package_TO_SOT_SMD:SOT-363_SC-70-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/lm66100.pdf', 'fields': {'MPN': 'LM66100DCKR', 'Footprint': 'Package_TO_SOT_SMD:SOT-363_SC-70-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/lm66100.pdf', 'Description': 'TI 1.5A 5.5V Ideal Diode with reverse-current blocking, SC-70-6'}, 'properties': {'MPN': 'LM66100DCKR', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'Texas Instruments', 'ki_fp_filters': '*SC?70*'}}
+  - live: {'value': 'LM66100DCKR', 'footprint': 'DrifTicks:SOT-363_SC-70-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/lm66100.pdf', 'fields': {'MPN': 'LM66100DCKR', 'Footprint': 'DrifTicks:SOT-363_SC-70-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/lm66100.pdf', 'Description': 'TI 1.5A 5.5V Ideal Diode with reverse-current blocking, SC-70-6'}, 'properties': {'MPN': 'LM66100DCKR', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'Texas Instruments', 'ki_fp_filters': '*SC?70*'}}
+- U18:
+  - generated: {'value': 'LM66100DCKR', 'footprint': 'Package_TO_SOT_SMD:SOT-363_SC-70-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/lm66100.pdf', 'fields': {'MPN': 'LM66100DCKR', 'Footprint': 'Package_TO_SOT_SMD:SOT-363_SC-70-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/lm66100.pdf', 'Description': 'TI 1.5A 5.5V Ideal Diode with reverse-current blocking, SC-70-6'}, 'properties': {'MPN': 'LM66100DCKR', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'Texas Instruments', 'ki_fp_filters': '*SC?70*'}}
+  - live: {'value': 'LM66100DCKR', 'footprint': 'DrifTicks:SOT-363_SC-70-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/lm66100.pdf', 'fields': {'MPN': 'LM66100DCKR', 'Footprint': 'DrifTicks:SOT-363_SC-70-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/lm66100.pdf', 'Description': 'TI 1.5A 5.5V Ideal Diode with reverse-current blocking, SC-70-6'}, 'properties': {'MPN': 'LM66100DCKR', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'Texas Instruments', 'ki_fp_filters': '*SC?70*'}}
+- U2:
+  - generated: {'value': 'TS3021AILT', 'footprint': 'Package_TO_SOT_SMD:SOT-23-5', 'datasheet': 'https://www.st.com/resource/en/datasheet/ts3021.pdf', 'fields': {'MPN': 'TS3021AILT', 'Footprint': 'Package_TO_SOT_SMD:SOT-23-5', 'Datasheet': 'https://www.st.com/resource/en/datasheet/ts3021.pdf', 'Description': 'Dedicated RRIO comparator, 1.8-5V, +/-2mV max Vos, 40ns, SOT-23-5'}, 'properties': {'MPN': 'TS3021AILT', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cmp', 'ki_fp_filters': 'SOT?23*'}}
+  - live: {'value': 'TS3021AILT', 'footprint': 'DrifTicks:SOT-23-5', 'datasheet': 'https://www.st.com/resource/en/datasheet/ts3021.pdf', 'fields': {'MPN': 'TS3021AILT', 'Footprint': 'DrifTicks:SOT-23-5', 'Datasheet': 'https://www.st.com/resource/en/datasheet/ts3021.pdf', 'Description': 'Dedicated RRIO comparator, 1.8-5V, +/-2mV max Vos, 40ns, SOT-23-5'}, 'properties': {'MPN': 'TS3021AILT', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'cmp', 'ki_fp_filters': 'SOT?23*'}}
+- U20:
+  - generated: {'value': 'SN74LVC2G34DBVT', 'footprint': 'Package_TO_SOT_SMD:SOT-23-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'fields': {'MPN': 'SN74LVC2G34DBVT', 'Footprint': 'Package_TO_SOT_SMD:SOT-23-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'Description': 'TI Dual Buffer Gate, 1.65V-5.5V, +/-24mA per gate, SOT-23-6'}, 'properties': {'MPN': 'SN74LVC2G34DBVT', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'Dual Buffer LVC CMOS', 'ki_fp_filters': 'SG-* SOT*'}}
+  - live: {'value': 'SN74LVC2G34DBVT', 'footprint': 'DrifTicks:SOT-23-6', 'datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'fields': {'MPN': 'SN74LVC2G34DBVT', 'Footprint': 'DrifTicks:SOT-23-6', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc2g34.pdf', 'Description': 'TI Dual Buffer Gate, 1.65V-5.5V, +/-24mA per gate, SOT-23-6'}, 'properties': {'MPN': 'SN74LVC2G34DBVT', 'Sheetname': 'Outputs - 4x 50 Ohm BNC Drivers', 'Sheetfile': '06_BNC_Outputs.kicad_sch', 'ki_keywords': 'Dual Buffer LVC CMOS', 'ki_fp_filters': 'SG-* SOT*'}}
+- U21:
+  - generated: {'value': 'SHT40-AD1B-R2', 'footprint': 'Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad', 'datasheet': 'https://sensirion.com/media/documents/33FD6951/662A5A3A/HT_DS_Datasheet_SHT4x.pdf', 'fields': {'MPN': 'SHT40-AD1B-R2', 'Footprint': 'Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad', 'Datasheet': 'https://sensirion.com/media/documents/33FD6951/662A5A3A/HT_DS_Datasheet_SHT4x.pdf', 'Description': 'Sensirion SHT40 I2C temperature/humidity sensor (addr 0x44, VCXO thermal monitor)'}, 'properties': {'MPN': 'SHT40-AD1B-R2', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'Sensirion environment environmental measurement digital SHT40 SHT41 SHT45', 'ki_fp_filters': 'Sensirion?DFN*1.5x1.5mm*P0.8mm*SHT4x*'}}
+  - live: {'value': 'SHT40-AD1B-R2', 'footprint': 'DrifTicks:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad', 'datasheet': 'https://sensirion.com/media/documents/33FD6951/662A5A3A/HT_DS_Datasheet_SHT4x.pdf', 'fields': {'MPN': 'SHT40-AD1B-R2', 'Footprint': 'DrifTicks:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad', 'Datasheet': 'https://sensirion.com/media/documents/33FD6951/662A5A3A/HT_DS_Datasheet_SHT4x.pdf', 'Description': 'Sensirion SHT40 I2C temperature/humidity sensor (addr 0x44, VCXO thermal monitor)'}, 'properties': {'MPN': 'SHT40-AD1B-R2', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'Sensirion environment environmental measurement digital SHT40 SHT41 SHT45', 'ki_fp_filters': 'Sensirion?DFN*1.5x1.5mm*P0.8mm*SHT4x*'}}
+- U22:
+  - generated: {'value': 'TPS259630DDAT', 'footprint': 'Package_SO:TI_SO-PowerPAD-8', 'datasheet': 'https://www.ti.com/lit/ds/symlink/tps2596.pdf', 'fields': {'MPN': 'TPS259630DDAT', 'Footprint': 'Package_SO:TI_SO-PowerPAD-8', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/tps2596.pdf', 'Description': '2.7-19V eFuse, adjustable OVLO and current limit, thermal latch-off, DDA'}, 'properties': {'MPN': 'TPS259630DDAT', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'TPS259620 TPS259621 TPS259630 TPS259631 Texas Instruments', 'ki_fp_filters': 'TI*SO*PowerPAD*'}}
+  - live: {'value': 'TPS259630DDAT', 'footprint': 'DrifTicks:TI_SO-PowerPAD-8', 'datasheet': 'https://www.ti.com/lit/ds/symlink/tps2596.pdf', 'fields': {'MPN': 'TPS259630DDAT', 'Footprint': 'DrifTicks:TI_SO-PowerPAD-8', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/tps2596.pdf', 'Description': '2.7-19V eFuse, adjustable OVLO and current limit, thermal latch-off, DDA'}, 'properties': {'MPN': 'TPS259630DDAT', 'Sheetname': 'Power - OR-ing, eFuse & LDOs', 'Sheetfile': '01_Power.kicad_sch', 'ki_keywords': 'TPS259620 TPS259621 TPS259630 TPS259631 Texas Instruments', 'ki_fp_filters': 'TI*SO*PowerPAD*'}}
+- U3:
+  - generated: {'value': 'NC7WZ07P6X', 'footprint': 'Package_TO_SOT_SMD:SOT-363_SC-70-6', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/nc7wz07-d.pdf', 'fields': {'MPN': 'NC7WZ07P6X', 'Footprint': 'Package_TO_SOT_SMD:SOT-363_SC-70-6', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/nc7wz07-d.pdf', 'Description': 'Dual open-drain buffer SC-70-6'}, 'properties': {'MPN': 'NC7WZ07P6X', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'Dual Gate Buffer Open Drain LVC CMOS', 'ki_fp_filters': 'SG-* SOT*'}}
+  - live: {'value': 'NC7WZ07P6X', 'footprint': 'DrifTicks:SOT-363_SC-70-6', 'datasheet': 'https://www.onsemi.com/pdf/datasheet/nc7wz07-d.pdf', 'fields': {'MPN': 'NC7WZ07P6X', 'Footprint': 'DrifTicks:SOT-363_SC-70-6', 'Datasheet': 'https://www.onsemi.com/pdf/datasheet/nc7wz07-d.pdf', 'Description': 'Dual open-drain buffer SC-70-6'}, 'properties': {'MPN': 'NC7WZ07P6X', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'Dual Gate Buffer Open Drain LVC CMOS', 'ki_fp_filters': 'SG-* SOT*'}}
+- U4:
+  - generated: {'value': 'MIC2091-1YM5', 'footprint': 'Package_TO_SOT_SMD:SOT-23-5', 'datasheet': 'https://www.mouser.com/datasheet/3/282/1/MIC2090_1_Current_Limiting_Power_Distribution_Switches_DS20006611A.pdf', 'fields': {'MPN': 'MIC2091-1YM5-TR', 'Footprint': 'Package_TO_SOT_SMD:SOT-23-5', 'Datasheet': 'https://www.mouser.com/datasheet/3/282/1/MIC2090_1_Current_Limiting_Power_Distribution_Switches_DS20006611A.pdf', 'Description': '100mA hardware current-limiting high-side antenna switch, SOT-23-5'}, 'properties': {'MPN': 'MIC2091-1YM5-TR', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'mosfet distribution current limit', 'ki_fp_filters': 'SOT?23*'}}
+  - live: {'value': 'MIC2091-1YM5', 'footprint': 'DrifTicks:SOT-23-5', 'datasheet': 'https://www.mouser.com/datasheet/3/282/1/MIC2090_1_Current_Limiting_Power_Distribution_Switches_DS20006611A.pdf', 'fields': {'MPN': 'MIC2091-1YM5-TR', 'Footprint': 'DrifTicks:SOT-23-5', 'Datasheet': 'https://www.mouser.com/datasheet/3/282/1/MIC2090_1_Current_Limiting_Power_Distribution_Switches_DS20006611A.pdf', 'Description': '100mA hardware current-limiting high-side antenna switch, SOT-23-5'}, 'properties': {'MPN': 'MIC2091-1YM5-TR', 'Sheetname': 'GNSS - MAX-M10M & Active Antenna', 'Sheetfile': '04_GNSS_Antenna.kicad_sch', 'ki_keywords': 'mosfet distribution current limit', 'ki_fp_filters': 'SOT?23*'}}
+- U6:
+  - generated: {'value': 'CDCE913PWR', 'footprint': 'Package_SO:TSSOP-14_4.4x5mm_P0.65mm', 'datasheet': 'https://www.ti.com/lit/ds/symlink/cdce913.pdf', 'fields': {'MPN': 'CDCE913PWR', 'Footprint': 'Package_SO:TSSOP-14_4.4x5mm_P0.65mm', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/cdce913.pdf', 'Description': 'TI 1-PLL 3-output programmable VCXO clock synthesizer, TSSOP-14'}, 'properties': {'MPN': 'CDCE913PWR', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch'}}
+  - live: {'value': 'CDCE913PWR', 'footprint': 'DrifTicks:SOP65P640X120-14N', 'datasheet': 'https://www.ti.com/lit/ds/symlink/cdce913.pdf', 'fields': {'MPN': 'CDCE913PWR', 'Footprint': 'DrifTicks:SOP65P640X120-14N', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/cdce913.pdf', 'Description': 'TI 1-PLL 3-output programmable VCXO clock synthesizer, TSSOP-14'}, 'properties': {'MPN': 'CDCE913PWR', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch'}}
+- U9:
+  - generated: {'value': 'SN74LVC1G34', 'footprint': 'Package_TO_SOT_SMD:SOT-23-5', 'datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf', 'fields': {'MPN': 'SN74LVC1G34DBVR', 'Footprint': 'Package_TO_SOT_SMD:SOT-23-5', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf', 'Description': 'TI Single Buffer Gate, 1.65V-5.5V, +/-24mA, SOT-23-5'}, 'properties': {'MPN': 'SN74LVC1G34DBVR', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'Single Gate Buff LVC CMOS', 'ki_fp_filters': 'SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*'}}
+  - live: {'value': 'SN74LVC1G34', 'footprint': 'DrifTicks:SOT-23-5', 'datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf', 'fields': {'MPN': 'SN74LVC1G34DBVR', 'Footprint': 'DrifTicks:SOT-23-5', 'Datasheet': 'https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf', 'Description': 'TI Single Buffer Gate, 1.65V-5.5V, +/-24mA, SOT-23-5'}, 'properties': {'MPN': 'SN74LVC1G34DBVR', 'Sheetname': 'Clock Tree - DAC, VCXO & CDCE913', 'Sheetfile': '05_ClockTree_DPLL.kicad_sch', 'ki_keywords': 'Single Gate Buff LVC CMOS', 'ki_fp_filters': 'SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*'}}
+
+## net differences
+- +3V3:
+  - generated: [('C13', '1'), ('C20', '1'), ('C22', '1'), ('C23', '1'), ('C24', '1'), ('C25', '1'), ('C26', '1'), ('C27', '1'), ('C28', '1'), ('C3', '1'), ('C30', '1'), ('C32', '1'), ('C37', '1'), ('C38', '1'), ('C4', '1'), ('C6', '1'), ('C7', '1'), ('FB1', '1'), ('FB2', '1'), ('FB3', '1'), ('J7', '3'), ('R17', '1'), ('R18', '1'), ('R19', '1'), ('R33', '1'), ('R47', '2'), ('R48', '1'), ('R50', '1'), ('R59', '1'), ('R64', '1'), ('R65', '1'), ('R66', '1'), ('R72', '1'), ('R80', '2'), ('R9', '1'), ('TP7', '1'), ('U1', '7'), ('U1', '8'), ('U10', '5'), ('U11', '5'), ('U12', '5'), ('U14', '4'), ('U16', '5'), ('U19', '9'), ('U2', '5'), ('U20', '5'), ('U21', '3'), ('U3', '5'), ('U5', '13'), ('U5', '19'), ('U5', '32'), ('U5', '48'), ('U5', '64'), ('U6', '6'), ('U6', '7'), ('U7', '1'), ('U7', '5')]
+  - live: [('C13', '1'), ('C20', '1'), ('C22', '1'), ('C23', '1'), ('C24', '1'), ('C25', '1'), ('C26', '1'), ('C27', '1'), ('C28', '1'), ('C3', '1'), ('C30', '1'), ('C32', '1'), ('C37', '1'), ('C38', '1'), ('C4', '1'), ('C7', '1'), ('FB1', '1'), ('FB2', '1'), ('FB3', '1'), ('J7', '3'), ('R17', '1'), ('R18', '1'), ('R19', '1'), ('R33', '1'), ('R47', '2'), ('R48', '1'), ('R50', '1'), ('R64', '1'), ('R65', '1'), ('R66', '1'), ('R72', '1'), ('R80', '2'), ('R9', '1'), ('TP7', '1'), ('U1', '7'), ('U1', '8'), ('U10', '5'), ('U11', '5'), ('U12', '5'), ('U14', '4'), ('U16', '5'), ('U19', '9'), ('U20', '5'), ('U21', '3'), ('U3', '5'), ('U5', '13'), ('U5', '19'), ('U5', '32'), ('U5', '48'), ('U5', '64'), ('U6', '6'), ('U6', '7'), ('U7', '1'), ('U7', '5')]
+- /[3] Project Architecture/CAN-FD, Status LEDs & Mechanical/CAN_N:
+  - generated: [('D5', '1'), ('J8', '2'), ('JP1', '1'), ('TP50', '1'), ('U16', '6')]
+  - live: [('D5', '2'), ('J8', '2'), ('JP1', '1'), ('U16', '6')]
+- /[3] Project Architecture/CAN-FD, Status LEDs & Mechanical/CAN_P:
+  - generated: [('D5', '2'), ('J8', '3'), ('R32', '1'), ('TP49', '1'), ('U16', '7')]
+  - live: [('D5', '1'), ('J8', '3'), ('R32', '1'), ('U16', '7')]
+- /[3] Project Architecture/GNSS - MAX-M10M & Active Antenna/ANT_DETECT:
+  - generated: [('TP33', '1'), ('U1', '16'), ('U3', '6')]
+  - live: [('TP33', '1'), ('U1', '16'), ('U3', '4')]
+- /[3] Project Architecture/GNSS - MAX-M10M & Active Antenna/ANT_SHORT_N:
+  - generated: [('TP34', '1'), ('U1', '17'), ('U3', '4')]
+  - live: [('TP34', '1'), ('U1', '17'), ('U3', '6')]
+- /[3] Project Architecture/GNSS - MAX-M10M & Active Antenna/VDD_ANT_FILT:
+  - generated: [('C8', '1'), ('FB1', '2'), ('TP31', '1'), ('U4', '1')]
+  - live: [('C6', '1'), ('C8', '1'), ('FB1', '2'), ('R59', '1'), ('TP31', '1'), ('U2', '5'), ('U4', '1')]
+- /[3] Project Architecture/GNSS - MAX-M10M & Active Antenna/V_ANT_SENSE:
+  - generated: [('C2', '1'), ('L1', '2'), ('R1', '1'), ('U2', '4'), ('U3', '3')]
+  - live: [('C2', '1'), ('L1', '2'), ('R1', '1'), ('U2', '4'), ('U3', '1')]
+- /[3] Project Architecture/Interface - 10{slash}100 Ethernet PHY/ETH_RDN:
+  - generated: [('J10', 'P6'), ('R45', '2'), ('U19', '22')]
+  - live: [('J10', 'P6'), ('R45', '2'), ('U19', '20')]
+- /[3] Project Architecture/Interface - 10{slash}100 Ethernet PHY/ETH_RDP:
+  - generated: [('J10', 'P3'), ('R44', '2'), ('U19', '23')]
+  - live: [('J10', 'P3'), ('R44', '2'), ('U19', '21')]
+- /[3] Project Architecture/Interface - 10{slash}100 Ethernet PHY/ETH_TDN:
+  - generated: [('J10', 'P2'), ('R43', '2'), ('U19', '20')]
+  - live: [('J10', 'P2'), ('R43', '2'), ('U19', '22')]
+- /[3] Project Architecture/Interface - 10{slash}100 Ethernet PHY/ETH_TDP:
+  - generated: [('J10', 'P1'), ('R42', '2'), ('U19', '21')]
+  - live: [('J10', 'P1'), ('R42', '2'), ('U19', '23')]
+- /[3] Project Architecture/MCU - STM32C593, USB-C & STDC14/USB_CC1:
+  - generated: [('D11', '1'), ('J6', 'A5'), ('R28', '1')]
+  - live: [('D11', '2'), ('J6', 'A5'), ('R28', '1')]
+- /[3] Project Architecture/MCU - STM32C593, USB-C & STDC14/USB_CC2:
+  - generated: [('D11', '2'), ('J6', 'B5'), ('R29', '1')]
+  - live: [('D11', '1'), ('J6', 'B5'), ('R29', '1')]
+- /[3] Project Architecture/MCU - STM32C593, USB-C & STDC14/USB_DM:
+  - generated: [('R74', '2'), ('U5', '44')]
+  - live: [('D3', '6'), ('R74', '1')]
+- /[3] Project Architecture/MCU - STM32C593, USB-C & STDC14/USB_DP:
+  - generated: [('R75', '2'), ('U5', '45')]
+  - live: [('D3', '4'), ('R75', '1')]
+- Net-(D3-I{slash}O1-Pad6):
+  - generated: [('D3', '6'), ('R74', '1')]
+  - live: None
+- Net-(D3-I{slash}O2-Pad4):
+  - generated: [('D3', '4'), ('R75', '1')]
+  - live: None
+- Net-(U2-Pad1):
+  - generated: [('U2', '1'), ('U3', '1')]
+  - live: [('U2', '1'), ('U3', '3')]
+- Net-(U5-PA11{slash}USB_DM):
+  - generated: None
+  - live: [('R74', '2'), ('U5', '44')]
+- Net-(U5-PA12{slash}USB_DP):
+  - generated: None
+  - live: [('R75', '2'), ('U5', '45')]
+
+## Per-sheet object differences
+
+### 00_Block_Diagram.kicad_sch
+Regenerated-only: {'polyline': 26, 'text': 25}; live-only: {'polyline': 26, 'text': 25}.
+
+**Generated-only**
+- polyline ['pts', ['xy', '121.92', '133.35'], ['xy', '124.46', '134.62'], ['xy', '121.92', '135.89']]
+- polyline ['pts', ['xy', '121.92', '53.34'], ['xy', '124.46', '54.61'], ['xy', '121.92', '55.88']]
+- polyline ['pts', ['xy', '121.92', '67.31'], ['xy', '124.46', '68.58'], ['xy', '121.92', '69.85']]
+- polyline ['pts', ['xy', '121.92', '99.06'], ['xy', '124.46', '100.33'], ['xy', '121.92', '101.6']]
+- polyline ['pts', ['xy', '214.63', '134.62'], ['xy', '334.01', '134.62'], ['xy', '334.01', '82.55'], ['xy', '342.9', '82.55']]
+- polyline ['pts', ['xy', '217.17', '95.25'], ['xy', '214.63', '93.98'], ['xy', '217.17', '92.71']]
+- polyline ['pts', ['xy', '238.76', '53.34'], ['xy', '241.3', '54.61'], ['xy', '238.76', '55.88']]
+- polyline ['pts', ['xy', '241.3', '102.87'], ['xy', '227.33', '102.87'], ['xy', '227.33', '93.98'], ['xy', '214.63', '93.98']]
+- polyline ['pts', ['xy', '283.21', '59.69'], ['xy', '285.75', '60.96'], ['xy', '283.21', '62.23']]
+- polyline ['pts', ['xy', '289.56', '186.69'], ['xy', '288.29', '189.23'], ['xy', '287.02', '186.69']]
+- polyline ['pts', ['xy', '289.56', '200.66'], ['xy', '288.29', '203.2'], ['xy', '287.02', '200.66']]
+- polyline ['pts', ['xy', '289.56', '214.63'], ['xy', '288.29', '217.17'], ['xy', '287.02', '214.63']]
+- polyline ['pts', ['xy', '289.56', '228.6'], ['xy', '288.29', '231.14'], ['xy', '287.02', '228.6']]
+- polyline ['pts', ['xy', '30.48', '55.88'], ['xy', '34.29', '52.07']]
+- polyline ['pts', ['xy', '30.48', '62.23'], ['xy', '30.48', '55.88'], ['xy', '26.67', '52.07']]
+- polyline ['pts', ['xy', '306.07', '88.9'], ['xy', '304.8', '91.44'], ['xy', '303.53', '88.9']]
+- polyline ['pts', ['xy', '340.36', '60.96'], ['xy', '342.9', '62.23'], ['xy', '340.36', '63.5']]
+- polyline ['pts', ['xy', '340.36', '81.28'], ['xy', '342.9', '82.55'], ['xy', '340.36', '83.82']]
+- polyline ['pts', ['xy', '353.06', '102.87'], ['xy', '353.06', '104.14'], ['xy', '351.79', '104.14'], ['xy', '350.52', '104.14'], ['xy', '350.52', '102.87'], ['xy', '350.52', '101.6'], ['xy', '351.79', '101.6'], ['xy', '353.06', '101.6'], ['xy', '353.06', '102.87']]
+- polyline ['pts', ['xy', '353.06', '123.19'], ['xy', '353.06', '124.46'], ['xy', '351.79', '124.46'], ['xy', '350.52', '124.46'], ['xy', '350.52', '123.19'], ['xy', '350.52', '121.92'], ['xy', '351.79', '121.92'], ['xy', '353.06', '121.92'], ['xy', '353.06', '123.19']]
+- polyline ['pts', ['xy', '353.06', '62.23'], ['xy', '353.06', '63.5'], ['xy', '351.79', '63.5'], ['xy', '350.52', '63.5'], ['xy', '350.52', '62.23'], ['xy', '350.52', '60.96'], ['xy', '351.79', '60.96'], ['xy', '353.06', '60.96'], ['xy', '353.06', '62.23']]
+- polyline ['pts', ['xy', '353.06', '82.55'], ['xy', '353.06', '83.82'], ['xy', '351.79', '83.82'], ['xy', '350.52', '83.82'], ['xy', '350.52', '82.55'], ['xy', '350.52', '81.28'], ['xy', '351.79', '81.28'], ['xy', '353.06', '81.28'], ['xy', '353.06', '82.55']]
+- polyline ['pts', ['xy', '355.6', '102.87'], ['xy', '354.33', '105.41'], ['xy', '351.79', '106.68'], ['xy', '349.25', '105.41'], ['xy', '347.98', '102.87'], ['xy', '349.25', '100.33'], ['xy', '351.79', '99.06'], ['xy', '354.33', '100.33'], ['xy', '355.6', '102.87']]
+- polyline ['pts', ['xy', '355.6', '123.19'], ['xy', '354.33', '125.73'], ['xy', '351.79', '127'], ['xy', '349.25', '125.73'], ['xy', '347.98', '123.19'], ['xy', '349.25', '120.65'], ['xy', '351.79', '119.38'], ['xy', '354.33', '120.65'], ['xy', '355.6', '123.19']]
+- polyline ['pts', ['xy', '355.6', '62.23'], ['xy', '354.33', '64.77'], ['xy', '351.79', '66.04'], ['xy', '349.25', '64.77'], ['xy', '347.98', '62.23'], ['xy', '349.25', '59.69'], ['xy', '351.79', '58.42'], ['xy', '354.33', '59.69'], ['xy', '355.6', '62.23']]
+- polyline ['pts', ['xy', '355.6', '82.55'], ['xy', '354.33', '85.09'], ['xy', '351.79', '86.36'], ['xy', '349.25', '85.09'], ['xy', '347.98', '82.55'], ['xy', '349.25', '80.01'], ['xy', '351.79', '78.74'], ['xy', '354.33', '80.01'], ['xy', '355.6', '82.55']]
+- text '02   Timing & synchronization architecture' ['at', '209.55', '20.32', '0']
+- text '10 MHz VCXO' ['at', '288.29', '43.18', '0']
+- text 'Boot from HSI' ['at', '184.15', '177.8', '0']
+- text 'CDCE913   |   08' ['at', '243.84', '93.98', '0']
+- text 'Clock switch' ['at', '184.15', '219.71', '0']
+- text 'Coax outputs' ['at', '345.44', '43.18', '0']
+- text 'DAC60501' ['at', '243.84', '43.18', '0']
+- text 'Ethernet  •  LAN8742' ['at', '27.94', '87.63', '0']
+- text 'GNSS  •  MAX-M10M' ['at', '27.94', '43.18', '0']
+- text 'GNSS time valid' ['at', '184.15', '233.68', '0']
+- text 'HSE bypass / PSI' ['at', '134.62', '86.36', '0']
+- text 'Hardware compare' ['at', '134.62', '121.92', '0']
+- text 'I²C ready' ['at', '184.15', '191.77', '0']
+- text 'J11' ['at', '360.68', '119.38', '0']
+- text 'J3' ['at', '360.68', '58.42', '0']
+- text 'J4' ['at', '360.68', '78.74', '0']
+- text 'J5' ['at', '360.68', '99.06', '0']
+- text 'PPS capture  →  PI control' ['at', '134.62', '57.15', '0']
+- text 'Power | 04 • +5 V → +3V3 / +1V8' ['at', '245.11', '143.51', '0']
+- text 'Power-up & clock initialization | QSpice bias ramp' ['at', '22.86', '162.56', '0']
+- text 'Program DAC / CDCE913' ['at', '184.15', '205.74', '0']
+- text 'STM32C593  |  05' ['at', '127', '43.18', '0']
+- text 'Service & CAN-FD' ['at', '27.94', '124.46', '0']
+- text 'Signal flow and clock domains' ['at', '22.86', '30.48', '0']
+- text 'UTC / 1 PPS' ['at', '40.64', '63.5', '0']
+**Live-only**
+- polyline ['pts', ['xy', '121.92', '133.35'], ['xy', '124.46', '134.62'], ['xy', '121.92', '135.89']]
+- polyline ['pts', ['xy', '121.92', '53.34'], ['xy', '124.46', '54.61'], ['xy', '121.92', '55.88']]
+- polyline ['pts', ['xy', '121.92', '67.31'], ['xy', '124.46', '68.58'], ['xy', '121.92', '69.85']]
+- polyline ['pts', ['xy', '121.92', '99.06'], ['xy', '124.46', '100.33'], ['xy', '121.92', '101.6']]
+- polyline ['pts', ['xy', '214.63', '134.62'], ['xy', '334.01', '134.62'], ['xy', '334.01', '82.55'], ['xy', '342.9', '82.55']]
+- polyline ['pts', ['xy', '217.17', '95.25'], ['xy', '214.63', '93.98'], ['xy', '217.17', '92.71']]
+- polyline ['pts', ['xy', '238.76', '53.34'], ['xy', '241.3', '54.61'], ['xy', '238.76', '55.88']]
+- polyline ['pts', ['xy', '241.3', '102.87'], ['xy', '227.33', '102.87'], ['xy', '227.33', '93.98'], ['xy', '214.63', '93.98']]
+- polyline ['pts', ['xy', '283.21', '59.69'], ['xy', '285.75', '60.96'], ['xy', '283.21', '62.23']]
+- polyline ['pts', ['xy', '289.56', '186.69'], ['xy', '288.29', '189.23'], ['xy', '287.02', '186.69']]
+- polyline ['pts', ['xy', '289.56', '200.66'], ['xy', '288.29', '203.2'], ['xy', '287.02', '200.66']]
+- polyline ['pts', ['xy', '289.56', '214.63'], ['xy', '288.29', '217.17'], ['xy', '287.02', '214.63']]
+- polyline ['pts', ['xy', '289.56', '228.6'], ['xy', '288.29', '231.14'], ['xy', '287.02', '228.6']]
+- polyline ['pts', ['xy', '306.07', '88.9'], ['xy', '304.8', '91.44'], ['xy', '303.53', '88.9']]
+- polyline ['pts', ['xy', '32.385', '58.42'], ['xy', '36.195', '54.61']]
+- polyline ['pts', ['xy', '32.385', '64.77'], ['xy', '32.385', '58.42'], ['xy', '28.575', '54.61']]
+- polyline ['pts', ['xy', '340.36', '60.96'], ['xy', '342.9', '62.23'], ['xy', '340.36', '63.5']]
+- polyline ['pts', ['xy', '340.36', '81.28'], ['xy', '342.9', '82.55'], ['xy', '340.36', '83.82']]
+- polyline ['pts', ['xy', '353.06', '102.87'], ['xy', '353.06', '104.14'], ['xy', '351.79', '104.14'], ['xy', '350.52', '104.14'], ['xy', '350.52', '102.87'], ['xy', '350.52', '101.6'], ['xy', '351.79', '101.6'], ['xy', '353.06', '101.6'], ['xy', '353.06', '102.87']]
+- polyline ['pts', ['xy', '353.06', '123.19'], ['xy', '353.06', '124.46'], ['xy', '351.79', '124.46'], ['xy', '350.52', '124.46'], ['xy', '350.52', '123.19'], ['xy', '350.52', '121.92'], ['xy', '351.79', '121.92'], ['xy', '353.06', '121.92'], ['xy', '353.06', '123.19']]
+- polyline ['pts', ['xy', '353.06', '62.23'], ['xy', '353.06', '63.5'], ['xy', '351.79', '63.5'], ['xy', '350.52', '63.5'], ['xy', '350.52', '62.23'], ['xy', '350.52', '60.96'], ['xy', '351.79', '60.96'], ['xy', '353.06', '60.96'], ['xy', '353.06', '62.23']]
+- polyline ['pts', ['xy', '353.06', '82.55'], ['xy', '353.06', '83.82'], ['xy', '351.79', '83.82'], ['xy', '350.52', '83.82'], ['xy', '350.52', '82.55'], ['xy', '350.52', '81.28'], ['xy', '351.79', '81.28'], ['xy', '353.06', '81.28'], ['xy', '353.06', '82.55']]
+- polyline ['pts', ['xy', '355.6', '102.87'], ['xy', '354.33', '105.41'], ['xy', '351.79', '106.68'], ['xy', '349.25', '105.41'], ['xy', '347.98', '102.87'], ['xy', '349.25', '100.33'], ['xy', '351.79', '99.06'], ['xy', '354.33', '100.33'], ['xy', '355.6', '102.87']]
+- polyline ['pts', ['xy', '355.6', '123.19'], ['xy', '354.33', '125.73'], ['xy', '351.79', '127'], ['xy', '349.25', '125.73'], ['xy', '347.98', '123.19'], ['xy', '349.25', '120.65'], ['xy', '351.79', '119.38'], ['xy', '354.33', '120.65'], ['xy', '355.6', '123.19']]
+- polyline ['pts', ['xy', '355.6', '62.23'], ['xy', '354.33', '64.77'], ['xy', '351.79', '66.04'], ['xy', '349.25', '64.77'], ['xy', '347.98', '62.23'], ['xy', '349.25', '59.69'], ['xy', '351.79', '58.42'], ['xy', '354.33', '59.69'], ['xy', '355.6', '62.23']]
+- polyline ['pts', ['xy', '355.6', '82.55'], ['xy', '354.33', '85.09'], ['xy', '351.79', '86.36'], ['xy', '349.25', '85.09'], ['xy', '347.98', '82.55'], ['xy', '349.25', '80.01'], ['xy', '351.79', '78.74'], ['xy', '354.33', '80.01'], ['xy', '355.6', '82.55']]
+- text '02   Timing & synchronization architecture' ['at', '209.55', '20.32', '0']
+- text '10 MHz VCXO' ['at', '288.29', '43.18', '0']
+- text 'Boot from HSI' ['at', '184.15', '177.8', '0']
+- text 'CDCE913   |   08' ['at', '243.84', '93.98', '0']
+- text 'Clock switch' ['at', '184.15', '219.71', '0']
+- text 'Coax outputs' ['at', '345.44', '43.18', '0']
+- text 'DAC60501' ['at', '243.84', '43.18', '0']
+- text 'Ethernet  •  LAN8742' ['at', '27.94', '87.63', '0']
+- text 'GNSS  •  MAX-M10M' ['at', '27.94', '43.18', '0']
+- text 'GNSS time valid' ['at', '184.15', '233.68', '0']
+- text 'HSE bypass / PSI' ['at', '134.62', '86.36', '0']
+- text 'Hardware compare' ['at', '134.62', '121.92', '0']
+- text 'I²C ready' ['at', '184.15', '191.77', '0']
+- text 'J11' ['at', '360.68', '119.38', '0']
+- text 'J3' ['at', '360.68', '58.42', '0']
+- text 'J4' ['at', '360.68', '78.74', '0']
+- text 'J5' ['at', '360.68', '99.06', '0']
+- text 'PPS capture  →  PI control' ['at', '134.62', '57.15', '0']
+- text 'Power | 04 • +5 V → +3V3 / +1V8' ['at', '245.11', '143.51', '0']
+- text 'Power-up & clock initialization | QSpice bias ramp' ['at', '22.86', '162.56', '0']
+- text 'Program DAC / CDCE913' ['at', '184.15', '205.74', '0']
+- text 'STM32C593  |  05' ['at', '127', '43.18', '0']
+- text 'Service & CAN-FD' ['at', '27.94', '124.46', '0']
+- text 'Signal flow and clock domains' ['at', '22.86', '30.48', '0']
+- text 'UTC / 1 PPS' ['at', '40.64', '63.5', '0']
+
+### 00_Project_Architecture.kicad_sch
+Regenerated-only: {'text': 47, 'polyline': 36, 'sheet': 7}; live-only: {'text': 47, 'sheet': 7, 'polyline': 36}.
+
+**Generated-only**
+- polyline ['pts', ['xy', '115.57', '134.62'], ['xy', '116.84', '133.35'], ['xy', '118.11', '134.62'], ['xy', '116.84', '135.89'], ['xy', '115.57', '134.62']]
+- polyline ['pts', ['xy', '115.57', '186.69'], ['xy', '116.84', '185.42'], ['xy', '118.11', '186.69'], ['xy', '116.84', '187.96'], ['xy', '115.57', '186.69']]
+- polyline ['pts', ['xy', '115.57', '200.66'], ['xy', '116.84', '199.39'], ['xy', '118.11', '200.66'], ['xy', '116.84', '201.93'], ['xy', '115.57', '200.66']]
+- polyline ['pts', ['xy', '115.57', '73.66'], ['xy', '116.84', '72.39'], ['xy', '118.11', '73.66'], ['xy', '116.84', '74.93'], ['xy', '115.57', '73.66']]
+- polyline ['pts', ['xy', '116.84', '100.33'], ['xy', '118.11', '101.6'], ['xy', '116.84', '102.87'], ['xy', '116.84', '100.33']]
+- polyline ['pts', ['xy', '116.84', '143.51'], ['xy', '118.11', '144.78'], ['xy', '116.84', '146.05'], ['xy', '116.84', '143.51']]
+- polyline ['pts', ['xy', '116.84', '149.86'], ['xy', '118.11', '151.13'], ['xy', '116.84', '152.4'], ['xy', '116.84', '149.86']]
+- polyline ['pts', ['xy', '116.84', '156.21'], ['xy', '118.11', '157.48'], ['xy', '116.84', '158.75'], ['xy', '116.84', '156.21']]
+- polyline ['pts', ['xy', '149.86', '134.62'], ['xy', '151.13', '133.35'], ['xy', '152.4', '134.62'], ['xy', '151.13', '135.89'], ['xy', '149.86', '134.62']]
+- polyline ['pts', ['xy', '149.86', '186.69'], ['xy', '151.13', '185.42'], ['xy', '152.4', '186.69'], ['xy', '151.13', '187.96'], ['xy', '149.86', '186.69']]
+- polyline ['pts', ['xy', '149.86', '200.66'], ['xy', '151.13', '199.39'], ['xy', '152.4', '200.66'], ['xy', '151.13', '201.93'], ['xy', '149.86', '200.66']]
+- polyline ['pts', ['xy', '149.86', '73.66'], ['xy', '151.13', '72.39'], ['xy', '152.4', '73.66'], ['xy', '151.13', '74.93'], ['xy', '149.86', '73.66']]
+- polyline ['pts', ['xy', '151.13', '100.33'], ['xy', '152.4', '101.6'], ['xy', '151.13', '102.87'], ['xy', '151.13', '100.33']]
+- polyline ['pts', ['xy', '151.13', '143.51'], ['xy', '152.4', '144.78'], ['xy', '151.13', '146.05'], ['xy', '151.13', '143.51']]
+- polyline ['pts', ['xy', '151.13', '149.86'], ['xy', '152.4', '151.13'], ['xy', '151.13', '152.4'], ['xy', '151.13', '149.86']]
+- polyline ['pts', ['xy', '151.13', '156.21'], ['xy', '152.4', '157.48'], ['xy', '151.13', '158.75'], ['xy', '151.13', '156.21']]
+- polyline ['pts', ['xy', '254', '102.87'], ['xy', '255.27', '101.6'], ['xy', '256.54', '102.87'], ['xy', '255.27', '104.14'], ['xy', '254', '102.87']]
+- polyline ['pts', ['xy', '255.27', '113.03'], ['xy', '256.54', '114.3'], ['xy', '255.27', '115.57'], ['xy', '255.27', '113.03']]
+- polyline ['pts', ['xy', '255.27', '157.48'], ['xy', '256.54', '158.75'], ['xy', '255.27', '160.02'], ['xy', '255.27', '157.48']]
+- polyline ['pts', ['xy', '255.27', '165.1'], ['xy', '256.54', '166.37'], ['xy', '255.27', '167.64'], ['xy', '255.27', '165.1']]
+- polyline ['pts', ['xy', '255.27', '172.72'], ['xy', '256.54', '173.99'], ['xy', '255.27', '175.26'], ['xy', '255.27', '172.72']]
+- polyline ['pts', ['xy', '255.27', '72.39'], ['xy', '256.54', '73.66'], ['xy', '255.27', '74.93'], ['xy', '255.27', '72.39']]
+- polyline ['pts', ['xy', '255.27', '78.74'], ['xy', '256.54', '80.01'], ['xy', '255.27', '81.28'], ['xy', '255.27', '78.74']]
+- polyline ['pts', ['xy', '255.27', '85.09'], ['xy', '256.54', '86.36'], ['xy', '255.27', '87.63'], ['xy', '255.27', '85.09']]
+- polyline ['pts', ['xy', '255.27', '91.44'], ['xy', '256.54', '92.71'], ['xy', '255.27', '93.98'], ['xy', '255.27', '91.44']]
+- polyline ['pts', ['xy', '300.99', '102.87'], ['xy', '302.26', '101.6'], ['xy', '303.53', '102.87'], ['xy', '302.26', '104.14'], ['xy', '300.99', '102.87']]
+- polyline ['pts', ['xy', '302.26', '113.03'], ['xy', '303.53', '114.3'], ['xy', '302.26', '115.57'], ['xy', '302.26', '113.03']]
+- polyline ['pts', ['xy', '302.26', '157.48'], ['xy', '303.53', '158.75'], ['xy', '302.26', '160.02'], ['xy', '302.26', '157.48']]
+- polyline ['pts', ['xy', '302.26', '165.1'], ['xy', '303.53', '166.37'], ['xy', '302.26', '167.64'], ['xy', '302.26', '165.1']]
+- polyline ['pts', ['xy', '302.26', '172.72'], ['xy', '303.53', '173.99'], ['xy', '302.26', '175.26'], ['xy', '302.26', '172.72']]
+- polyline ['pts', ['xy', '302.26', '72.39'], ['xy', '303.53', '73.66'], ['xy', '302.26', '74.93'], ['xy', '302.26', '72.39']]
+- polyline ['pts', ['xy', '302.26', '78.74'], ['xy', '303.53', '80.01'], ['xy', '302.26', '81.28'], ['xy', '302.26', '78.74']]
+- polyline ['pts', ['xy', '302.26', '85.09'], ['xy', '303.53', '86.36'], ['xy', '302.26', '87.63'], ['xy', '302.26', '85.09']]
+- polyline ['pts', ['xy', '302.26', '91.44'], ['xy', '303.53', '92.71'], ['xy', '302.26', '93.98'], ['xy', '302.26', '91.44']]
+- polyline ['pts', ['xy', '304.8', '213.36'], ['xy', '306.07', '212.09'], ['xy', '307.34', '213.36'], ['xy', '306.07', '214.63'], ['xy', '304.8', '213.36']]
+- polyline ['pts', ['xy', '306.07', '219.71'], ['xy', '307.34', '220.98'], ['xy', '306.07', '222.25'], ['xy', '306.07', '219.71']]
+- sheet ['at', '151.13', '30.48']
+- sheet ['at', '151.13', '66.04']
+- sheet ['at', '25.4', '127']
+- sheet ['at', '25.4', '179.07']
+- sheet ['at', '25.4', '66.04']
+- sheet ['at', '302.26', '151.13']
+- sheet ['at', '302.26', '66.04']
+- text '+3V3' ['at', '205.74', '59.69', '0']
+- text '03   Project architecture' ['at', '209.55', '20.32', '0']
+- text 'CAN_CTRL' ['at', '114.3', '186.69', '0']
+- text 'CAN_CTRL' ['at', '153.67', '186.69', '0']
+- text 'CLK_10M_TIM2_ETR' ['at', '252.73', '86.36', '0']
+- text 'CLK_10M_TIM2_ETR' ['at', '304.8', '86.36', '0']
+- text 'CLK_10M_TIM5_ETR' ['at', '252.73', '92.71', '0']
+- text 'CLK_10M_TIM5_ETR' ['at', '304.8', '92.71', '0']
+- text 'CLK_25M_HSE' ['at', '252.73', '73.66', '0']
+- text 'CLK_25M_HSE' ['at', '304.8', '73.66', '0']
+- text 'CLK_50M_MAC' ['at', '252.73', '80.01', '0']
+- text 'CLK_50M_MAC' ['at', '304.8', '80.01', '0']
+- text 'Clock & timing' ['at', '302.26', '59.69', '0']
+- text 'Controller' ['at', '151.13', '59.69', '0']
+- text 'ETH_NRST' ['at', '114.3', '101.6', '0']
+- text 'ETH_NRST' ['at', '153.67', '101.6', '0']
+- text 'External interfaces' ['at', '25.4', '59.69', '0']
+- text 'GNSS_1PPS' ['at', '114.3', '144.78', '0']
+- text 'GNSS_1PPS' ['at', '153.67', '144.78', '0']
+- text 'GNSS_EXTINT' ['at', '114.3', '151.13', '0']
+- text 'GNSS_EXTINT' ['at', '153.67', '151.13', '0']
+- text 'GNSS_RESET_N' ['at', '114.3', '157.48', '0']
+- text 'GNSS_RESET_N' ['at', '153.67', '157.48', '0']
+- text 'GNSS_UART' ['at', '114.3', '134.62', '0']
+- text 'GNSS_UART' ['at', '153.67', '134.62', '0']
+- text 'I2C_3V3' ['at', '252.73', '102.87', '0']
+- text 'I2C_3V3' ['at', '304.8', '102.87', '0']
+- text 'Interface key' ['at', '306.07', '204.47', '0']
+- text 'LED_CTRL' ['at', '114.3', '200.66', '0']
+- text 'LED_CTRL' ['at', '153.67', '200.66', '0']
+- text 'LOCAL_1PPS_IN' ['at', '252.73', '166.37', '0']
+- text 'LOCAL_1PPS_IN' ['at', '304.8', '166.37', '0']
+- text 'Page 10' ['at', '113.03', '213.36', '0']
+- text 'Page 4' ['at', '251.46', '49.53', '0']
+- text 'Page 5' ['at', '251.46', '213.36', '0']
+- text 'Page 6' ['at', '113.03', '110.49', '0']
+- text 'Page 7' ['at', '113.03', '163.83', '0']
+- text 'Page 8' ['at', '392.43', '130.81', '0']
+- text 'Page 9' ['at', '392.43', '189.23', '0']
+- text 'RMII / MDIO' ['at', '114.3', '73.66', '0']
+- text 'RMII / MDIO' ['at', '153.67', '73.66', '0']
+- text 'SAMP_CLK_IN' ['at', '252.73', '158.75', '0']
+- text 'SAMP_CLK_IN' ['at', '304.8', '158.75', '0']
+- text 'STM32_DAC_OUT' ['at', '252.73', '114.3', '0']
+- text 'STM32_DAC_OUT' ['at', '304.8', '114.3', '0']
+- text 'TRIG_OUT_IN' ['at', '252.73', '173.99', '0']
+- text 'TRIG_OUT_IN' ['at', '304.8', '173.99', '0']
+**Live-only**
+- polyline ['pts', ['xy', '115.57', '134.62'], ['xy', '116.84', '133.35'], ['xy', '118.11', '134.62'], ['xy', '116.84', '135.89'], ['xy', '115.57', '134.62']]
+- polyline ['pts', ['xy', '115.57', '186.69'], ['xy', '116.84', '185.42'], ['xy', '118.11', '186.69'], ['xy', '116.84', '187.96'], ['xy', '115.57', '186.69']]
+- polyline ['pts', ['xy', '115.57', '200.66'], ['xy', '116.84', '199.39'], ['xy', '118.11', '200.66'], ['xy', '116.84', '201.93'], ['xy', '115.57', '200.66']]
+- polyline ['pts', ['xy', '115.57', '73.66'], ['xy', '116.84', '72.39'], ['xy', '118.11', '73.66'], ['xy', '116.84', '74.93'], ['xy', '115.57', '73.66']]
+- polyline ['pts', ['xy', '116.84', '100.33'], ['xy', '118.11', '101.6'], ['xy', '116.84', '102.87'], ['xy', '116.84', '100.33']]
+- polyline ['pts', ['xy', '116.84', '143.51'], ['xy', '118.11', '144.78'], ['xy', '116.84', '146.05'], ['xy', '116.84', '143.51']]
+- polyline ['pts', ['xy', '116.84', '149.86'], ['xy', '118.11', '151.13'], ['xy', '116.84', '152.4'], ['xy', '116.84', '149.86']]
+- polyline ['pts', ['xy', '116.84', '156.21'], ['xy', '118.11', '157.48'], ['xy', '116.84', '158.75'], ['xy', '116.84', '156.21']]
+- polyline ['pts', ['xy', '149.86', '134.62'], ['xy', '151.13', '133.35'], ['xy', '152.4', '134.62'], ['xy', '151.13', '135.89'], ['xy', '149.86', '134.62']]
+- polyline ['pts', ['xy', '149.86', '186.69'], ['xy', '151.13', '185.42'], ['xy', '152.4', '186.69'], ['xy', '151.13', '187.96'], ['xy', '149.86', '186.69']]
+- polyline ['pts', ['xy', '149.86', '200.66'], ['xy', '151.13', '199.39'], ['xy', '152.4', '200.66'], ['xy', '151.13', '201.93'], ['xy', '149.86', '200.66']]
+- polyline ['pts', ['xy', '149.86', '73.66'], ['xy', '151.13', '72.39'], ['xy', '152.4', '73.66'], ['xy', '151.13', '74.93'], ['xy', '149.86', '73.66']]
+- polyline ['pts', ['xy', '151.13', '100.33'], ['xy', '152.4', '101.6'], ['xy', '151.13', '102.87'], ['xy', '151.13', '100.33']]
+- polyline ['pts', ['xy', '151.13', '143.51'], ['xy', '152.4', '144.78'], ['xy', '151.13', '146.05'], ['xy', '151.13', '143.51']]
+- polyline ['pts', ['xy', '151.13', '149.86'], ['xy', '152.4', '151.13'], ['xy', '151.13', '152.4'], ['xy', '151.13', '149.86']]
+- polyline ['pts', ['xy', '151.13', '156.21'], ['xy', '152.4', '157.48'], ['xy', '151.13', '158.75'], ['xy', '151.13', '156.21']]
+- polyline ['pts', ['xy', '254', '102.87'], ['xy', '255.27', '101.6'], ['xy', '256.54', '102.87'], ['xy', '255.27', '104.14'], ['xy', '254', '102.87']]
+- polyline ['pts', ['xy', '255.27', '113.03'], ['xy', '256.54', '114.3'], ['xy', '255.27', '115.57'], ['xy', '255.27', '113.03']]
+- polyline ['pts', ['xy', '255.27', '157.48'], ['xy', '256.54', '158.75'], ['xy', '255.27', '160.02'], ['xy', '255.27', '157.48']]
+- polyline ['pts', ['xy', '255.27', '165.1'], ['xy', '256.54', '166.37'], ['xy', '255.27', '167.64'], ['xy', '255.27', '165.1']]
+- polyline ['pts', ['xy', '255.27', '172.72'], ['xy', '256.54', '173.99'], ['xy', '255.27', '175.26'], ['xy', '255.27', '172.72']]
+- polyline ['pts', ['xy', '255.27', '72.39'], ['xy', '256.54', '73.66'], ['xy', '255.27', '74.93'], ['xy', '255.27', '72.39']]
+- polyline ['pts', ['xy', '255.27', '78.74'], ['xy', '256.54', '80.01'], ['xy', '255.27', '81.28'], ['xy', '255.27', '78.74']]
+- polyline ['pts', ['xy', '255.27', '85.09'], ['xy', '256.54', '86.36'], ['xy', '255.27', '87.63'], ['xy', '255.27', '85.09']]
+- polyline ['pts', ['xy', '255.27', '91.44'], ['xy', '256.54', '92.71'], ['xy', '255.27', '93.98'], ['xy', '255.27', '91.44']]
+- polyline ['pts', ['xy', '300.99', '102.87'], ['xy', '302.26', '101.6'], ['xy', '303.53', '102.87'], ['xy', '302.26', '104.14'], ['xy', '300.99', '102.87']]
+- polyline ['pts', ['xy', '302.26', '113.03'], ['xy', '303.53', '114.3'], ['xy', '302.26', '115.57'], ['xy', '302.26', '113.03']]
+- polyline ['pts', ['xy', '302.26', '157.48'], ['xy', '303.53', '158.75'], ['xy', '302.26', '160.02'], ['xy', '302.26', '157.48']]
+- polyline ['pts', ['xy', '302.26', '165.1'], ['xy', '303.53', '166.37'], ['xy', '302.26', '167.64'], ['xy', '302.26', '165.1']]
+- polyline ['pts', ['xy', '302.26', '172.72'], ['xy', '303.53', '173.99'], ['xy', '302.26', '175.26'], ['xy', '302.26', '172.72']]
+- polyline ['pts', ['xy', '302.26', '72.39'], ['xy', '303.53', '73.66'], ['xy', '302.26', '74.93'], ['xy', '302.26', '72.39']]
+- polyline ['pts', ['xy', '302.26', '78.74'], ['xy', '303.53', '80.01'], ['xy', '302.26', '81.28'], ['xy', '302.26', '78.74']]
+- polyline ['pts', ['xy', '302.26', '85.09'], ['xy', '303.53', '86.36'], ['xy', '302.26', '87.63'], ['xy', '302.26', '85.09']]
+- polyline ['pts', ['xy', '302.26', '91.44'], ['xy', '303.53', '92.71'], ['xy', '302.26', '93.98'], ['xy', '302.26', '91.44']]
+- polyline ['pts', ['xy', '304.8', '213.36'], ['xy', '306.07', '212.09'], ['xy', '307.34', '213.36'], ['xy', '306.07', '214.63'], ['xy', '304.8', '213.36']]
+- polyline ['pts', ['xy', '306.07', '219.71'], ['xy', '307.34', '220.98'], ['xy', '306.07', '222.25'], ['xy', '306.07', '219.71']]
+- sheet ['at', '151.13', '30.48']
+- sheet ['at', '151.13', '66.04']
+- sheet ['at', '25.4', '127']
+- sheet ['at', '25.4', '179.07']
+- sheet ['at', '25.4', '66.04']
+- sheet ['at', '302.26', '151.13']
+- sheet ['at', '302.26', '66.04']
+- text '+3V3' ['at', '205.74', '59.69', '0']
+- text '03   Project architecture' ['at', '209.55', '20.32', '0']
+- text 'CAN_CTRL' ['at', '114.3', '186.69', '0']
+- text 'CAN_CTRL' ['at', '153.67', '186.69', '0']
+- text 'CLK_10M_TIM2_ETR' ['at', '252.73', '86.36', '0']
+- text 'CLK_10M_TIM2_ETR' ['at', '304.8', '86.36', '0']
+- text 'CLK_10M_TIM5_ETR' ['at', '252.73', '92.71', '0']
+- text 'CLK_10M_TIM5_ETR' ['at', '304.8', '92.71', '0']
+- text 'CLK_25M_HSE' ['at', '252.73', '73.66', '0']
+- text 'CLK_25M_HSE' ['at', '304.8', '73.66', '0']
+- text 'CLK_50M_MAC' ['at', '252.73', '80.01', '0']
+- text 'CLK_50M_MAC' ['at', '304.8', '80.01', '0']
+- text 'Clock & timing' ['at', '302.26', '59.69', '0']
+- text 'Controller' ['at', '151.13', '59.69', '0']
+- text 'ETH_NRST' ['at', '114.3', '101.6', '0']
+- text 'ETH_NRST' ['at', '153.67', '101.6', '0']
+- text 'External interfaces' ['at', '25.4', '59.69', '0']
+- text 'GNSS_1PPS' ['at', '114.3', '144.78', '0']
+- text 'GNSS_1PPS' ['at', '153.67', '144.78', '0']
+- text 'GNSS_EXTINT' ['at', '114.3', '151.13', '0']
+- text 'GNSS_EXTINT' ['at', '153.67', '151.13', '0']
+- text 'GNSS_RESET_N' ['at', '114.3', '157.48', '0']
+- text 'GNSS_RESET_N' ['at', '153.67', '157.48', '0']
+- text 'GNSS_UART' ['at', '114.3', '134.62', '0']
+- text 'GNSS_UART' ['at', '153.67', '134.62', '0']
+- text 'I2C_3V3' ['at', '252.73', '102.87', '0']
+- text 'I2C_3V3' ['at', '304.8', '102.87', '0']
+- text 'Interface key' ['at', '306.07', '204.47', '0']
+- text 'LED_CTRL' ['at', '114.3', '200.66', '0']
+- text 'LED_CTRL' ['at', '153.67', '200.66', '0']
+- text 'LOCAL_1PPS_IN' ['at', '252.73', '166.37', '0']
+- text 'LOCAL_1PPS_IN' ['at', '304.8', '166.37', '0']
+- text 'Page 10' ['at', '113.03', '213.36', '0']
+- text 'Page 4' ['at', '251.46', '49.53', '0']
+- text 'Page 5' ['at', '251.46', '213.36', '0']
+- text 'Page 6' ['at', '113.03', '110.49', '0']
+- text 'Page 7' ['at', '113.03', '163.83', '0']
+- text 'Page 8' ['at', '392.43', '130.81', '0']
+- text 'Page 9' ['at', '392.43', '189.23', '0']
+- text 'RMII / MDIO' ['at', '114.3', '73.66', '0']
+- text 'RMII / MDIO' ['at', '153.67', '73.66', '0']
+- text 'SAMP_CLK_IN' ['at', '252.73', '158.75', '0']
+- text 'SAMP_CLK_IN' ['at', '304.8', '158.75', '0']
+- text 'STM32_DAC_OUT' ['at', '252.73', '114.3', '0']
+- text 'STM32_DAC_OUT' ['at', '304.8', '114.3', '0']
+- text 'TRIG_OUT_IN' ['at', '252.73', '173.99', '0']
+- text 'TRIG_OUT_IN' ['at', '304.8', '173.99', '0']
+
+### 01_Power.kicad_sch
+Regenerated-only: {'symbol': 46}; live-only: {'symbol': 46}.
+
+**Generated-only**
+- Connector:TestPoint TP6 ['at', '157.48', '160.02', '0']
+- Connector:TestPoint TP7 ['at', '185.42', '160.02', '0']
+- Connector:TestPoint TP3 ['at', '228.6', '48.26', '0']
+- Connector:TestPoint TP8 ['at', '266.7', '160.02', '0']
+- Connector:TestPoint TP9 ['at', '294.64', '160.02', '0']
+- Connector:TestPoint TP4 ['at', '302.26', '78.74', '180']
+- Connector:TestPoint TP5 ['at', '353.06', '48.26', '0']
+- Connector:TestPoint TP1 ['at', '71.12', '48.26', '0']
+- Connector:TestPoint TP2 ['at', '71.12', '88.9', '0']
+- Device:C C11 ['at', '147.32', '171.45', '0']
+- Device:C C42 ['at', '228.6', '59.69', '0']
+- Device:C C12 ['at', '256.54', '171.45', '0']
+- Device:C C41 ['at', '260.35', '72.39', '0']
+- Device:C C9 ['at', '332.74', '59.69', '0']
+- Device:C C10 ['at', '342.9', '59.69', '0']
+- Device:C C43 ['at', '81.28', '100.33', '0']
+- Device:C C40 ['at', '81.28', '59.69', '0']
+- Device:D_Schottky D17 ['at', '312.42', '59.69', '270']
+- Device:D_Zener D10 ['at', '63.5', '100.33', '270']
+- Device:D_Zener D16 ['at', '63.5', '59.69', '270']
+- Device:LED D2 ['at', '157.48', '179.07', '90']
+- Device:LED D4 ['at', '266.7', '179.07', '90']
+- Device:LED D18 ['at', '353.06', '67.31', '90']
+- Device:R R35 ['at', '130.81', '53.34', '90']
+- Device:R R36 ['at', '130.81', '93.98', '90']
+- Device:R R6 ['at', '137.16', '171.45', '0']
+- Device:R R7 ['at', '137.16', '179.07', '0']
+- Device:R R8 ['at', '157.48', '171.45', '0']
+- Device:R R80 ['at', '168.91', '165.1', '90']
+- Device:R R9 ['at', '193.04', '171.45', '0']
+- Device:R R68 ['at', '238.76', '58.42', '0']
+- Device:R R69 ['at', '238.76', '66.04', '0']
+- Device:R R70 ['at', '238.76', '73.66', '0']
+- Device:R R10 ['at', '246.38', '171.45', '0']
+- Device:R R11 ['at', '246.38', '179.07', '0']
+- Device:R R30 ['at', '266.7', '171.45', '0']
+- Device:R R81 ['at', '278.13', '165.1', '90']
+- Device:R R71 ['at', '289.56', '72.39', '0']
+- Device:R R72 ['at', '302.26', '69.85', '0']
+- Device:R R73 ['at', '353.06', '59.69', '0']
+- Device:R R5 ['at', '83.82', '171.45', '0']
+- DrifTicks:LDL212DR U13 ['at', '106.68', '167.64', '0']
+- DrifTicks:LDL212DR U14 ['at', '215.9', '167.64', '0']
+- Power_Management:LM66100DCK U17 ['at', '111.76', '55.88', '0']
+- Power_Management:LM66100DCK U18 ['at', '111.76', '96.52', '0']
+- Power_Management:TPS2596xx U22 ['at', '274.32', '60.96', '0']
+**Live-only**
+- Connector:TestPoint TP6 ['at', '157.48', '160.02', '0']
+- Connector:TestPoint TP7 ['at', '185.42', '160.02', '0']
+- Connector:TestPoint TP3 ['at', '228.6', '48.26', '0']
+- Connector:TestPoint TP8 ['at', '266.7', '160.02', '0']
+- Connector:TestPoint TP9 ['at', '294.64', '160.02', '0']
+- Connector:TestPoint TP4 ['at', '302.26', '78.74', '180']
+- Connector:TestPoint TP5 ['at', '353.06', '48.26', '0']
+- Connector:TestPoint TP1 ['at', '71.12', '48.26', '0']
+- Connector:TestPoint TP2 ['at', '71.12', '88.9', '0']
+- Device:C C11 ['at', '147.32', '171.45', '0']
+- Device:C C42 ['at', '228.6', '59.69', '0']
+- Device:C C12 ['at', '256.54', '171.45', '0']
+- Device:C C41 ['at', '260.35', '72.39', '0']
+- Device:C C9 ['at', '332.74', '59.69', '0']
+- Device:C C10 ['at', '342.9', '59.69', '0']
+- Device:C C43 ['at', '81.28', '100.33', '0']
+- Device:C C40 ['at', '81.28', '59.69', '0']
+- Device:D_Schottky D17 ['at', '312.42', '59.69', '270']
+- Device:D_Zener D10 ['at', '63.5', '100.33', '270']
+- Device:D_Zener D16 ['at', '63.5', '59.69', '270']
+- Device:LED D2 ['at', '157.48', '179.07', '90']
+- Device:LED D4 ['at', '266.7', '179.07', '90']
+- Device:LED D18 ['at', '353.06', '67.31', '90']
+- Device:R R35 ['at', '130.81', '53.34', '90']
+- Device:R R36 ['at', '130.81', '93.98', '90']
+- Device:R R6 ['at', '137.16', '171.45', '0']
+- Device:R R7 ['at', '137.16', '179.07', '0']
+- Device:R R8 ['at', '157.48', '171.45', '0']
+- Device:R R80 ['at', '168.91', '165.1', '90']
+- Device:R R9 ['at', '193.04', '171.45', '0']
+- Device:R R68 ['at', '238.76', '58.42', '0']
+- Device:R R69 ['at', '238.76', '66.04', '0']
+- Device:R R70 ['at', '238.76', '73.66', '0']
+- Device:R R10 ['at', '246.38', '171.45', '0']
+- Device:R R11 ['at', '246.38', '179.07', '0']
+- Device:R R30 ['at', '266.7', '171.45', '0']
+- Device:R R81 ['at', '278.13', '165.1', '90']
+- Device:R R71 ['at', '289.56', '72.39', '0']
+- Device:R R72 ['at', '302.26', '69.85', '0']
+- Device:R R73 ['at', '353.06', '59.69', '0']
+- Device:R R5 ['at', '83.82', '171.45', '0']
+- DrifTicks:LDL212DR U13 ['at', '106.68', '167.64', '0']
+- DrifTicks:LDL212DR U14 ['at', '215.9', '167.64', '0']
+- Power_Management:LM66100DCK U17 ['at', '111.76', '55.88', '0']
+- Power_Management:LM66100DCK U18 ['at', '111.76', '96.52', '0']
+- Power_Management:TPS2596xx U22 ['at', '274.32', '60.96', '0']
+
+### 02_MCU_USB_Debug.kicad_sch
+Regenerated-only: {'symbol': 22, 'text': 26, 'wire': 22, 'polyline': 7, 'label': 2, 'rectangle': 1}; live-only: {'text': 26, 'symbol': 22, 'label': 2, 'wire': 8, 'polyline': 7, 'rectangle': 1}.
+
+**Generated-only**
+- label 'USB_DM' ['at', '223.52', '88.9', '0']
+- label 'USB_DP' ['at', '223.52', '91.44', '0']
+- polyline ['pts', ['xy', '139.7', '82.55'], ['xy', '139.7', '30.48'], ['xy', '20.32', '30.48'], ['xy', '20.32', '138.43'], ['xy', '139.7', '138.43'], ['xy', '139.7', '95.25']]
+- polyline ['pts', ['xy', '144.78', '82.55'], ['xy', '144.78', '30.48'], ['xy', '337.82', '30.48'], ['xy', '337.82', '237.49'], ['xy', '144.78', '237.49'], ['xy', '144.78', '95.25']]
+- polyline ['pts', ['xy', '24.13', '154.94'], ['xy', '25.4', '153.67'], ['xy', '26.67', '154.94'], ['xy', '25.4', '156.21'], ['xy', '24.13', '154.94']]
+- polyline ['pts', ['xy', '24.13', '166.37'], ['xy', '25.4', '165.1'], ['xy', '26.67', '166.37'], ['xy', '25.4', '167.64'], ['xy', '24.13', '166.37']]
+- polyline ['pts', ['xy', '24.13', '177.8'], ['xy', '25.4', '176.53'], ['xy', '26.67', '177.8'], ['xy', '25.4', '179.07'], ['xy', '24.13', '177.8']]
+- polyline ['pts', ['xy', '24.13', '189.23'], ['xy', '25.4', '187.96'], ['xy', '26.67', '189.23'], ['xy', '25.4', '190.5'], ['xy', '24.13', '189.23']]
+- polyline ['pts', ['xy', '24.13', '200.66'], ['xy', '25.4', '199.39'], ['xy', '26.67', '200.66'], ['xy', '25.4', '201.93'], ['xy', '24.13', '200.66']]
+- rectangle ['start', '24.13', '124.46']
+- Connector:TestPoint TP10 ['at', '231.14', '114.3', '180']
+- Connector:TestPoint TP11 ['at', '297.18', '129.54', '270']
+- Connector:TestPoint TP13 ['at', '297.18', '134.62', '270']
+- Connector:TestPoint TP12 ['at', '312.42', '132.08', '270']
+- Connector:TestPoint TP14 ['at', '312.42', '137.16', '270']
+- Connector:USB_C_Receptacle_USB2.0_16P J6 ['at', '50.8', '85.09', '0']
+- Device:C C25 ['at', '223.52', '69.85', '0']
+- Device:C C39 ['at', '224.79', '116.84', '270']
+- Device:C C26 ['at', '229.87', '69.85', '0']
+- Device:C C27 ['at', '236.22', '69.85', '0']
+- Device:C C28 ['at', '242.57', '69.85', '0']
+- Device:C C29 ['at', '276.86', '69.85', '0']
+- Device:D_TVS_Dual_AAC D11 ['at', '86.36', '54.61', '0']
+- Device:R R74 ['at', '123.19', '85.09', '90']
+- Device:R R75 ['at', '123.19', '87.63', '90']
+- Device:R R27 ['at', '223.52', '191.77', '0']
+- Device:R R77 ['at', '298.45', '121.92', '90']
+- Device:R R78 ['at', '298.45', '124.46', '90']
+- Device:R R34 ['at', '43.18', '114.3', '0']
+- Device:R R28 ['at', '82.55', '96.52', '0']
+- Device:R R29 ['at', '90.17', '96.52', '0']
+- Power_Protection:USBLC6-2SC6 D3 ['at', '104.14', '85.09', '0']
+- text '05   Microcontroller, USB & debug interfaces' ['at', '209.55', '20.32', '0']
+- text '90 Ω differential; D3/D11 at connector.' ['at', '26.67', '130.81', '0']
+- text 'CAN / indicators' ['at', '39.37', '200.66', '0']
+- text 'CAN • p.10' ['at', '321.31', '143.51', '0']
+- text 'CLOCK OPTIONS' ['at', '345.44', '93.98', '0']
+- text 'Clock / I²C' ['at', '39.37', '177.8', '0']
+- text 'Clock • p.8' ['at', '321.31', '82.55', '0']
+- text 'GNSS UART / PPS' ['at', '39.37', '166.37', '0']
+- text 'GNSS • p.7' ['at', '153.67', '168.91', '0']
+- text 'Interface breakouts' ['at', '22.86', '147.32', '0']
+- text 'I²C ISOLATION' ['at', '345.44', '118.11', '0']
+- text 'LEDs • p.10' ['at', '321.31', '157.48', '0']
+- text 'PHY STRAPS' ['at', '345.44', '66.04', '0']
+- text 'Power / VCAP' ['at', '190.5', '53.34', '0']
+- text 'RMII / MDIO • p.6' ['at', '153.67', '130.81', '0']
+- text 'RMII / MDIO' ['at', '39.37', '154.94', '0']
+- text 'Reset / bring-up' ['at', '24.13', '228.6', '0']
+- text 'START-UP' ['at', '345.44', '39.37', '0']
+- text 'STDC14' ['at', '154.94', '92.71', '0']
+- text 'STM32C593 • I/O, power & debug' ['at', '148.59', '33.02', '0']
+- text 'Test points' ['at', '22.86', '220.98', '0']
+- text 'Timer/IO debug' ['at', '24.13', '236.22', '0']
+- text 'Timing outputs' ['at', '39.37', '189.23', '0']
+- text 'Timing • p.9' ['at', '321.31', '105.41', '0']
+- text 'USB LAYOUT' ['at', '26.67', '127', '0']
+- text 'USB-C Full Speed' ['at', '24.13', '33.02', '0']
+- wire ['pts', ['xy', '109.22', '85.09'], ['xy', '119.38', '85.09']]
+- wire ['pts', ['xy', '109.22', '87.63'], ['xy', '119.38', '87.63']]
+- wire ['pts', ['xy', '127', '85.09'], ['xy', '132.08', '85.09']]
+- wire ['pts', ['xy', '127', '87.63'], ['xy', '132.08', '87.63']]
+- wire ['pts', ['xy', '132.08', '85.09'], ['xy', '204.47', '85.09']]
+- wire ['pts', ['xy', '132.08', '87.63'], ['xy', '201.93', '87.63']]
+- wire ['pts', ['xy', '180.34', '101.6'], ['xy', '185.42', '101.6']]
+- wire ['pts', ['xy', '180.34', '104.14'], ['xy', '185.42', '104.14']]
+- wire ['pts', ['xy', '180.34', '106.68'], ['xy', '185.42', '106.68']]
+- wire ['pts', ['xy', '180.34', '111.76'], ['xy', '185.42', '111.76']]
+- wire ['pts', ['xy', '185.42', '101.6'], ['xy', '223.52', '101.6']]
+- wire ['pts', ['xy', '185.42', '104.14'], ['xy', '223.52', '104.14']]
+- wire ['pts', ['xy', '185.42', '106.68'], ['xy', '223.52', '106.68']]
+- wire ['pts', ['xy', '185.42', '111.76'], ['xy', '223.52', '111.76']]
+- wire ['pts', ['xy', '201.93', '91.44'], ['xy', '223.52', '91.44']]
+- wire ['pts', ['xy', '204.47', '88.9'], ['xy', '223.52', '88.9']]
+- wire ['pts', ['xy', '223.52', '101.6'], ['xy', '233.68', '101.6']]
+- wire ['pts', ['xy', '223.52', '104.14'], ['xy', '233.68', '104.14']]
+- wire ['pts', ['xy', '223.52', '106.68'], ['xy', '233.68', '106.68']]
+- wire ['pts', ['xy', '223.52', '111.76'], ['xy', '228.6', '111.76']]
+- wire ['pts', ['xy', '223.52', '88.9'], ['xy', '233.68', '88.9']]
+- wire ['pts', ['xy', '223.52', '91.44'], ['xy', '233.68', '91.44']]
+**Live-only**
+- label 'USB_DM' ['at', '110.49', '85.09', '0']
+- label 'USB_DP' ['at', '110.49', '87.63', '0']
+- polyline ['pts', ['xy', '139.7', '80.01'], ['xy', '139.7', '27.94'], ['xy', '20.32', '27.94'], ['xy', '20.32', '135.89'], ['xy', '139.7', '135.89'], ['xy', '139.7', '92.71']]
+- polyline ['pts', ['xy', '144.78', '80.01'], ['xy', '144.78', '27.94'], ['xy', '337.82', '27.94'], ['xy', '337.82', '234.95'], ['xy', '144.78', '234.95'], ['xy', '144.78', '92.71']]
+- polyline ['pts', ['xy', '24.13', '154.94'], ['xy', '25.4', '153.67'], ['xy', '26.67', '154.94'], ['xy', '25.4', '156.21'], ['xy', '24.13', '154.94']]
+- polyline ['pts', ['xy', '24.13', '166.37'], ['xy', '25.4', '165.1'], ['xy', '26.67', '166.37'], ['xy', '25.4', '167.64'], ['xy', '24.13', '166.37']]
+- polyline ['pts', ['xy', '24.13', '177.8'], ['xy', '25.4', '176.53'], ['xy', '26.67', '177.8'], ['xy', '25.4', '179.07'], ['xy', '24.13', '177.8']]
+- polyline ['pts', ['xy', '24.13', '189.23'], ['xy', '25.4', '187.96'], ['xy', '26.67', '189.23'], ['xy', '25.4', '190.5'], ['xy', '24.13', '189.23']]
+- polyline ['pts', ['xy', '24.13', '200.66'], ['xy', '25.4', '199.39'], ['xy', '26.67', '200.66'], ['xy', '25.4', '201.93'], ['xy', '24.13', '200.66']]
+- rectangle ['start', '26.67', '121.92']
+- Connector:TestPoint TP10 ['at', '231.14', '114.3', '180']
+- Connector:TestPoint TP11 ['at', '297.18', '129.54', '270']
+- Connector:TestPoint TP13 ['at', '297.18', '134.62', '270']
+- Connector:TestPoint TP12 ['at', '312.42', '132.08', '270']
+- Connector:TestPoint TP14 ['at', '312.42', '137.16', '270']
+- Connector:USB_C_Receptacle_USB2.0_16P J6 ['at', '50.8', '85.09', '0']
+- Device:C C25 ['at', '223.52', '69.85', '0']
+- Device:C C39 ['at', '224.79', '116.84', '270']
+- Device:C C26 ['at', '229.87', '69.85', '0']
+- Device:C C27 ['at', '236.22', '69.85', '0']
+- Device:C C28 ['at', '242.57', '69.85', '0']
+- Device:C C29 ['at', '276.86', '69.85', '0']
+- Device:D_TVS_Dual_AAC D11 ['at', '86.36', '54.61', '0']
+- Device:R R27 ['at', '223.52', '191.77', '0']
+- Device:R R74 ['at', '229.87', '88.9', '90']
+- Device:R R75 ['at', '229.87', '91.44', '90']
+- Device:R R77 ['at', '298.45', '121.92', '90']
+- Device:R R78 ['at', '298.45', '124.46', '90']
+- Device:R R34 ['at', '43.18', '114.3', '0']
+- Device:R R28 ['at', '82.55', '96.52', '0']
+- Device:R R29 ['at', '90.17', '96.52', '0']
+- Power_Protection:USBLC6-2SC6 D3 ['at', '104.14', '85.09', '0']
+- text '05   Microcontroller, USB & debug interfaces' ['at', '209.55', '20.32', '0']
+- text '90 Ω differential; D3/D11 at connector.' ['at', '29.21', '128.27', '0']
+- text 'CAN / indicators' ['at', '39.37', '200.66', '0']
+- text 'CAN • p.10' ['at', '321.31', '143.51', '0']
+- text 'CLOCK OPTIONS' ['at', '345.44', '93.98', '0']
+- text 'Clock / I2C' ['at', '39.37', '177.8', '0']
+- text 'Clock • p.8' ['at', '321.31', '82.55', '0']
+- text 'GNSS UART / PPS' ['at', '39.37', '166.37', '0']
+- text 'GNSS • p.7' ['at', '153.67', '168.91', '0']
+- text 'Interface breakouts' ['at', '22.86', '147.32', '0']
+- text 'I²C ISOLATION' ['at', '345.44', '118.11', '0']
+- text 'LEDs • p.10' ['at', '321.31', '157.48', '0']
+- text 'PHY STRAPS' ['at', '345.44', '66.04', '0']
+- text 'Power / VCAP' ['at', '190.5', '53.34', '0']
+- text 'RMII / MDIO • p.6' ['at', '153.67', '130.81', '0']
+- text 'RMII / MDIO' ['at', '39.37', '154.94', '0']
+- text 'Reset / bring-up' ['at', '24.13', '228.6', '0']
+- text 'START-UP' ['at', '345.44', '39.37', '0']
+- text 'STDC14' ['at', '154.94', '92.71', '0']
+- text 'STM32C593 • I/O, power & debug' ['at', '148.59', '33.02', '0']
+- text 'Test points' ['at', '22.86', '220.98', '0']
+- text 'Timer/IO debug' ['at', '24.13', '236.22', '0']
+- text 'Timing outputs' ['at', '39.37', '189.23', '0']
+- text 'Timing • p.9' ['at', '321.31', '105.41', '0']
+- text 'USB LAYOUT' ['at', '29.21', '124.46', '0']
+- text 'USB-C Full Speed' ['at', '24.13', '33.02', '0']
+- wire ['pts', ['xy', '109.22', '85.09'], ['xy', '204.47', '85.09']]
+- wire ['pts', ['xy', '109.22', '87.63'], ['xy', '201.93', '87.63']]
+- wire ['pts', ['xy', '180.34', '101.6'], ['xy', '233.68', '101.6']]
+- wire ['pts', ['xy', '180.34', '104.14'], ['xy', '233.68', '104.14']]
+- wire ['pts', ['xy', '180.34', '106.68'], ['xy', '233.68', '106.68']]
+- wire ['pts', ['xy', '180.34', '111.76'], ['xy', '228.6', '111.76']]
+- wire ['pts', ['xy', '201.93', '91.44'], ['xy', '226.06', '91.44']]
+- wire ['pts', ['xy', '204.47', '88.9'], ['xy', '226.06', '88.9']]
+
+### 03_Ethernet.kicad_sch
+Regenerated-only: {'symbol': 31}; live-only: {'symbol': 31}.
+
+**Generated-only**
+- Connector:TestPoint TP16 ['at', '142.24', '41.91', '0']
+- Connector:TestPoint TP21 ['at', '172.72', '110.49', '180']
+- Connector:TestPoint TP17 ['at', '172.72', '69.85', '0']
+- Connector:TestPoint TP22 ['at', '187.96', '110.49', '180']
+- Connector:TestPoint TP18 ['at', '187.96', '69.85', '0']
+- Connector:TestPoint TP23 ['at', '203.2', '110.49', '180']
+- Connector:TestPoint TP19 ['at', '203.2', '69.85', '0']
+- Connector:TestPoint TP24 ['at', '218.44', '110.49', '180']
+- Connector:TestPoint TP20 ['at', '218.44', '69.85', '0']
+- Connector:TestPoint TP15 ['at', '77.47', '46.99', '0']
+- Device:C C32 ['at', '113.03', '41.91', '0']
+- Device:C C34 ['at', '133.35', '53.34', '0']
+- Device:C C35 ['at', '142.24', '53.34', '0']
+- Device:C C36 ['at', '53.34', '58.42', '0']
+- Device:C C33 ['at', '99.06', '58.42', '0']
+- Device:FerriteBead_Small FB3 ['at', '106.68', '46.99', '0']
+- Device:R R50 ['at', '167.64', '66.04', '0']
+- Device:R R64 ['at', '177.8', '66.04', '0']
+- Device:R R65 ['at', '193.04', '66.04', '0']
+- Device:R R66 ['at', '208.28', '66.04', '0']
+- Device:R R51 ['at', '231.14', '109.22', '0']
+- Device:R R76 ['at', '245.11', '102.87', '90']
+- Device:R R47 ['at', '67.31', '115.57', '90']
+- Device:R R42 ['at', '68.58', '58.42', '0']
+- Device:R R43 ['at', '77.47', '58.42', '0']
+- Device:R R46 ['at', '82.55', '95.25', '90']
+- Device:R R48 ['at', '83.82', '104.14', '0']
+- Device:R R44 ['at', '86.36', '58.42', '0']
+- Device:R R41 ['at', '93.98', '121.92', '0']
+- Device:R R58 ['at', '93.98', '99.06', '0']
+- Device:R R45 ['at', '95.25', '58.42', '0']
+**Live-only**
+- Connector:TestPoint TP16 ['at', '142.24', '41.91', '0']
+- Connector:TestPoint TP21 ['at', '172.72', '110.49', '180']
+- Connector:TestPoint TP17 ['at', '172.72', '69.85', '0']
+- Connector:TestPoint TP22 ['at', '187.96', '110.49', '180']
+- Connector:TestPoint TP18 ['at', '187.96', '69.85', '0']
+- Connector:TestPoint TP23 ['at', '203.2', '110.49', '180']
+- Connector:TestPoint TP19 ['at', '203.2', '69.85', '0']
+- Connector:TestPoint TP24 ['at', '218.44', '110.49', '180']
+- Connector:TestPoint TP20 ['at', '218.44', '69.85', '0']
+- Connector:TestPoint TP15 ['at', '77.47', '46.99', '0']
+- Device:C C32 ['at', '113.03', '41.91', '0']
+- Device:C C34 ['at', '133.35', '53.34', '0']
+- Device:C C35 ['at', '142.24', '53.34', '0']
+- Device:C C36 ['at', '53.34', '58.42', '0']
+- Device:C C33 ['at', '99.06', '58.42', '0']
+- Device:FerriteBead_Small FB3 ['at', '106.68', '46.99', '0']
+- Device:R R50 ['at', '167.64', '66.04', '0']
+- Device:R R64 ['at', '177.8', '66.04', '0']
+- Device:R R65 ['at', '193.04', '66.04', '0']
+- Device:R R66 ['at', '208.28', '66.04', '0']
+- Device:R R51 ['at', '231.14', '109.22', '0']
+- Device:R R76 ['at', '245.11', '102.87', '90']
+- Device:R R47 ['at', '67.31', '115.57', '90']
+- Device:R R42 ['at', '68.58', '58.42', '0']
+- Device:R R43 ['at', '77.47', '58.42', '0']
+- Device:R R46 ['at', '82.55', '95.25', '90']
+- Device:R R48 ['at', '83.82', '104.14', '0']
+- Device:R R44 ['at', '86.36', '58.42', '0']
+- Device:R R41 ['at', '93.98', '121.92', '0']
+- Device:R R58 ['at', '93.98', '99.06', '0']
+- Device:R R45 ['at', '95.25', '58.42', '0']
+
+### 04_GNSS_Antenna.kicad_sch
+Regenerated-only: {'symbol': 36, 'rectangle': 2, 'text': 9, 'junction': 1, 'wire': 1}; live-only: {'symbol': 34, 'text': 9, 'junction': 1, 'rectangle': 2, 'wire': 2, 'label': 1}.
+
+**Generated-only**
+- junction ['at', '163.83', '106.68']
+- rectangle ['start', '24.13', '101.6']
+- rectangle ['start', '331.47', '124.46']
+- 74xGxx:74LVC2G07 U3 ['at', '195.58', '118.11', '0']
+- 74xGxx:74LVC2G07 U3 ['at', '195.58', '133.35', '0']
+- 74xGxx:74LVC2G07 U3 ['at', '233.68', '128.27', '0']
+- Comparator:TLV7031DBV U2 ['at', '166.37', '118.11', '0']
+- Connector:Conn_Coaxial J1 ['at', '93.98', '66.04', '0']
+- Connector:TestPoint TP32 ['at', '137.16', '86.36', '180']
+- Connector:TestPoint TP31 ['at', '208.28', '83.82', '0']
+- Connector:TestPoint TP30 ['at', '210.82', '106.68', '270']
+- Connector:TestPoint TP33 ['at', '215.9', '123.19', '180']
+- Connector:TestPoint TP34 ['at', '215.9', '138.43', '180']
+- Connector:TestPoint TP28 ['at', '276.86', '106.68', '180']
+- Connector:TestPoint TP25 ['at', '289.56', '60.96', '0']
+- Connector:TestPoint TP29 ['at', '294.64', '106.68', '180']
+- Connector:TestPoint TP26 ['at', '302.26', '60.96', '0']
+- Connector:TestPoint TP27 ['at', '312.42', '106.68', '180']
+- Device:C C2 ['at', '161.29', '77.47', '0']
+- Device:C C5 ['at', '161.29', '92.71', '0']
+- Device:C C6 ['at', '175.26', '110.49', '0']
+- Device:C C8 ['at', '200.66', '95.25', '0']
+- Device:C C1 ['at', '209.55', '73.66', '90']
+- Device:C C3 ['at', '233.68', '57.15', '0']
+- Device:C C4 ['at', '240.03', '57.15', '0']
+- Device:C C7 ['at', '254', '127', '0']
+- Device:D_TVS_Dual_AAC D1 ['at', '104.14', '74.93', '90']
+- Device:FerriteBead_Small FB1 ['at', '193.04', '81.28', '0']
+- Device:L L1 ['at', '144.78', '69.85', '0']
+- Device:R R4 ['at', '132.08', '106.68', '0']
+- Device:R R3 ['at', '132.08', '99.06', '0']
+- Device:R R1 ['at', '144.78', '77.47', '0']
+- Device:R R59 ['at', '205.74', '102.87', '0']
+- Device:R R67 ['at', '213.36', '92.71', '0']
+- Device:R R57 ['at', '283.21', '81.28', '90']
+- Device:R R79 ['at', '283.21', '91.44', '90']
+- Power_Management:MIC2091-1YM5 U4 ['at', '180.34', '88.9', '0']
+- power:+3V3 #PWR714 ['at', '163.83', '104.14', '0']
+- power:+3V3 #PWR707 ['at', '205.74', '99.06', '0']
+- text 'Configure active polarity.' ['at', '334.01', '138.43', '0']
+- text 'Enable 3-pin supervision' ['at', '334.01', '132.08', '0']
+- text 'FIRMWARE' ['at', '334.01', '127', '0']
+- text 'Keep D1 at SMA launch.' ['at', '26.67', '109.22', '0']
+- text 'Keep UART / PPS away from RF.' ['at', '26.67', '114.3', '0']
+- text 'LAYOUT' ['at', '26.67', '104.14', '0']
+- text 'Route RF as 50 Ω grounded CPW.' ['at', '26.67', '111.76', '0']
+- text 'Verify open/short and retry.' ['at', '334.01', '140.97', '0']
+- text 'via CFG-HW-ANT_*.' ['at', '334.01', '134.62', '0']
+- wire ['pts', ['xy', '163.83', '104.14'], ['xy', '163.83', '106.68']]
+**Live-only**
+- junction ['at', '200.66', '91.44']
+- label 'VDD_ANT_FILT' ['at', '170.18', '106.68', '0']
+- rectangle ['start', '272.415', '125.73']
+- rectangle ['start', '62.23', '93.98']
+- 74xGxx:74LVC2G07 U3 ['at', '195.58', '118.11', '0']
+- 74xGxx:74LVC2G07 U3 ['at', '195.58', '133.35', '0']
+- 74xGxx:74LVC2G07 U3 ['at', '233.68', '128.27', '0']
+- Comparator:TLV7031DBV U2 ['at', '166.37', '118.11', '0']
+- Connector:Conn_Coaxial J1 ['at', '93.98', '66.04', '0']
+- Connector:TestPoint TP32 ['at', '137.16', '86.36', '180']
+- Connector:TestPoint TP31 ['at', '208.28', '83.82', '0']
+- Connector:TestPoint TP30 ['at', '210.82', '106.68', '270']
+- Connector:TestPoint TP33 ['at', '215.9', '123.19', '180']
+- Connector:TestPoint TP34 ['at', '215.9', '138.43', '180']
+- Connector:TestPoint TP28 ['at', '276.86', '106.68', '180']
+- Connector:TestPoint TP25 ['at', '289.56', '60.96', '0']
+- Connector:TestPoint TP29 ['at', '294.64', '106.68', '180']
+- Connector:TestPoint TP26 ['at', '302.26', '60.96', '0']
+- Connector:TestPoint TP27 ['at', '312.42', '106.68', '180']
+- Device:C C2 ['at', '161.29', '77.47', '0']
+- Device:C C5 ['at', '161.29', '92.71', '0']
+- Device:C C6 ['at', '175.26', '110.49', '0']
+- Device:C C8 ['at', '200.66', '95.25', '0']
+- Device:C C1 ['at', '209.55', '73.66', '90']
+- Device:C C3 ['at', '233.68', '57.15', '0']
+- Device:C C4 ['at', '240.03', '57.15', '0']
+- Device:C C7 ['at', '254', '127', '0']
+- Device:D_TVS_Dual_AAC D1 ['at', '104.14', '74.93', '90']
+- Device:FerriteBead_Small FB1 ['at', '193.04', '81.28', '0']
+- Device:L L1 ['at', '144.78', '69.85', '0']
+- Device:R R4 ['at', '132.08', '106.68', '0']
+- Device:R R3 ['at', '132.08', '99.06', '0']
+- Device:R R1 ['at', '144.78', '77.47', '0']
+- Device:R R59 ['at', '205.74', '102.87', '0']
+- Device:R R67 ['at', '213.36', '92.71', '0']
+- Device:R R57 ['at', '283.21', '81.28', '90']
+- Device:R R79 ['at', '283.21', '91.44', '90']
+- Power_Management:MIC2091-1YM5 U4 ['at', '180.34', '88.9', '0']
+- text 'Configure active polarity.' ['at', '274.955', '139.7', '0']
+- text 'Enable 3-pin supervision' ['at', '274.955', '133.35', '0']
+- text 'FIRMWARE' ['at', '274.955', '128.27', '0']
+- text 'Keep D1 at SMA launch.' ['at', '64.77', '101.6', '0']
+- text 'Keep UART / PPS away from RF.' ['at', '64.77', '106.68', '0']
+- text 'LAYOUT' ['at', '64.77', '96.52', '0']
+- text 'Route RF as 50 Ω grounded CPW.' ['at', '64.77', '104.14', '0']
+- text 'Verify open/short and retry.' ['at', '274.955', '142.24', '0']
+- text 'via CFG-HW-ANT_*.' ['at', '274.955', '135.89', '0']
+- wire ['pts', ['xy', '205.74', '91.44'], ['xy', '200.66', '91.44']]
+- wire ['pts', ['xy', '205.74', '99.06'], ['xy', '205.74', '91.44']]
+
+### 05_ClockTree_DPLL.kicad_sch
+Regenerated-only: {'symbol': 40, 'text': 1, 'polyline': 2}; live-only: {'symbol': 40, 'polyline': 2, 'text': 1}.
+
+**Generated-only**
+- polyline ['pts', ['xy', '20.32', '124.46'], ['xy', '20.32', '27.94'], ['xy', '400.05', '27.94'], ['xy', '400.05', '124.46']]
+- polyline ['pts', ['xy', '20.32', '132.08'], ['xy', '20.32', '242.57'], ['xy', '271.78', '242.57'], ['xy', '271.78', '132.08']]
+- 74xGxx:74LVC1G34 U9 ['at', '218.44', '73.66', '0']
+- Connector:TestPoint TP35 ['at', '119.38', '95.25', '270']
+- Connector:TestPoint TP43 ['at', '129.54', '152.4', '0']
+- Connector:TestPoint TP44 ['at', '129.54', '165.1', '180']
+- Connector:TestPoint TP36 ['at', '157.48', '66.04', '90']
+- Connector:TestPoint TP37 ['at', '165.1', '45.72', '0']
+- Connector:TestPoint TP38 ['at', '200.66', '78.74', '180']
+- Connector:TestPoint TP45 ['at', '214.63', '152.4', '0']
+- Connector:TestPoint TP46 ['at', '214.63', '165.1', '180']
+- Connector:TestPoint TP39 ['at', '231.14', '68.58', '0']
+- Connector:TestPoint TP40 ['at', '292.1', '68.58', '0']
+- Connector:TestPoint TP42 ['at', '292.1', '93.98', '180']
+- Connector:TestPoint TP41 ['at', '299.72', '68.58', '0']
+- Device:C C14 ['at', '109.22', '99.06', '0']
+- Device:C C13 ['at', '114.3', '62.23', '0']
+- Device:C C15 ['at', '160.02', '80.01', '0']
+- Device:C C16 ['at', '165.1', '57.15', '0']
+- Device:C C21 ['at', '167.64', '148.59', '0']
+- Device:C C38 ['at', '167.64', '176.53', '0']
+- Device:C C17 ['at', '172.72', '57.15', '0']
+- Device:C C18 ['at', '220.98', '59.69', '0']
+- Device:C C19 ['at', '241.3', '62.23', '0']
+- Device:C C20 ['at', '271.78', '62.23', '0']
+- Device:FerriteBead_Small FB2 ['at', '180.34', '45.72', '0']
+- Device:R R19 ['at', '109.22', '151.13', '0']
+- Device:R R18 ['at', '116.84', '151.13', '0']
+- Device:R R12 ['at', '133.35', '73.66', '90']
+- Device:R R56 ['at', '142.24', '82.55', '0']
+- Device:R R13 ['at', '151.13', '73.66', '90']
+- Device:R R17 ['at', '177.8', '140.97', '0']
+- Device:R R54 ['at', '204.47', '91.44', '90']
+- Device:R R55 ['at', '204.47', '99.06', '90']
+- Device:R R20 ['at', '222.25', '151.13', '0']
+- Device:R R21 ['at', '227.33', '151.13', '0']
+- Device:R R15 ['at', '283.21', '73.66', '90']
+- Device:R R16 ['at', '283.21', '81.28', '90']
+- Device:R R14 ['at', '283.21', '88.9', '90']
+- DrifTicks:CDCE913PWR U6 ['at', '256.54', '81.28', '0']
+- Interface:PCA9306 U15 ['at', '190.5', '157.48', '0']
+- Sensor_Humidity:SHT4x U21 ['at', '154.94', '182.88', '0']
+- text 'SYNTHESIS' ['at', '326.39', '73.66', '0']
+**Live-only**
+- polyline ['pts', ['xy', '20.32', '124.46'], ['xy', '20.32', '27.94'], ['xy', '400.05', '27.94'], ['xy', '400.05', '124.46']]
+- polyline ['pts', ['xy', '20.32', '132.08'], ['xy', '20.32', '242.57'], ['xy', '271.78', '242.57'], ['xy', '271.78', '132.08']]
+- 74xGxx:74LVC1G34 U9 ['at', '218.44', '73.66', '0']
+- Connector:TestPoint TP35 ['at', '119.38', '95.25', '270']
+- Connector:TestPoint TP43 ['at', '129.54', '152.4', '0']
+- Connector:TestPoint TP44 ['at', '129.54', '165.1', '180']
+- Connector:TestPoint TP36 ['at', '157.48', '66.04', '90']
+- Connector:TestPoint TP37 ['at', '165.1', '45.72', '0']
+- Connector:TestPoint TP38 ['at', '200.66', '78.74', '180']
+- Connector:TestPoint TP45 ['at', '214.63', '152.4', '0']
+- Connector:TestPoint TP46 ['at', '214.63', '165.1', '180']
+- Connector:TestPoint TP39 ['at', '231.14', '68.58', '0']
+- Connector:TestPoint TP40 ['at', '292.1', '68.58', '0']
+- Connector:TestPoint TP42 ['at', '292.1', '93.98', '180']
+- Connector:TestPoint TP41 ['at', '299.72', '68.58', '0']
+- Device:C C14 ['at', '109.22', '99.06', '0']
+- Device:C C13 ['at', '114.3', '62.23', '0']
+- Device:C C15 ['at', '160.02', '80.01', '0']
+- Device:C C16 ['at', '165.1', '57.15', '0']
+- Device:C C21 ['at', '167.64', '148.59', '0']
+- Device:C C38 ['at', '167.64', '176.53', '0']
+- Device:C C17 ['at', '172.72', '57.15', '0']
+- Device:C C18 ['at', '220.98', '59.69', '0']
+- Device:C C19 ['at', '241.3', '62.23', '0']
+- Device:C C20 ['at', '271.78', '62.23', '0']
+- Device:FerriteBead_Small FB2 ['at', '180.34', '45.72', '0']
+- Device:R R19 ['at', '109.22', '151.13', '0']
+- Device:R R18 ['at', '116.84', '151.13', '0']
+- Device:R R12 ['at', '133.35', '73.66', '90']
+- Device:R R56 ['at', '142.24', '82.55', '0']
+- Device:R R13 ['at', '151.13', '73.66', '90']
+- Device:R R17 ['at', '177.8', '140.97', '0']
+- Device:R R54 ['at', '204.47', '91.44', '90']
+- Device:R R55 ['at', '204.47', '99.06', '90']
+- Device:R R20 ['at', '222.25', '151.13', '0']
+- Device:R R21 ['at', '227.33', '151.13', '0']
+- Device:R R15 ['at', '283.21', '73.66', '90']
+- Device:R R16 ['at', '283.21', '81.28', '90']
+- Device:R R14 ['at', '283.21', '88.9', '90']
+- DrifTicks:CDCE913PWR U6 ['at', '256.54', '81.28', '0']
+- Interface:PCA9306 U15 ['at', '190.5', '157.48', '0']
+- Sensor_Humidity:SHT4x U21 ['at', '154.94', '182.88', '0']
+- text 'SYNTHESIS' ['at', '326.39', '73.66', '0']
+
+### 06_BNC_Outputs.kicad_sch
+Regenerated-only: {'symbol': 31}; live-only: {'symbol': 31}.
+
+**Generated-only**
+- 74xGxx:74LVC2G34 U12 ['at', '106.68', '134.62', '0']
+- 74xGxx:74LVC2G34 U12 ['at', '106.68', '147.32', '0']
+- 74xGxx:74LVC2G34 U10 ['at', '106.68', '60.96', '0']
+- 74xGxx:74LVC2G34 U10 ['at', '106.68', '73.66', '0']
+- 74xGxx:74LVC2G34 U20 ['at', '279.4', '120.65', '0']
+- 74xGxx:74LVC2G34 U11 ['at', '279.4', '46.99', '0']
+- 74xGxx:74LVC2G34 U20 ['at', '304.8', '134.62', '0']
+- 74xGxx:74LVC2G34 U20 ['at', '304.8', '147.32', '0']
+- 74xGxx:74LVC2G34 U11 ['at', '304.8', '60.96', '0']
+- 74xGxx:74LVC2G34 U11 ['at', '304.8', '73.66', '0']
+- 74xGxx:74LVC2G34 U12 ['at', '81.28', '120.65', '0']
+- 74xGxx:74LVC2G34 U10 ['at', '81.28', '46.99', '0']
+- Device:C C37 ['at', '269.24', '116.84', '0']
+- Device:C C23 ['at', '269.24', '43.18', '0']
+- Device:C C24 ['at', '71.12', '116.84', '0']
+- Device:C C22 ['at', '71.12', '43.18', '0']
+- Device:D_TVS_Dual_AAC D14 ['at', '149.86', '146.05', '90']
+- Device:D_TVS_Dual_AAC D12 ['at', '149.86', '72.39', '90']
+- Device:D_TVS_Dual_AAC D15 ['at', '347.98', '146.05', '90']
+- Device:D_TVS_Dual_AAC D13 ['at', '347.98', '72.39', '90']
+- Device:R R25 ['at', '128.27', '134.62', '90']
+- Device:R R62 ['at', '128.27', '147.32', '90']
+- Device:R R22 ['at', '128.27', '60.96', '90']
+- Device:R R60 ['at', '128.27', '73.66', '90']
+- Device:R R53 ['at', '287.02', '153.67', '0']
+- Device:R R24 ['at', '287.02', '80.01', '0']
+- Device:R R52 ['at', '326.39', '134.62', '90']
+- Device:R R63 ['at', '326.39', '147.32', '90']
+- Device:R R23 ['at', '326.39', '60.96', '90']
+- Device:R R61 ['at', '326.39', '73.66', '90']
+- Device:R R26 ['at', '88.9', '153.67', '0']
+**Live-only**
+- 74xGxx:74LVC2G34 U12 ['at', '106.68', '134.62', '0']
+- 74xGxx:74LVC2G34 U12 ['at', '106.68', '147.32', '0']
+- 74xGxx:74LVC2G34 U10 ['at', '106.68', '60.96', '0']
+- 74xGxx:74LVC2G34 U10 ['at', '106.68', '73.66', '0']
+- 74xGxx:74LVC2G34 U20 ['at', '279.4', '120.65', '0']
+- 74xGxx:74LVC2G34 U11 ['at', '279.4', '46.99', '0']
+- 74xGxx:74LVC2G34 U20 ['at', '304.8', '134.62', '0']
+- 74xGxx:74LVC2G34 U20 ['at', '304.8', '147.32', '0']
+- 74xGxx:74LVC2G34 U11 ['at', '304.8', '60.96', '0']
+- 74xGxx:74LVC2G34 U11 ['at', '304.8', '73.66', '0']
+- 74xGxx:74LVC2G34 U12 ['at', '81.28', '120.65', '0']
+- 74xGxx:74LVC2G34 U10 ['at', '81.28', '46.99', '0']
+- Device:C C37 ['at', '269.24', '116.84', '0']
+- Device:C C23 ['at', '269.24', '43.18', '0']
+- Device:C C24 ['at', '71.12', '116.84', '0']
+- Device:C C22 ['at', '71.12', '43.18', '0']
+- Device:D_TVS_Dual_AAC D14 ['at', '149.86', '146.05', '90']
+- Device:D_TVS_Dual_AAC D12 ['at', '149.86', '72.39', '90']
+- Device:D_TVS_Dual_AAC D15 ['at', '347.98', '146.05', '90']
+- Device:D_TVS_Dual_AAC D13 ['at', '347.98', '72.39', '90']
+- Device:R R25 ['at', '128.27', '134.62', '90']
+- Device:R R62 ['at', '128.27', '147.32', '90']
+- Device:R R22 ['at', '128.27', '60.96', '90']
+- Device:R R60 ['at', '128.27', '73.66', '90']
+- Device:R R53 ['at', '287.02', '153.67', '0']
+- Device:R R24 ['at', '287.02', '80.01', '0']
+- Device:R R52 ['at', '326.39', '134.62', '90']
+- Device:R R63 ['at', '326.39', '147.32', '90']
+- Device:R R23 ['at', '326.39', '60.96', '90']
+- Device:R R61 ['at', '326.39', '73.66', '90']
+- Device:R R26 ['at', '88.9', '153.67', '0']
+
+### 07_CAN_LEDs_Mech.kicad_sch
+Regenerated-only: {'symbol': 83, 'junction': 2, 'wire': 6}; live-only: {'symbol': 81, 'wire': 2}.
+
+**Generated-only**
+- junction ['at', '129.54', '40.64']
+- junction ['at', '129.54', '71.12']
+- Connector:TestPoint TP59 ['at', '106.68', '132.08', '0']
+- Connector:TestPoint TP86 ['at', '106.68', '152.4', '0']
+- Connector:TestPoint TP60 ['at', '114.3', '132.08', '0']
+- Connector:TestPoint TP87 ['at', '114.3', '152.4', '0']
+- Connector:TestPoint TP61 ['at', '121.92', '132.08', '0']
+- Connector:TestPoint TP88 ['at', '121.92', '152.4', '0']
+- Connector:TestPoint TP62 ['at', '129.54', '132.08', '0']
+- Connector:TestPoint TP89 ['at', '129.54', '152.4', '0']
+- Connector:TestPoint TP49 ['at', '129.54', '35.56', '0']
+- Connector:TestPoint TP50 ['at', '129.54', '76.2', '180']
+- Connector:TestPoint TP63 ['at', '137.16', '132.08', '0']
+- Connector:TestPoint TP90 ['at', '137.16', '152.4', '0']
+- Connector:TestPoint TP64 ['at', '144.78', '132.08', '0']
+- Connector:TestPoint TP91 ['at', '144.78', '152.4', '0']
+- Connector:TestPoint TP65 ['at', '152.4', '132.08', '0']
+- Connector:TestPoint TP92 ['at', '152.4', '152.4', '0']
+- Connector:TestPoint TP66 ['at', '160.02', '132.08', '0']
+- Connector:TestPoint TP93 ['at', '160.02', '152.4', '0']
+- Connector:TestPoint TP67 ['at', '167.64', '132.08', '0']
+- Connector:TestPoint TP94 ['at', '167.64', '152.4', '0']
+- Connector:TestPoint TP68 ['at', '175.26', '132.08', '0']
+- Connector:TestPoint TP95 ['at', '175.26', '152.4', '0']
+- Connector:TestPoint TP69 ['at', '182.88', '132.08', '0']
+- Connector:TestPoint TP96 ['at', '182.88', '152.4', '0']
+- Connector:TestPoint TP70 ['at', '190.5', '132.08', '0']
+- Connector:TestPoint TP97 ['at', '190.5', '152.4', '0']
+- Connector:TestPoint TP71 ['at', '198.12', '132.08', '0']
+- Connector:TestPoint TP98 ['at', '198.12', '152.4', '0']
+- Connector:TestPoint TP72 ['at', '205.74', '132.08', '0']
+- Connector:TestPoint TP99 ['at', '205.74', '152.4', '0']
+- Connector:TestPoint TP51 ['at', '205.74', '50.8', '90']
+- Connector:TestPoint TP73 ['at', '213.36', '132.08', '0']
+- Connector:TestPoint TP100 ['at', '213.36', '152.4', '0']
+- Connector:TestPoint TP74 ['at', '220.98', '132.08', '0']
+- Connector:TestPoint TP101 ['at', '220.98', '152.4', '0']
+- Connector:TestPoint TP52 ['at', '223.52', '50.8', '90']
+- Connector:TestPoint TP75 ['at', '228.6', '132.08', '0']
+- Connector:TestPoint TP102 ['at', '228.6', '152.4', '0']
+- Connector:TestPoint TP76 ['at', '236.22', '132.08', '0']
+- Connector:TestPoint TP103 ['at', '236.22', '152.4', '0']
+- Connector:TestPoint TP53 ['at', '241.3', '50.8', '90']
+- Connector:TestPoint TP77 ['at', '243.84', '132.08', '0']
+- Connector:TestPoint TP104 ['at', '243.84', '152.4', '0']
+- Connector:TestPoint TP78 ['at', '251.46', '132.08', '0']
+- Connector:TestPoint TP105 ['at', '251.46', '152.4', '0']
+- Connector:TestPoint TP79 ['at', '259.08', '132.08', '0']
+- Connector:TestPoint TP106 ['at', '259.08', '152.4', '0']
+- Connector:TestPoint TP54 ['at', '259.08', '50.8', '90']
+- Connector:TestPoint TP80 ['at', '266.7', '132.08', '0']
+- Connector:TestPoint TP107 ['at', '266.7', '152.4', '0']
+- Connector:TestPoint TP81 ['at', '274.32', '132.08', '0']
+- Connector:TestPoint TP108 ['at', '274.32', '152.4', '0']
+- Connector:TestPoint TP47 ['at', '43.18', '48.26', '0']
+- Connector:TestPoint TP48 ['at', '43.18', '71.12', '180']
+- Connector:TestPoint TP55 ['at', '76.2', '132.08', '0']
+- Connector:TestPoint TP82 ['at', '76.2', '152.4', '0']
+- Connector:TestPoint TP56 ['at', '83.82', '132.08', '0']
+- Connector:TestPoint TP83 ['at', '83.82', '152.4', '0']
+- Connector:TestPoint TP57 ['at', '91.44', '132.08', '0']
+- Connector:TestPoint TP84 ['at', '91.44', '152.4', '0']
+- Connector:TestPoint TP58 ['at', '99.06', '132.08', '0']
+- Connector:TestPoint TP85 ['at', '99.06', '152.4', '0']
+- Connector_Generic:Conn_01x04 J8 ['at', '129.54', '58.42', '0']
+- Device:C C30 ['at', '68.58', '44.45', '0']
+- Device:C C31 ['at', '88.9', '44.45', '0']
+- Device:LED D6 ['at', '210.82', '64.77', '90']
+- Device:LED D7 ['at', '228.6', '64.77', '90']
+- Device:LED D8 ['at', '246.38', '64.77', '90']
+- Device:LED D9 ['at', '264.16', '64.77', '90']
+- Device:R R32 ['at', '154.94', '46.99', '0']
+- Device:R R37 ['at', '210.82', '57.15', '0']
+- Device:R R38 ['at', '228.6', '57.15', '0']
+- Device:R R39 ['at', '246.38', '57.15', '0']
+- Device:R R40 ['at', '264.16', '57.15', '0']
+- Device:R R33 ['at', '53.34', '52.07', '0']
+- Device:R R31 ['at', '53.34', '64.77', '0']
+- DrifTicks:TCAN1472VDDFRQ1 U16 ['at', '78.74', '58.42', '0']
+- Jumper:Jumper_2_Open JP1 ['at', '154.94', '58.42', '90']
+- Mechanical:MountingHole_Pad H1 ['at', '25.4', '132.08', '0']
+- Mechanical:MountingHole_Pad H2 ['at', '38.1', '132.08', '0']
+- Mechanical:MountingHole_Pad H3 ['at', '50.8', '132.08', '0']
+- Mechanical:MountingHole_Pad H4 ['at', '63.5', '132.08', '0']
+- Power_Protection:NUP2105L D5 ['at', '185.42', '58.42', '90']
+- wire ['pts', ['xy', '109.22', '40.64'], ['xy', '129.54', '40.64']]
+- wire ['pts', ['xy', '109.22', '71.12'], ['xy', '129.54', '71.12']]
+- wire ['pts', ['xy', '129.54', '35.56'], ['xy', '129.54', '40.64']]
+- wire ['pts', ['xy', '129.54', '40.64'], ['xy', '154.94', '40.64']]
+- wire ['pts', ['xy', '129.54', '71.12'], ['xy', '129.54', '76.2']]
+- wire ['pts', ['xy', '129.54', '71.12'], ['xy', '154.94', '71.12']]
+**Live-only**
+- Connector:TestPoint TP59 ['at', '106.68', '132.08', '0']
+- Connector:TestPoint TP86 ['at', '106.68', '152.4', '0']
+- Connector:TestPoint TP60 ['at', '114.3', '132.08', '0']
+- Connector:TestPoint TP87 ['at', '114.3', '152.4', '0']
+- Connector:TestPoint TP61 ['at', '121.92', '132.08', '0']
+- Connector:TestPoint TP88 ['at', '121.92', '152.4', '0']
+- Connector:TestPoint TP62 ['at', '129.54', '132.08', '0']
+- Connector:TestPoint TP89 ['at', '129.54', '152.4', '0']
+- Connector:TestPoint TP63 ['at', '137.16', '132.08', '0']
+- Connector:TestPoint TP90 ['at', '137.16', '152.4', '0']
+- Connector:TestPoint TP64 ['at', '144.78', '132.08', '0']
+- Connector:TestPoint TP91 ['at', '144.78', '152.4', '0']
+- Connector:TestPoint TP65 ['at', '152.4', '132.08', '0']
+- Connector:TestPoint TP92 ['at', '152.4', '152.4', '0']
+- Connector:TestPoint TP66 ['at', '160.02', '132.08', '0']
+- Connector:TestPoint TP93 ['at', '160.02', '152.4', '0']
+- Connector:TestPoint TP67 ['at', '167.64', '132.08', '0']
+- Connector:TestPoint TP94 ['at', '167.64', '152.4', '0']
+- Connector:TestPoint TP68 ['at', '175.26', '132.08', '0']
+- Connector:TestPoint TP95 ['at', '175.26', '152.4', '0']
+- Connector:TestPoint TP69 ['at', '182.88', '132.08', '0']
+- Connector:TestPoint TP96 ['at', '182.88', '152.4', '0']
+- Connector:TestPoint TP70 ['at', '190.5', '132.08', '0']
+- Connector:TestPoint TP97 ['at', '190.5', '152.4', '0']
+- Connector:TestPoint TP71 ['at', '198.12', '132.08', '0']
+- Connector:TestPoint TP98 ['at', '198.12', '152.4', '0']
+- Connector:TestPoint TP72 ['at', '205.74', '132.08', '0']
+- Connector:TestPoint TP99 ['at', '205.74', '152.4', '0']
+- Connector:TestPoint TP51 ['at', '205.74', '50.8', '90']
+- Connector:TestPoint TP73 ['at', '213.36', '132.08', '0']
+- Connector:TestPoint TP100 ['at', '213.36', '152.4', '0']
+- Connector:TestPoint TP74 ['at', '220.98', '132.08', '0']
+- Connector:TestPoint TP101 ['at', '220.98', '152.4', '0']
+- Connector:TestPoint TP52 ['at', '223.52', '50.8', '90']
+- Connector:TestPoint TP75 ['at', '228.6', '132.08', '0']
+- Connector:TestPoint TP102 ['at', '228.6', '152.4', '0']
+- Connector:TestPoint TP76 ['at', '236.22', '132.08', '0']
+- Connector:TestPoint TP103 ['at', '236.22', '152.4', '0']
+- Connector:TestPoint TP53 ['at', '241.3', '50.8', '90']
+- Connector:TestPoint TP77 ['at', '243.84', '132.08', '0']
+- Connector:TestPoint TP104 ['at', '243.84', '152.4', '0']
+- Connector:TestPoint TP78 ['at', '251.46', '132.08', '0']
+- Connector:TestPoint TP105 ['at', '251.46', '152.4', '0']
+- Connector:TestPoint TP79 ['at', '259.08', '132.08', '0']
+- Connector:TestPoint TP106 ['at', '259.08', '152.4', '0']
+- Connector:TestPoint TP54 ['at', '259.08', '50.8', '90']
+- Connector:TestPoint TP80 ['at', '266.7', '132.08', '0']
+- Connector:TestPoint TP107 ['at', '266.7', '152.4', '0']
+- Connector:TestPoint TP81 ['at', '274.32', '132.08', '0']
+- Connector:TestPoint TP108 ['at', '274.32', '152.4', '0']
+- Connector:TestPoint TP47 ['at', '43.18', '48.26', '0']
+- Connector:TestPoint TP48 ['at', '43.18', '71.12', '180']
+- Connector:TestPoint TP55 ['at', '76.2', '132.08', '0']
+- Connector:TestPoint TP82 ['at', '76.2', '152.4', '0']
+- Connector:TestPoint TP56 ['at', '83.82', '132.08', '0']
+- Connector:TestPoint TP83 ['at', '83.82', '152.4', '0']
+- Connector:TestPoint TP57 ['at', '91.44', '132.08', '0']
+- Connector:TestPoint TP84 ['at', '91.44', '152.4', '0']
+- Connector:TestPoint TP58 ['at', '99.06', '132.08', '0']
+- Connector:TestPoint TP85 ['at', '99.06', '152.4', '0']
+- Connector_Generic:Conn_01x04 J8 ['at', '129.54', '58.42', '0']
+- Device:C C30 ['at', '68.58', '44.45', '0']
+- Device:C C31 ['at', '88.9', '44.45', '0']
+- Device:LED D6 ['at', '210.82', '64.77', '90']
+- Device:LED D7 ['at', '228.6', '64.77', '90']
+- Device:LED D8 ['at', '246.38', '64.77', '90']
+- Device:LED D9 ['at', '264.16', '64.77', '90']
+- Device:R R32 ['at', '154.94', '46.99', '0']
+- Device:R R37 ['at', '210.82', '57.15', '0']
+- Device:R R38 ['at', '228.6', '57.15', '0']
+- Device:R R39 ['at', '246.38', '57.15', '0']
+- Device:R R40 ['at', '264.16', '57.15', '0']
+- Device:R R33 ['at', '53.34', '52.07', '0']
+- Device:R R31 ['at', '53.34', '64.77', '0']
+- DrifTicks:TCAN1472VDDFRQ1 U16 ['at', '78.74', '58.42', '0']
+- Jumper:Jumper_2_Open JP1 ['at', '154.94', '58.42', '90']
+- Mechanical:MountingHole_Pad H1 ['at', '25.4', '132.08', '0']
+- Mechanical:MountingHole_Pad H2 ['at', '38.1', '132.08', '0']
+- Mechanical:MountingHole_Pad H3 ['at', '50.8', '132.08', '0']
+- Mechanical:MountingHole_Pad H4 ['at', '63.5', '132.08', '0']
+- Power_Protection:NUP2105L D5 ['at', '185.42', '58.42', '90']
+- wire ['pts', ['xy', '109.22', '40.64'], ['xy', '154.94', '40.64']]
+- wire ['pts', ['xy', '109.22', '71.12'], ['xy', '154.94', '71.12']]
+
+### DrifTicks-REV1.kicad_sch
+Regenerated-only: {'text': 23, 'sheet': 2}; live-only: {'text': 23, 'sheet': 2}.
+
+**Generated-only**
+- sheet ['at', '124.46', '214.63']
+- sheet ['at', '24.13', '214.63']
+- text '01' ['at', '26.67', '99.06', '0']
+- text '02' ['at', '26.67', '105.41', '0']
+- text '03' ['at', '26.67', '111.76', '0']
+- text '04' ['at', '26.67', '118.11', '0']
+- text '05' ['at', '26.67', '124.46', '0']
+- text '06' ['at', '26.67', '130.81', '0']
+- text '07' ['at', '26.67', '137.16', '0']
+- text '08' ['at', '26.67', '143.51', '0']
+- text '09' ['at', '26.67', '149.86', '0']
+- text '10' ['at', '26.67', '156.21', '0']
+- text '10/100 Ethernet' ['at', '48.26', '130.81', '0']
+- text 'CAN-FD / LEDs / mechanics' ['at', '48.26', '156.21', '0']
+- text 'Clock generation & disciplining' ['at', '48.26', '143.51', '0']
+- text 'Coaxial timing outputs' ['at', '48.26', '149.86', '0']
+- text 'Cover' ['at', '48.26', '99.06', '0']
+- text 'GNSS & antenna supervision' ['at', '48.26', '137.16', '0']
+- text 'MCU / USB-C / debug' ['at', '48.26', '124.46', '0']
+- text 'Open page 2' ['at', '69.85', '228.6', '0']
+- text 'Open page 3' ['at', '170.18', '228.6', '0']
+- text 'Power / input protection / LDOs' ['at', '48.26', '118.11', '0']
+- text 'Project architecture' ['at', '48.26', '111.76', '0']
+- text 'SCHEMATIC SET  •  DRAFT' ['at', '25.4', '57.15', '0']
+- text 'System block diagram & start-up' ['at', '48.26', '105.41', '0']
+**Live-only**
+- sheet ['at', '124.46', '201.93']
+- sheet ['at', '24.13', '201.93']
+- text '01' ['at', '26.67', '100.584', '0']
+- text '02' ['at', '26.67', '106.934', '0']
+- text '03' ['at', '26.67', '113.284', '0']
+- text '04' ['at', '26.67', '119.634', '0']
+- text '05' ['at', '26.67', '125.984', '0']
+- text '06' ['at', '26.67', '132.334', '0']
+- text '07' ['at', '26.67', '138.684', '0']
+- text '08' ['at', '26.67', '145.034', '0']
+- text '09' ['at', '26.67', '151.384', '0']
+- text '10' ['at', '26.67', '157.734', '0']
+- text '10/100 Ethernet' ['at', '48.26', '132.334', '0']
+- text 'CAN-FD / LEDs / mechanics' ['at', '48.26', '157.734', '0']
+- text 'Clock generation & disciplining' ['at', '48.26', '145.034', '0']
+- text 'Coaxial timing outputs' ['at', '48.26', '151.384', '0']
+- text 'Cover' ['at', '48.26', '100.584', '0']
+- text 'GNSS & antenna supervision' ['at', '48.26', '138.684', '0']
+- text 'MCU / USB-C / debug' ['at', '48.26', '125.984', '0']
+- text 'Open page 2' ['at', '69.85', '215.9', '0']
+- text 'Open page 3' ['at', '170.18', '215.9', '0']
+- text 'Power / input protection / LDOs' ['at', '48.26', '119.634', '0']
+- text 'Project architecture' ['at', '48.26', '113.284', '0']
+- text 'SCHEMATIC SET  -  DRAFT' ['at', '25.4', '57.15', '0']
+- text 'System block diagram & start-up' ['at', '48.26', '106.934', '0']

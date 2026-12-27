@@ -1,0 +1,16 @@
+* DrifTicks REV1 — Sim 5B: 400 kHz I2C Bus Rise Time (R18=4.7k, Cbus=20pF/35pF/50pF)
+V33 v33 0 DC 3.3
+R18_a v33 scl_20p 4.7k
+C_20p scl_20p 0 20p
+B_oda scl_20p 0 I=if(time < 0.2u, V(scl_20p)/10, 0)
+
+R18_b v33 scl_35p 4.7k
+C_35p scl_35p 0 35p
+B_odb scl_35p 0 I=if(time < 0.2u, V(scl_35p)/10, 0)
+
+R18_c v33 scl_50p 4.7k
+C_50p scl_50p 0 50p
+B_odc scl_50p 0 I=if(time < 0.2u, V(scl_50p)/10, 0)
+
+.tran 0 1.5u 0 2n
+.end

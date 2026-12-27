@@ -45,8 +45,8 @@ If we temporarily lose GNSS reception, the local oscillator can carry on running
 
 ## Current status
 
-We're still at the design stage. We've settled on the general architecture and the five main components, including a 12-bit DAC with an internal voltage reference. We're planning to drive the oscillator through a passive low-pass filter, without an additional amplifier. The board will have optional resistor links, termination footprints and test points so we can try different clock paths and characterize the circuit without having to order another PCB. The output drivers, Ethernet PHY, power supplies and final pin allocation are still to be worked out.
+Hardware design is at **REV 16.0** (`hardware/DriftTicks-REV1/`), built around an **STM32H725ZET6** (LQFP144), u-blox MAX-M10M-20B GNSS receiver, Renesas 10 MHz VCXO + TI DAC60501, TI CDCE913 clock synthesizer, Microchip LAN8742A Ethernet PHY, TCAN1472 CAN-FD transceiver, USB-C + STDC14 debug, and four buffered 50 Ω BNC outputs. The project has a complete 10-sheet hierarchical KiCad schematic and a routed 100 × 100 mm 4-layer PCB awaiting final hardware sign-off.
 
-The acquisition hardware itself is a separate project. We'll need to verify the timing accuracy, output skew, jitter and holdover performance once we have a working board, as well as check whether everything fits within the budget.
+Firmware bring-up (beyond the initial CubeMX `.ioc` scaffold) and mechanical enclosure design are intentionally deferred until hardware sign-off. The acquisition hardware itself is a separate project; timing accuracy, output skew, jitter, and holdover performance will be characterized on the assembled prototype.
 
-The [design checkpoint](DrifTicks-design-checkpoint.md) goes into the component choices, alternatives we considered and the reasoning behind them.
+See the [REV 16.0 migration audit](hardware/review/REV160_H725_MIGRATION.md) for current MCU, power-tree, and BOM details, and the historical [design checkpoint](docs/internal/DrifTicks-design-checkpoint.md) for the original architecture rationale and component trade-offs.

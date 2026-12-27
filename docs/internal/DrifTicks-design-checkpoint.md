@@ -1,3 +1,7 @@
+> **Historical Checkpoint (21 December 2026):** This document captures the initial DrifTicks architecture study and component trade-offs prior to schematic entry.
+> MCU selection (`STM32H725ZET6`), power tree, BOM, and PCB layout have since been superseded by REV 16.0.
+> For the current hardware baseline, see [`hardware/review/REV160_H725_MIGRATION.md`](../../hardware/review/REV160_H725_MIGRATION.md).
+
 # DrifTicks — design checkpoint
 
 21 December 2026
@@ -6,7 +10,7 @@
 
 We started out looking for a cheap GNSS-disciplined 10 MHz reference and ended up working out most of the timing architecture for DrifTicks. This is a checkpoint before we start drawing the schematic, so we have somewhere to return to when we need to remember why we picked a particular part or ruled another one out.
 
-We've settled on five main components, including the DAC. The first board will have provisions to compare two timer clocking modes and to characterize the oscillator control circuit. Clock distribution, output drivers, Ethernet PHY, power tree and final pin allocation are still to be worked out. The [README](README.md) is the shorter introduction to what we're trying to build.
+We've settled on five main components, including the DAC. The first board will have provisions to compare two timer clocking modes and to characterize the oscillator control circuit. Clock distribution, output drivers, Ethernet PHY, power tree and final pin allocation are still to be worked out. The [README](../../README.md) is the shorter introduction to what we're trying to build.
 
 ## 1. What we're trying to build
 

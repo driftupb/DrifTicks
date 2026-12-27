@@ -1,0 +1,216 @@
+(footprint "Harwin_M50-3600742"
+  (version 20260206)
+  (generator "DrifTicks")
+  (layer "F.Cu")
+  (descr "Harwin M50-3600742, drawing M50-360XX42 issue 17 sheet 2, SMT 2x7 1.27 mm")
+  (attr smd)
+  (property "Reference" "REF**"
+    (at 0 -5.8)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Value" "Harwin_M50-3600742"
+    (at 0 5.8)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_line
+    (start -1.7 -4.445)
+    (end 1.7 -4.445)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start 1.7 -4.445)
+    (end 1.7 4.445)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start 1.7 4.445)
+    (end -1.7 4.445)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start -1.7 4.445)
+    (end -1.7 -4.445)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+  )
+  (fp_line
+    (start -3.8 -5)
+    (end 3.8 -5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 3.8 -5)
+    (end 3.8 5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start 3.8 5)
+    (end -3.8 5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start -3.8 5)
+    (end -3.8 -5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+  )
+  (fp_line
+    (start -1.85 -4.6)
+    (end 1.85 -4.6)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -1.85 4.6)
+    (end 1.85 4.6)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -3.55 -4.4)
+    (end -3.55 -3.25)
+    (stroke
+      (width 0.15)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (fp_line
+    (start -3.55 -4.4)
+    (end -2.6 -4.4)
+    (stroke
+      (width 0.15)
+      (type solid)
+    )
+    (layer "F.SilkS")
+  )
+  (pad "1" smd rect
+    (at -1.94 -3.81)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "2" smd rect
+    (at 1.94 -3.81)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "3" smd rect
+    (at -1.94 -2.54)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "4" smd rect
+    (at 1.94 -2.54)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "5" smd rect
+    (at -1.94 -1.27)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "6" smd rect
+    (at 1.94 -1.27)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "7" smd rect
+    (at -1.94 0.0)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "8" smd rect
+    (at 1.94 0.0)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "9" smd rect
+    (at -1.94 1.27)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "10" smd rect
+    (at 1.94 1.27)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "11" smd rect
+    (at -1.94 2.54)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "12" smd rect
+    (at 1.94 2.54)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "13" smd rect
+    (at -1.94 3.81)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (pad "14" smd rect
+    (at 1.94 3.81)
+    (size 2.62 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+  )
+  (model "${KIPRJMOD}/../libraries/kicad/3dmodels/PinHeader_2x07_P1.27mm_Vertical_SMD.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

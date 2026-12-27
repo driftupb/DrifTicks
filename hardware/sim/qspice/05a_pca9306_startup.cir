@@ -1,0 +1,15 @@
+* DrifTicks REV1 — Sim 5: PCA9306 VREF2 Startup RC (R17=200k, C21=100nF) & 400kHz I2C Rise Time
+* Part A: +3V3 ramps 0 -> 3.3V in 1ms -> R17(200k) + C21(100nF) -> VREF2 (tau=20ms)
+V33 v33 0 PWL(0 0 1m 3.3 100m 3.3)
+R17 v33 pca_vref2 200k
+C21 pca_vref2 0 100n
+
+* Part B: 400 kHz I2C bus rise time (R18=4.7k to +3V3, Cbus=35pF, open-drain release at t=1u)
+V33_b v33_b 0 DC 3.3
+R18 v33_b i2c_scl 4.7k
+C_bus i2c_scl 0 35p
+* Open-drain pull-low switch (closed for t<1us, released at t=1us)
+B_od i2c_scl 0 I=if(time < 1u, V(i2c_scl)/10, 0)
+
+.tran 0 80m 0 50u
+.end

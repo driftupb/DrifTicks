@@ -1,0 +1,53 @@
+* DrifTicks REV1 — Sim 1A: Dual 5V Ideal-Diode OR-ing (LM66100) + TPS259630 eFuse Soft-Start & Failover
+* Components: U17/U18 LM66100 (Ron=65m), R35/R36 0R, C40/C43 2u2, C42 2u2,
+*             U22 TPS259630 (R68=27k, R69=2.4k, R70=8.2k, C41=10n dV/dT, R71=909R -> 1A),
+*             C9 4u7 + C10 2u2 + downstream board load (~250mA steady + 20uF decoup)
+
+* Scenario:
+*   t=1ms:  VBUS_USB hot-plugs 0 -> 5.0V (tr=20us)
+*   t=18ms: VBUS_CAN connects 0 -> 5.05V (slightly higher -> takes over seamlessly)
+*   t=26ms: VBUS_USB unplugs 5.0V -> 0V (reverse-blocking verified!)
+*   t=34ms: VBUS_CAN drops 5.05V -> 4.90V, VBUS_USB returns -> seamless switchback
+
+Vusb usb_src 0 PWL(0 0 1m 0 1.02m 5.0 26m 5.0 26.1m 0 34m 0 34.1m 5.0 45m 5.0)
+Rusb_src usb_src vbus_usb 50m
+C40 vbus_usb 0 2.2u Rser=20m
+
+Vcan can_src 0 PWL(0 0 18m 0 18.1m 5.05 34m 5.05 34.1m 4.90 45m 4.90)
+Rcan_src can_src vbus_can 50m
+C43 vbus_can 0 2.2u Rser=20m
+
+* LM66100 Ideal Diodes (Ron=65m, Vf_reg=15mV, reverse blocking)
+.model D_IDEAL D(Ron=65m Roff=10Meg Vfwd=15m Vrev=20)
+D_u17 vbus_usb or_usb D_IDEAL
+D_u18 vbus_can or_can D_IDEAL
+R35 or_usb or_5v 10m
+R36 or_can or_5v 10m
+C42 or_5v 0 2.2u Rser=20m
+
+* TPS259630 UVLO/OVLO divider (R68=27k, R69=2.4k, R70=8.2k -> UVLO=4.26V, OVLO=5.50V)
+R68 or_5v en_uvlo 27k
+R69 en_uvlo ovlo 2.4k
+R70 ovlo 0 8.2k
+
+* Behavioral TPS259630 eFuse:
+*   Enable gate: V(en_uvlo) > 1.2V AND V(ovlo) < 1.2V
+*   dV/dT ramp via C41=10nF charged by 1.4uA -> dV/dt = 0.45 V/ms (gain=3.2x internal gate mirror)
+*   Current limit = 1.0A (R71=909R), Ron = 89m
+B_ef_en ef_en 0 V=if((V(en_uvlo)>1.2) & (V(ovlo)<1.2), 1, 0)
+B_dvdt 0 dvdt_n I=if(V(ef_en)>0.5, if(V(dvdt_n)<1.6, 1.4u, 0), -V(dvdt_n)/100)
+C41 dvdt_n 0 10n
+B_vtarget v_tgt 0 V=min(V(or_5v), V(dvdt_n)*3.2)
+* Pass FET with 89m Ron and 1.0A current limit
+B_ef_i or_5v v5_out I=if(V(ef_en)>0.5, max(0, min(1.0, (V(v_tgt)-V(v5_out))/0.089)), 0)
+
+* Output bulk + decoupling + D17 Schottky clamp + 250mA nominal system load
+D17 0 v5_out D_SCH
+.model D_SCH D(Ron=0.15 Roff=1Meg Vfwd=0.35)
+C9 v5_out 0 4.7u Rser=15m
+C10 v5_out 0 2.2u Rser=20m
+C_sys v5_out 0 20u Rser=30m
+R_load v5_out 0 20
+
+.tran 0 42m 0 20u
+.end

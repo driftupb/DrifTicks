@@ -1,0 +1,27 @@
+* DrifTicks REV1 — Sim 2B: GNSS RF Front-End & Bias-T AC Response (10 MHz - 5 GHz)
+* J1 (50R source) -> D1 (ESD7L5.0DT5G, 0.25pF series) -> L1 (27nH, SRF~3.4GHz, Cp=0.08pF, Rser=0.18R) -> C2 (10nF)
+*                                                     -> C1 (47pF, 0603, ESL=0.6nH) -> U1 RF_IN (50R load)
+
+Vrf rf_src 0 AC 2
+Rsrc rf_src rf_ant 50
+
+* D1 ESD7L5.0DT5G (0.25pF shunt capacitance, 0.4nH package ESL)
+L_esd rf_ant esd_int 0.4n
+C_esd esd_int 0 0.25p
+
+* Bias-T choke L1 (Murata LQW18AN27NJ00D: 27nH, Rdc=0.18R, Cp~0.08pF -> SRF~3.4GHz)
+L1 rf_ant l1_r 27n
+R_l1 l1_r v_sense 0.18
+C_l1p rf_ant v_sense 0.08p
+C2 v_sense 0 10n Rser=50m Lser=0.6n
+R1 v_sense v_sw 10
+C5 v_sw 0 2.2u Rser=20m
+
+* DC Block C1 (47pF 0603 C0G, ESL=0.6nH, ESR=50m) -> U1 RF_IN (50R)
+C1 rf_ant c1_int 47p
+L_c1 c1_int rf_in 0.6n
+R_c1 rf_in rf_in_load 50m
+R_u1 rf_in_load 0 50
+
+.ac dec 200 10Meg 5G
+.end

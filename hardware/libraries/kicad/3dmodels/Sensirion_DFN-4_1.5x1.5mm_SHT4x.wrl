@@ -1,0 +1,99 @@
+#VRML V2.0 utf8
+# Sensirion SHT40/SHT4x DFN-4 1.5x1.5x0.5mm package (KiCad VRML scale: 1 unit = 2.54 mm)
+
+# Matte dark-grey epoxy body: 1.5 x 1.5 x 0.48 mm, seated at z = 0.02..0.50 mm
+Transform {
+  translation 0 0 0.10236
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.14 0.14 0.15
+          specularColor 0.22 0.22 0.24
+          shininess 0.35
+        }
+      }
+      geometry Box { size 0.59055 0.59055 0.18898 }
+    }
+  ]
+}
+
+# Recessed circular sensor aperture ring on top face (diameter 0.72 mm)
+Transform {
+  translation 0 0 0.1972
+  rotation 1 0 0 1.5707963
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.68 0.58 0.34
+          specularColor 0.85 0.78 0.55
+          shininess 0.65
+        }
+      }
+      geometry Cylinder { radius 0.1417 height 0.008 }
+    }
+  ]
+}
+
+# Inner white/cream PTFE sensor membrane (diameter 0.56 mm)
+Transform {
+  translation 0 0 0.1984
+  rotation 1 0 0 1.5707963
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.86 0.85 0.82
+          specularColor 0.15 0.15 0.15
+          shininess 0.12
+        }
+      }
+      geometry Cylinder { radius 0.1102 height 0.008 }
+    }
+  ]
+}
+
+# Pin 1 orientation dot (top-left, -X +Y in KiCad 3D)
+Transform {
+  translation -0.21 0.21 0.1972
+  rotation 1 0 0 1.5707963
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.78 0.78 0.78
+          specularColor 0.2 0.2 0.2
+          shininess 0.2
+        }
+      }
+      geometry Cylinder { radius 0.032 height 0.004 }
+    }
+  ]
+}
+
+# 4 tin-plated side/bottom pads (at x = +-0.62mm, y = +-0.40mm, size 0.32x0.26x0.12mm)
+DEF PAD_MAT Appearance {
+  material Material {
+    diffuseColor 0.72 0.73 0.75
+    specularColor 0.90 0.90 0.92
+    shininess 0.75
+  }
+}
+
+Transform {
+  translation -0.2441 -0.1575 0.0236
+  children [ Shape { appearance USE PAD_MAT geometry Box { size 0.1260 0.1024 0.0472 } } ]
+}
+Transform {
+  translation -0.2441 0.1575 0.0236
+  children [ Shape { appearance USE PAD_MAT geometry Box { size 0.1260 0.1024 0.0472 } } ]
+}
+Transform {
+  translation 0.2441 0.1575 0.0236
+  children [ Shape { appearance USE PAD_MAT geometry Box { size 0.1260 0.1024 0.0472 } } ]
+}
+Transform {
+  translation 0.2441 -0.1575 0.0236
+  children [ Shape { appearance USE PAD_MAT geometry Box { size 0.1260 0.1024 0.0472 } } ]
+}

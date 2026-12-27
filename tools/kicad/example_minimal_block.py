@@ -20,9 +20,10 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "tools" / "kicad"))
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
-from compact_sch import CompactSchBuilder, audit_schematic, KICAD_CLI_DEFAULT
+from tools.kicad.compact_sch import CompactSchBuilder, audit_schematic, KICAD_CLI_DEFAULT
 
 PROJ_SYM = ROOT / "hardware" / "libraries" / "kicad" / "DrifTicks.kicad_sym"
 PROJ_FP = ROOT / "hardware" / "libraries" / "kicad" / "DrifTicks.pretty"
