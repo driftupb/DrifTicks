@@ -9,8 +9,10 @@
 		(date "2026-12-27")
 		(rev "1.1")
 		(company "DRIFT")
-		(comment 1 "Sheet 3 of 10 | 00_Project_Architecture.kicad_sch")
-		(comment 2 "Variant: Draft")
+		(comment 1 "Designer: Alex Constantinescu  |  Reviewer: N/A")
+		(comment 2 "Sheet 3 of 11  |  00_Project_Architecture.kicad_sch")
+		(comment 3 "Hierarchical root for 7 electrical sub-sheets (Sheets 4–10); PCB net names preserved")
+		(comment 4 "DrifTicks REV1.1  |  GNSS-Disciplined 10 MHz Timebase")
 	)
 	(lib_symbols)
 	(polyline
@@ -71,33 +73,6 @@
 	)
 	(polyline
 		(pts
-			(xy 115.57 200.66) (xy 116.84 199.39) (xy 118.11 200.66) (xy 116.84 201.93) (xy 115.57 200.66)
-		)
-		(stroke
-			(width 0.55)
-			(type solid)
-			(color 140 72 97 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "1e81c786-4f01-4f22-b57a-14d9c2134a0b")
-	)
-	(rectangle
-		(start 302.26 201.93)
-		(end 396.24 228.6)
-		(stroke
-			(width 0.3)
-			(type solid)
-			(color 161 171 174 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "30fdc099-2bf2-4526-a1f5-be4f847fc680")
-	)
-	(polyline
-		(pts
 			(xy 255.27 78.74) (xy 256.54 80.01) (xy 255.27 81.28) (xy 255.27 78.74)
 		)
 		(stroke
@@ -137,20 +112,6 @@
 			(type none)
 		)
 		(uuid "402e3039-6b33-4bf9-8a41-7469aff74783")
-	)
-	(polyline
-		(pts
-			(xy 115.57 186.69) (xy 116.84 185.42) (xy 118.11 186.69) (xy 116.84 187.96) (xy 115.57 186.69)
-		)
-		(stroke
-			(width 0.55)
-			(type solid)
-			(color 140 72 97 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "42c27649-5b5e-4ec4-b1da-9616e3dd3035")
 	)
 	(polyline
 		(pts
@@ -249,20 +210,6 @@
 			(type none)
 		)
 		(uuid "73a3e6c8-eb90-448d-bb0d-4f4088f6b755")
-	)
-	(polyline
-		(pts
-			(xy 306.07 219.71) (xy 307.34 220.98) (xy 306.07 222.25) (xy 306.07 219.71)
-		)
-		(stroke
-			(width 0.38)
-			(type solid)
-			(color 88 59 135 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "772094d1-768b-41d4-a4de-555c9f4ad2a2")
 	)
 	(polyline
 		(pts
@@ -378,34 +325,6 @@
 	)
 	(polyline
 		(pts
-			(xy 304.8 213.36) (xy 306.07 212.09) (xy 307.34 213.36) (xy 306.07 214.63) (xy 304.8 213.36)
-		)
-		(stroke
-			(width 0.55)
-			(type solid)
-			(color 88 59 135 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "aea7d00e-a0ce-41f7-a4c1-94473ae40b6f")
-	)
-	(polyline
-		(pts
-			(xy 149.86 200.66) (xy 151.13 199.39) (xy 152.4 200.66) (xy 151.13 201.93) (xy 149.86 200.66)
-		)
-		(stroke
-			(width 0.55)
-			(type solid)
-			(color 140 72 97 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b79bac94-1ac5-4da7-b42d-e58ec6e27cc0")
-	)
-	(polyline
-		(pts
 			(xy 255.27 72.39) (xy 256.54 73.66) (xy 255.27 74.93) (xy 255.27 72.39)
 		)
 		(stroke
@@ -445,20 +364,6 @@
 			(type none)
 		)
 		(uuid "c9b30629-656b-4ffe-8668-6a76f2ab9463")
-	)
-	(polyline
-		(pts
-			(xy 149.86 186.69) (xy 151.13 185.42) (xy 152.4 186.69) (xy 151.13 187.96) (xy 149.86 186.69)
-		)
-		(stroke
-			(width 0.55)
-			(type solid)
-			(color 140 72 97 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d175d3a1-3146-45c7-81bc-bed914928fd6")
 	)
 	(polyline
 		(pts
@@ -530,18 +435,18 @@
 		)
 		(uuid "fa9a69b5-6864-4323-abf2-8d49ec494288")
 	)
-	(text "+5V p.10  |  +3V3 p.5–10  (3.3 V-only)"
+	(text "VBUS_USB / VBUS_CAN (p.6)"
 		(exclude_from_sim no)
-		(at 154.94 41.91 0)
+		(at 154.5 36.5 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.6146 1.6146)
-				(color 143 96 44 1)
+				(size 2.25 2.25)
+				(color 40 46 54 1)
 			)
-			(justify left top)
+			(justify left bottom)
 		)
-		(uuid "0836b1a7-75cf-414f-847e-408879023917")
+		(uuid "039ab038-7d1b-4abc-b384-38209cd57afa")
 	)
 	(text "ETH_NRST"
 		(exclude_from_sim no)
@@ -549,7 +454,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 30 111 107 1)
 			)
@@ -563,7 +468,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -577,7 +482,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 149 101 28 1)
 			)
@@ -585,32 +490,18 @@
 		)
 		(uuid "1332ce71-e12c-4e20-a913-524f6950ecf9")
 	)
-	(text "LED_CTRL"
+	(text "Status LEDs (D6–D9) • R37–R40"
 		(exclude_from_sim no)
-		(at 153.67 200.66 0)
+		(at 154.5 202.5 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
-				(bold yes)
-				(color 140 72 97 1)
+				(size 2.28 2.28)
+				(color 40 46 54 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "1410edf1-d5ee-4571-afcc-838e7416d10d")
-	)
-	(text "LED_1_RED / LED_2_GRN\nLED_3_YEL / LED_4_RED"
-		(exclude_from_sim no)
-		(at 29.21 204.47 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.5795 1.5795)
-				(color 140 72 97 1)
-			)
-			(justify left top)
-		)
-		(uuid "166c519a-e137-4e5c-85a5-caca1896fcda")
+		(uuid "1426c9a1-951b-4700-8180-868c2a4384d1")
 	)
 	(text "GNSS_EXTINT"
 		(exclude_from_sim no)
@@ -618,7 +509,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 49 92 145 1)
 			)
@@ -626,26 +517,13 @@
 		)
 		(uuid "1a35ea4f-285d-4624-8734-504644a814c4")
 	)
-	(text "Sheet ports reference global nets; bundles group named signals."
-		(exclude_from_sim no)
-		(at 25.4 231.14 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.755 1.755)
-				(color 76 89 95 1)
-			)
-			(justify left top)
-		)
-		(uuid "1b0ec8a2-e9ee-418f-a495-c9019c7833fa")
-	)
 	(text "LOCAL_1PPS_IN"
 		(exclude_from_sim no)
 		(at 304.8 166.37 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 149 101 28 1)
 			)
@@ -653,13 +531,26 @@
 		)
 		(uuid "1b92a867-b154-46b4-90e0-accdc337c8eb")
 	)
+	(text "U5B Power + C25–C79 (direct-wired) • U5C NC"
+		(exclude_from_sim no)
+		(at 305 211.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.12 2.12)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "25ed1ea0-86a6-4dd0-8429-45a20c5f650e")
+	)
 	(text "GNSS_RESET_N"
 		(exclude_from_sim no)
 		(at 153.67 157.48 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 49 92 145 1)
 			)
@@ -669,11 +560,11 @@
 	)
 	(text "I2C_3V3_SCL / I2C_3V3_SDA"
 		(exclude_from_sim no)
-		(at 306.07 107.95 0)
+		(at 305.5 107.2 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.5795 1.5795)
+				(size 2.25 2.25)
 				(color 99 64 151 1)
 			)
 			(justify left top)
@@ -686,7 +577,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 49 92 145 1)
 			)
@@ -694,26 +585,13 @@
 		)
 		(uuid "3cccfd43-b8ff-4806-8bd3-33ff7078e714")
 	)
-	(text "VBUS_USB (p.5) / VBUS_CAN (p.10)"
-		(exclude_from_sim no)
-		(at 154.94 34.29 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.6965 1.6965)
-				(color 143 96 44 1)
-			)
-			(justify left top)
-		)
-		(uuid "3d8f0d10-af3c-479b-a10e-6f1c8a79e3fc")
-	)
 	(text "GNSS_UART"
 		(exclude_from_sim no)
 		(at 153.67 134.62 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 49 92 145 1)
 			)
@@ -721,27 +599,13 @@
 		)
 		(uuid "3e58a9b3-2085-4642-b34c-a2719e1c9729")
 	)
-	(text "Page 10"
-		(exclude_from_sim no)
-		(at 113.03 213.36 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2.691 2.691)
-				(bold yes)
-				(color 140 72 97 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "4076b2da-5be3-4790-98dd-4959e2d97bb6")
-	)
 	(text "TRIG_OUT_IN"
 		(exclude_from_sim no)
 		(at 252.73 173.99 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 149 101 28 1)
 			)
@@ -749,13 +613,13 @@
 		)
 		(uuid "40a28c45-23a8-4e3d-a7d1-177de6feefce")
 	)
-	(text "Page 5"
+	(text "Page 6"
 		(exclude_from_sim no)
-		(at 251.46 213.36 0)
+		(at 252 214 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.691 2.691)
+				(size 3.6 3.6)
 				(bold yes)
 				(color 53 99 62 1)
 			)
@@ -769,7 +633,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -783,7 +647,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 49 92 145 1)
 			)
@@ -791,26 +655,26 @@
 		)
 		(uuid "4b217e4e-271f-40b7-8e8c-7c1c8bdfe742")
 	)
-	(text "CLK_50M_PHY  →  p. 6"
+	(text "CLK_50M_PHY  →  p. 7"
 		(exclude_from_sim no)
-		(at 306.07 124.46 0)
+		(at 305.5 123.5 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.6965 1.6965)
+				(size 2.4 2.4)
 				(color 99 64 151 1)
 			)
 			(justify left top)
 		)
 		(uuid "4f095b96-ad7b-426c-ab02-8c1f69774485")
 	)
-	(text "Page 6"
+	(text "Page 7"
 		(exclude_from_sim no)
-		(at 113.03 110.49 0)
+		(at 113.5 111.5 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.691 2.691)
+				(size 3.6 3.6)
 				(bold yes)
 				(color 30 111 107 1)
 			)
@@ -818,13 +682,27 @@
 		)
 		(uuid "549d3025-e4bf-44fc-87b3-a72ee37a4df5")
 	)
+	(text "+3V3 / U5B"
+		(exclude_from_sim no)
+		(at 278.765 215.2 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.35 2.35)
+				(bold yes)
+				(color 215 35 35 1)
+			)
+			(justify bottom)
+		)
+		(uuid "590d4c08-7e8d-46fc-9d8e-dafc6c7596d1")
+	)
 	(text "CLK_10M_HSE"
 		(exclude_from_sim no)
 		(at 252.73 73.66 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -832,27 +710,13 @@
 		)
 		(uuid "6173ef3f-6436-4d1e-8d07-c54afbf68d28")
 	)
-	(text "Interface key"
-		(exclude_from_sim no)
-		(at 306.07 204.47 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2.106 2.106)
-				(bold yes)
-				(color 40 79 91 1)
-			)
-			(justify left top)
-		)
-		(uuid "6c5ad7a8-1e99-4bce-8c81-9c2108040aa6")
-	)
 	(text "STM32_DAC_OUT"
 		(exclude_from_sim no)
 		(at 252.73 114.3 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -862,11 +726,11 @@
 	)
 	(text "GNSS_TXD / GNSS_RXD"
 		(exclude_from_sim no)
-		(at 29.21 139.7 0)
+		(at 28.5 140 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.6614 1.6614)
+				(size 2.45 2.45)
 				(color 49 92 145 1)
 			)
 			(justify left top)
@@ -875,11 +739,11 @@
 	)
 	(text "External interfaces"
 		(exclude_from_sim no)
-		(at 25.4 59.69 0)
+		(at 25.4 57.2 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.0475 2.0475)
+				(size 3.15 3.15)
 				(bold yes)
 				(color 76 89 95 1)
 			)
@@ -893,7 +757,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -903,11 +767,11 @@
 	)
 	(text "Clock & timing"
 		(exclude_from_sim no)
-		(at 302.26 59.69 0)
+		(at 302.26 57.2 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.0475 2.0475)
+				(size 3.15 3.15)
 				(bold yes)
 				(color 76 89 95 1)
 			)
@@ -915,13 +779,26 @@
 		)
 		(uuid "7b0202ca-1558-431c-8525-558238f22573")
 	)
+	(text "+5V p.6  |  +3V3 p.5–10  (3.3 V-only)"
+		(exclude_from_sim no)
+		(at 154.5 44 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.25 2.25)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c996a52-708f-4b28-bffd-3b089bd61084")
+	)
 	(text "GNSS_UART"
 		(exclude_from_sim no)
 		(at 114.3 134.62 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 49 92 145 1)
 			)
@@ -929,13 +806,13 @@
 		)
 		(uuid "7d74d6e8-8121-4091-a6af-beffa73a245c")
 	)
-	(text "Page 9"
+	(text "Page 10"
 		(exclude_from_sim no)
-		(at 392.43 189.23 0)
+		(at 393 190.5 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.691 2.691)
+				(size 3.6 3.6)
 				(bold yes)
 				(color 149 101 28 1)
 			)
@@ -943,27 +820,13 @@
 		)
 		(uuid "7fe93514-cc98-470c-909b-eb9dd6b23b42")
 	)
-	(text "CAN_CTRL"
-		(exclude_from_sim no)
-		(at 114.3 186.69 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.9422 1.9422)
-				(bold yes)
-				(color 140 72 97 1)
-			)
-			(justify right)
-		)
-		(uuid "803336d3-b4fb-4a30-bffd-ea4ae38dfa14")
-	)
 	(text "CLK_10M_HSE"
 		(exclude_from_sim no)
 		(at 304.8 73.66 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -973,11 +836,11 @@
 	)
 	(text "Controller"
 		(exclude_from_sim no)
-		(at 151.13 59.69 0)
+		(at 151.13 57.2 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.0475 2.0475)
+				(size 3.15 3.15)
 				(bold yes)
 				(color 76 89 95 1)
 			)
@@ -991,7 +854,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -999,26 +862,13 @@
 		)
 		(uuid "8971591d-70ac-4731-a683-0dc1f49f6f12")
 	)
-	(text "Named signal bundle"
-		(exclude_from_sim no)
-		(at 325.12 213.36 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.6965 1.6965)
-				(color 32 45 51 1)
-			)
-			(justify left)
-		)
-		(uuid "8e61ce85-1f4d-4c25-908d-e22f37181fff")
-	)
 	(text "SAMP_CLK_IN"
 		(exclude_from_sim no)
 		(at 304.8 158.75 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 149 101 28 1)
 			)
@@ -1026,26 +876,13 @@
 		)
 		(uuid "90bb611a-997c-497a-aef9-9c5c0893a3ce")
 	)
-	(text "CAN_TX / CAN_RX / CAN_STB"
-		(exclude_from_sim no)
-		(at 29.21 191.77 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.5795 1.5795)
-				(color 140 72 97 1)
-			)
-			(justify left top)
-		)
-		(uuid "9978aab0-7bd7-4642-bfb8-f5abfe462787")
-	)
 	(text "CLK_50M_MAC"
 		(exclude_from_sim no)
 		(at 252.73 80.01 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -1053,33 +890,19 @@
 		)
 		(uuid "99c7c8b0-7ca9-4b6a-87cd-545ede6670ef")
 	)
-	(text "CAN_CTRL"
+	(text "Page 5"
 		(exclude_from_sim no)
-		(at 153.67 186.69 0)
+		(at 393 234 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 3.6 3.6)
 				(bold yes)
-				(color 140 72 97 1)
+				(color 22 58 76 1)
 			)
-			(justify left)
+			(justify right bottom)
 		)
-		(uuid "9a770be2-a86e-48f9-b148-3fc50ad3ea40")
-	)
-	(text "LED_CTRL"
-		(exclude_from_sim no)
-		(at 114.3 200.66 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.9422 1.9422)
-				(bold yes)
-				(color 140 72 97 1)
-			)
-			(justify right)
-		)
-		(uuid "a2fc262d-91e5-47ef-a508-26686e4c19e1")
+		(uuid "9b081084-9e81-49cc-9465-2569780bff38")
 	)
 	(text "GNSS_EXTINT"
 		(exclude_from_sim no)
@@ -1087,7 +910,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 49 92 145 1)
 			)
@@ -1095,13 +918,13 @@
 		)
 		(uuid "a407a350-4fef-4c05-8b6b-6a659356f957")
 	)
-	(text "Page 8"
+	(text "Page 9"
 		(exclude_from_sim no)
-		(at 392.43 130.81 0)
+		(at 393 132 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.691 2.691)
+				(size 3.6 3.6)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -1115,7 +938,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 30 111 107 1)
 			)
@@ -1123,13 +946,40 @@
 		)
 		(uuid "adac5840-7d1a-4824-b624-470eb76a76ec")
 	)
-	(text "+3V3"
+	(text "H1–H4 M3 Mounting • 30× GND TPs (TP55–TP90)"
 		(exclude_from_sim no)
-		(at 205.74 59.69 0)
+		(at 305 220.5 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.872 1.872)
+				(size 2.12 2.12)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b0fe880c-24f6-43f4-bf71-75adc2326b4e")
+	)
+	(text "Direct-wired on Sheet 6:"
+		(exclude_from_sim no)
+		(at 154.5 187 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.35 2.35)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2cd02e2-51af-43f4-a656-19e53749267e")
+	)
+	(text "+3V3"
+		(exclude_from_sim no)
+		(at 235 56 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.75 2.75)
 				(bold yes)
 				(color 143 96 44 1)
 			)
@@ -1143,7 +993,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 30 111 107 1)
 			)
@@ -1157,7 +1007,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 49 92 145 1)
 			)
@@ -1167,11 +1017,11 @@
 	)
 	(text "Page 4"
 		(exclude_from_sim no)
-		(at 251.46 49.53 0)
+		(at 252 50 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.691 2.691)
+				(size 3.6 3.6)
 				(bold yes)
 				(color 143 96 44 1)
 			)
@@ -1185,7 +1035,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 30 111 107 1)
 			)
@@ -1199,7 +1049,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -1209,11 +1059,11 @@
 	)
 	(text "ETH_TXEN, TXD0, TXD1\nETH_CRS_DV, RXD0, RXD1\nETH_MDC, ETH_MDIO"
 		(exclude_from_sim no)
-		(at 29.21 81.28 0)
+		(at 28.5 80.5 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.7316 1.7316)
+				(size 2.45 2.45)
 				(color 30 111 107 1)
 			)
 			(justify left top)
@@ -1226,7 +1076,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 149 101 28 1)
 			)
@@ -1234,13 +1084,13 @@
 		)
 		(uuid "cfee6e28-ce2f-4e24-8a53-e08afdb1ec77")
 	)
-	(text "CLK_50M_PHY  ←  p. 8"
+	(text "CLK_50M_PHY  ←  p. 9"
 		(exclude_from_sim no)
-		(at 29.21 101.6 0)
+		(at 28.5 102 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.6146 1.6146)
+				(size 2.35 2.35)
 				(color 99 64 151 1)
 			)
 			(justify left top)
@@ -1253,7 +1103,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -1267,7 +1117,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -1277,7 +1127,7 @@
 	)
 	(text "03   Project architecture"
 		(exclude_from_sim no)
-		(at 209.55 20.32 0)
+		(at 209.55 21 0)
 		(effects
 			(font
 				(face "Arial")
@@ -1290,11 +1140,12 @@
 	)
 	(text "CLK_10M_VCXO"
 		(exclude_from_sim no)
-		(at 353.06 143.51 0)
+		(at 372 143 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.755 1.755)
+				(size 2.45 2.45)
+				(bold yes)
 				(color 99 64 151 1)
 			)
 			(justify left)
@@ -1307,7 +1158,7 @@
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 99 64 151 1)
 			)
@@ -1315,13 +1166,13 @@
 		)
 		(uuid "e62bc944-a6b9-498e-a7ad-a34baf18de05")
 	)
-	(text "Page 7"
+	(text "Page 8"
 		(exclude_from_sim no)
-		(at 113.03 163.83 0)
+		(at 113.5 170 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.691 2.691)
+				(size 3.6 3.6)
 				(bold yes)
 				(color 49 92 145 1)
 			)
@@ -1329,26 +1180,13 @@
 		)
 		(uuid "e9fb6bab-e3ea-41a4-9705-95db911a4ef1")
 	)
-	(text "Individual net"
-		(exclude_from_sim no)
-		(at 325.12 220.98 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.6965 1.6965)
-				(color 32 45 51 1)
-			)
-			(justify left)
-		)
-		(uuid "f3c25b6a-44d4-44de-b8be-f309c16bd132")
-	)
 	(text "SAMP_CLK_IN"
 		(exclude_from_sim no)
 		(at 252.73 158.75 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9422 1.9422)
+				(size 2.75 2.75)
 				(bold yes)
 				(color 149 101 28 1)
 			)
@@ -1356,16 +1194,18 @@
 		)
 		(uuid "f9451143-735f-447c-b147-484c4799f175")
 	)
-	(polyline
-		(pts
-			(xy 116.84 186.69) (xy 151.13 186.69)
+	(text "USB-C FS • STDC14 • CAN-FD (U16/J8)"
+		(exclude_from_sim no)
+		(at 154.5 195 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.28 2.28)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
 		)
-		(stroke
-			(width 0.92)
-			(type solid)
-			(color 140 72 97 1)
-		)
-		(uuid "107d1c36-8157-43b8-a0c6-4236a4d05d14")
+		(uuid "fcf03c97-d8ad-4e48-b32b-48c0b528f73f")
 	)
 	(polyline
 		(pts
@@ -1391,17 +1231,6 @@
 	)
 	(polyline
 		(pts
-			(xy 306.07 220.98) (xy 321.31 220.98)
-		)
-		(stroke
-			(width 0.38)
-			(type solid)
-			(color 88 59 135 1)
-		)
-		(uuid "2f101c91-c536-4ac1-a9cf-28a7e828ff04")
-	)
-	(polyline
-		(pts
 			(xy 116.84 151.13) (xy 151.13 151.13)
 		)
 		(stroke
@@ -1421,6 +1250,17 @@
 			(color 99 64 151 1)
 		)
 		(uuid "3da7ec3a-1e32-49d2-bdf2-eb0d778d8272")
+	)
+	(polyline
+		(pts
+			(xy 255.27 217.17) (xy 302.26 217.17)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 215 35 35 1)
+		)
+		(uuid "5aaef682-b8a9-4b38-a9a2-295542dc4daa")
 	)
 	(polyline
 		(pts
@@ -1479,7 +1319,7 @@
 	)
 	(polyline
 		(pts
-			(xy 203.2 53.34) (xy 203.2 66.04)
+			(xy 232 52.07) (xy 232 66.04)
 		)
 		(stroke
 			(width 0.8)
@@ -1490,18 +1330,7 @@
 	)
 	(polyline
 		(pts
-			(xy 306.07 213.36) (xy 321.31 213.36)
-		)
-		(stroke
-			(width 0.92)
-			(type solid)
-			(color 88 59 135 1)
-		)
-		(uuid "b7e650ad-4ffb-453b-8e5e-350a5cd9abe4")
-	)
-	(polyline
-		(pts
-			(xy 350.52 134.62) (xy 350.52 151.13)
+			(xy 370 134.62) (xy 370 151.13)
 		)
 		(stroke
 			(width 0.55)
@@ -1531,17 +1360,6 @@
 			(color 99 64 151 1)
 		)
 		(uuid "c3298f28-d2f9-4a80-9627-9623d0c74919")
-	)
-	(polyline
-		(pts
-			(xy 116.84 200.66) (xy 151.13 200.66)
-		)
-		(stroke
-			(width 0.92)
-			(type solid)
-			(color 140 72 97 1)
-		)
-		(uuid "e239d5a9-abf0-43fe-a1af-d0ffe691f977")
 	)
 	(polyline
 		(pts
@@ -1589,7 +1407,7 @@
 	)
 	(sheet
 		(at 151.13 30.48)
-		(size 104.14 22.86)
+		(size 104.14 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1610,7 +1428,7 @@
 			(effects
 				(font
 					(face "Arial")
-					(size 1.65 1.65)
+					(size 2.4 2.4)
 					(bold yes)
 					(color 40 79 91 1)
 				)
@@ -1618,13 +1436,13 @@
 			)
 		)
 		(property "Sheetfile" "01_Power.kicad_sch"
-			(at 151.13 54.61 0)
+			(at 151.13 52.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(face "Arial")
-					(size 1 1)
+					(size 1.15 1.15)
 					(color 76 89 95 1)
 				)
 				(justify left top)
@@ -1661,7 +1479,7 @@
 			(effects
 				(font
 					(face "Arial")
-					(size 1.65 1.65)
+					(size 2.4 2.4)
 					(bold yes)
 					(color 40 79 91 1)
 				)
@@ -1675,8 +1493,56 @@
 			(effects
 				(font
 					(face "Arial")
-					(size 1 1)
+					(size 1.15 1.15)
 					(color 76 89 95 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DrifTicks-REV1.1"
+				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 302.26 203.2)
+		(size 93.98 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 215 35 35 1)
+		)
+		(fill
+			(color 255 255 255 0)
+		)
+		(uuid "a1000005-552c-44f7-9135-6f0d8e8e0f02")
+		(property "Sheetname" "MCU - Power & Decoupling"
+			(at 302.26 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.4 2.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02b_MCU_Power.kicad_sch"
+			(at 302.26 237.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
 				)
 				(justify left top)
 			)
@@ -1712,7 +1578,7 @@
 			(effects
 				(font
 					(face "Arial")
-					(size 1.65 1.65)
+					(size 2.4 2.4)
 					(bold yes)
 					(color 40 79 91 1)
 				)
@@ -1726,7 +1592,7 @@
 			(effects
 				(font
 					(face "Arial")
-					(size 1 1)
+					(size 1.15 1.15)
 					(color 76 89 95 1)
 				)
 				(justify left top)
@@ -1735,14 +1601,14 @@
 		(instances
 			(project "DrifTicks-REV1.1"
 				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
-					(page "6")
+					(page "7")
 				)
 			)
 		)
 	)
 	(sheet
 		(at 25.4 127)
-		(size 91.44 40.64)
+		(size 91.44 45.72)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1763,7 +1629,7 @@
 			(effects
 				(font
 					(face "Arial")
-					(size 1.65 1.65)
+					(size 2.4 2.4)
 					(bold yes)
 					(color 40 79 91 1)
 				)
@@ -1771,13 +1637,13 @@
 			)
 		)
 		(property "Sheetfile" "04_GNSS_Antenna.kicad_sch"
-			(at 25.4 168.91 0)
+			(at 25.4 173.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(face "Arial")
-					(size 1 1)
+					(size 1.15 1.15)
 					(color 76 89 95 1)
 				)
 				(justify left top)
@@ -1786,7 +1652,7 @@
 		(instances
 			(project "DrifTicks-REV1.1"
 				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
-					(page "7")
+					(page "8")
 				)
 			)
 		)
@@ -1814,7 +1680,7 @@
 			(effects
 				(font
 					(face "Arial")
-					(size 1.65 1.65)
+					(size 2.4 2.4)
 					(bold yes)
 					(color 40 79 91 1)
 				)
@@ -1828,7 +1694,7 @@
 			(effects
 				(font
 					(face "Arial")
-					(size 1 1)
+					(size 1.15 1.15)
 					(color 76 89 95 1)
 				)
 				(justify left top)
@@ -1837,7 +1703,7 @@
 		(instances
 			(project "DrifTicks-REV1.1"
 				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
-					(page "8")
+					(page "9")
 				)
 			)
 		)
@@ -1865,7 +1731,7 @@
 			(effects
 				(font
 					(face "Arial")
-					(size 1.65 1.65)
+					(size 2.4 2.4)
 					(bold yes)
 					(color 40 79 91 1)
 				)
@@ -1879,58 +1745,7 @@
 			(effects
 				(font
 					(face "Arial")
-					(size 1 1)
-					(color 76 89 95 1)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "DrifTicks-REV1.1"
-				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01"
-					(page "9")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 25.4 179.07)
-		(size 91.44 38.1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.38)
-			(type solid)
-			(color 140 72 97 1)
-		)
-		(fill
-			(color 247 224 230 1)
-		)
-		(uuid "a1000010-552c-44f7-9135-6f0d8e8e0f01")
-		(property "Sheetname" "CAN-FD, Status LEDs & Mechanical"
-			(at 25.4 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Arial")
-					(size 1.65 1.65)
-					(bold yes)
-					(color 40 79 91 1)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "07_CAN_LEDs_Mech.kicad_sch"
-			(at 25.4 218.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(face "Arial")
-					(size 1 1)
+					(size 1.15 1.15)
 					(color 76 89 95 1)
 				)
 				(justify left top)

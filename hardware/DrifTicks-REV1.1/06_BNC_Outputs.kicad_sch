@@ -5,12 +5,14 @@
 	(uuid "b1000009-552c-44f7-9135-6f0d8e8e0f01")
 	(paper "A3")
 	(title_block
-		(title "DrifTicks REV1.1 — Outputs - 4x 50 Ohm BNC Drivers")
+		(title "DrifTicks REV1.1 — Coaxial Timing Outputs (4× BNC)")
 		(date "2026-12-27")
 		(rev "1.1")
 		(company "DRIFT")
-		(comment 1 "Sheet 9 of 10 | 06_BNC_Outputs.kicad_sch")
-		(comment 2 "Variant: Draft")
+		(comment 1 "Designer: Alex Constantinescu  |  Reviewer: N/A")
+		(comment 2 "Sheet 10 of 11  |  06_BNC_Outputs.kicad_sch")
+		(comment 3 "Refs: 74LVC2G34 (Rout ≈ 18 Ω @ 3.3V); DF3A6.8LFV ESD; Molex 73100-0105 50 Ω BNC")
+		(comment 4 "DrifTicks REV1.1  |  GNSS-Disciplined 10 MHz Timebase")
 	)
 	(lib_symbols
 		(symbol "74xGxx:74LVC2G34"
@@ -1160,31 +1162,19 @@
 			(embedded_fonts no)
 		)
 	)
-	(rectangle
-		(start 218.44 195.58)
-		(end 309.88 210.82)
+	(circle
+		(center 304.8 152.4)
+		(radius 0.55)
 		(stroke
-			(width 0.25)
+			(width 0.22)
 			(type solid)
-			(color 151 76 23 1)
+			(color 110 118 128 1)
 		)
 		(fill
-			(type none)
+			(type color)
+			(color 110 118 128 1)
 		)
-		(uuid "16f75b8d-4e63-4d23-bb58-8f98662cf5f3")
-	)
-	(rectangle
-		(start 20.32 218.44)
-		(end 96.52 234.95)
-		(stroke
-			(width 0.25)
-			(type solid)
-			(color 76 89 95 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "24f8537b-552c-4295-9c4f-523312ed68a1")
+		(uuid "0a979df2-3fab-4339-8450-a2b6f99257c5")
 	)
 	(rectangle
 		(start 218.44 30.48)
@@ -1200,17 +1190,17 @@
 		(uuid "26e5229a-adf0-424b-9e98-2eb86c63b579")
 	)
 	(rectangle
-		(start 20.32 176.53)
-		(end 201.93 209.55)
+		(start 205.74 175.26)
+		(end 314.96 199.39)
 		(stroke
-			(width 0.43)
+			(width 0.38)
 			(type solid)
-			(color 161 171 174 1)
+			(color 110 118 128 1)
 		)
 		(fill
 			(type none)
 		)
-		(uuid "4f23b5f3-815e-4702-bb44-5da0c8fa488a")
+		(uuid "69a748d1-a56f-46f4-a111-9405408467bd")
 	)
 	(rectangle
 		(start 20.32 30.48)
@@ -1224,19 +1214,6 @@
 			(type none)
 		)
 		(uuid "69fa5778-c4ab-41b5-ac6a-6d9fd837d4a8")
-	)
-	(rectangle
-		(start 218.44 176.53)
-		(end 284.48 190.5)
-		(stroke
-			(width 0.25)
-			(type solid)
-			(color 35 90 138 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "77affdb4-2d32-41ea-a440-5725c98db08a")
 	)
 	(rectangle
 		(start 20.32 102.87)
@@ -1264,72 +1241,99 @@
 		)
 		(uuid "7ecb4ca3-5f9c-46a8-b8d2-253628f3475b")
 	)
-	(text "1 kΩ"
-		(exclude_from_sim no)
-		(at 22.86 199.39 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.9305 1.9305)
-				(color 32 45 51 1)
-			)
-			(justify left)
+	(circle
+		(center 347.98 151.13)
+		(radius 0.55)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 28 96 168 1)
 		)
-		(uuid "01e9c3d2-c91d-415a-8ff5-11b79e1fea51")
-	)
-	(text "D12–D15 at BNC centers; stitch shield lugs to ground."
-		(exclude_from_sim no)
-		(at 220.98 185.42 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8135 1.8135)
-				(color 32 45 51 1)
-			)
-			(justify left top)
+		(fill
+			(type color)
+			(color 28 96 168 1)
 		)
-		(uuid "09cee974-aa1a-43d5-9584-dd16804d0dd9")
+		(uuid "9f313f83-e35a-4f65-98a2-f3ad8b949210")
 	)
-	(text "1.81 V"
-		(exclude_from_sim no)
-		(at 91.44 205.74 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.9305 1.9305)
-				(color 32 45 51 1)
-			)
-			(justify left)
+	(rectangle
+		(start 20.32 175.26)
+		(end 198.12 217.805)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 115 123 134 1)
 		)
-		(uuid "0f4862ba-e764-4c12-9c83-da53fe2b75ec")
+		(fill
+			(type none)
+		)
+		(uuid "a79931bd-782d-469e-a6ac-d2032e39f307")
 	)
-	(text "Load"
+	(rectangle
+		(start 320.04 175.26)
+		(end 400.05 199.39)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 28 96 168 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f91675a2-1a74-41f7-a3fb-c34dd25b4982")
+	)
+	(text "50 Ω coaxial load"
 		(exclude_from_sim no)
-		(at 22.86 186.69 0)
+		(at 24.13 207.645 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9305 1.9305)
+				(size 1.55 1.55)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0ceeb532-949e-472b-b651-f2a364c2f0d3")
+	)
+	(text "From Sh. 06"
+		(exclude_from_sim no)
+		(at 231.648 58.166 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
 				(bold yes)
-				(color 40 79 91 1)
+				(color 45 100 185 1)
 			)
 			(justify left)
 		)
-		(uuid "262b8832-416a-4c59-a5c3-edf2e4aad972")
+		(uuid "19d545c0-fa8f-4fd1-ac65-8ebba955b1dd")
+	)
+	(text "R24/R26/R53 (100k) hold lines low in reset."
+		(exclude_from_sim no)
+		(at 208.28 191.06 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "21b0bcbd-e935-464c-8e72-af8a5c6ec537")
 	)
 	(text "Current / gate"
 		(exclude_from_sim no)
-		(at 138.43 186.69 0)
+		(at 134.62 186.055 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9305 1.9305)
+				(size 1.65 1.65)
 				(bold yes)
-				(color 40 79 91 1)
+				(color 40 46 54 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "287a37cb-e36e-48df-8585-4a2c79bc5a13")
+		(uuid "29b05577-33e7-40cd-8582-74ddc3a130a4")
 	)
 	(text "R24 holds input low during MCU reset"
 		(exclude_from_sim no)
@@ -1344,18 +1348,32 @@
 		)
 		(uuid "2d6c467e-07aa-4114-8b17-bc9ddad7aeda")
 	)
-	(text "3.30 V"
+	(text "Load Termination"
 		(exclude_from_sim no)
-		(at 91.44 193.04 0)
+		(at 24.13 186.055 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9305 1.9305)
-				(color 32 45 51 1)
+				(size 1.65 1.65)
+				(bold yes)
+				(color 40 46 54 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "3a27a38e-50cf-4220-92b9-b9d5029b469a")
+		(uuid "34cf481e-c54c-49e3-8a35-759fa71f81fa")
+	)
+	(text "3.30 V"
+		(exclude_from_sim no)
+		(at 93.98 192.405 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.55 1.55)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "39753bc9-79da-4d0b-bafa-1971de51dfb2")
 	)
 	(text "Always active when +3V3 and VCXO are valid"
 		(exclude_from_sim no)
@@ -1370,18 +1388,18 @@
 		)
 		(uuid "3c63c9f8-1965-48be-ad27-8a19b2a9b6e7")
 	)
-	(text "3.17 V"
+	(text "3.14 V"
 		(exclude_from_sim no)
-		(at 91.44 199.39 0)
+		(at 93.98 200.025 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9305 1.9305)
-				(color 32 45 51 1)
+				(size 1.55 1.55)
+				(color 40 46 54 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "3fbddc93-c387-4899-a244-ccdda8cbc21e")
+		(uuid "3ff88f3a-c604-4c1d-ac77-b3f18c1f91d8")
 	)
 	(text "J4  •  Sampling clock"
 		(exclude_from_sim no)
@@ -1397,45 +1415,47 @@
 		)
 		(uuid "4833f708-2492-41ab-b1b7-ce613d12dbf8")
 	)
-	(text "COAX LAUNCH"
+	(text "From Sh. 06"
 		(exclude_from_sim no)
-		(at 220.98 177.8 0)
+		(at 232.41 131.826 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.8135 1.8135)
+				(size 1.4 1.4)
 				(bold yes)
-				(color 35 90 138 1)
+				(color 45 100 185 1)
 			)
-			(justify left top)
+			(justify left)
 		)
-		(uuid "4f8dd1f4-b442-4cad-8410-c15184e38254")
+		(uuid "4f6310c4-8b4f-4a35-af85-9f81c759a8c3")
 	)
-	(text "Ignores buffer output resistance, tolerance and cable dynamics."
+	(text "50 Ω Source-Matched Output Drive (Z_src ≈ 50 Ω)"
 		(exclude_from_sim no)
-		(at 22.86 227.33 0)
+		(at 22.86 180.086 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.755 1.755)
-				(color 32 45 51 1)
+				(size 2.032 2.032)
+				(bold yes)
+				(color 22 58 76 1)
 			)
-			(justify left top)
+			(justify left bottom)
 		)
-		(uuid "53dc7725-b878-48f1-97e0-28d164ac9428")
+		(uuid "50030769-20e6-410e-8190-57c12f515e39")
 	)
-	(text "Measure swing, ringing and current with intended loads."
+	(text "V_high (nom)"
 		(exclude_from_sim no)
-		(at 22.86 231.14 0)
+		(at 93.98 186.055 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.755 1.755)
-				(color 32 45 51 1)
+				(size 1.65 1.65)
+				(bold yes)
+				(color 40 46 54 1)
 			)
-			(justify left top)
+			(justify left bottom)
 		)
-		(uuid "5ab8058f-e437-4ec7-8772-f779d224cb97")
+		(uuid "5e95db3b-e5d6-4628-8dbc-2d3d3b7093b8")
 	)
 	(text "R26 holds input low during MCU reset"
 		(exclude_from_sim no)
@@ -1450,111 +1470,151 @@
 		)
 		(uuid "5f6b21ec-37e6-4760-b86e-4fd9f754da6c")
 	)
-	(text "Check shared ground before connecting earth-referenced instruments."
+	(text "From Sh. 06"
 		(exclude_from_sim no)
-		(at 220.98 203.2 0)
+		(at 31.496 131.826 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.8135 1.8135)
-				(color 32 45 51 1)
-			)
-			(justify left top)
-		)
-		(uuid "6990361d-06ed-4d95-ad1c-34b289b4403c")
-	)
-	(text "Ideal static output estimate"
-		(exclude_from_sim no)
-		(at 22.86 179.07 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2.457 2.457)
+				(size 1.4 1.4)
 				(bold yes)
-				(color 40 79 91 1)
-			)
-			(justify left top)
-		)
-		(uuid "6cfa778e-a254-4ba0-9756-c032291aaa95")
-	)
-	(text "18.13 mA"
-		(exclude_from_sim no)
-		(at 138.43 205.74 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.9305 1.9305)
-				(color 32 45 51 1)
+				(color 45 100 185 1)
 			)
 			(justify left)
 		)
-		(uuid "845d092b-4725-4309-8ff4-d6b37ba3c835")
+		(uuid "68558931-8f2a-4eb0-92be-24fda6d41868")
 	)
-	(text "09   Coaxial timing outputs"
+	(text "16.5 mA (33 mA tot)"
 		(exclude_from_sim no)
-		(at 209.55 20.32 0)
+		(at 134.62 207.645 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 6 6)
-				(bold yes)
-				(color 40 79 91 1)
+				(size 1.55 1.55)
+				(color 40 46 54 1)
 			)
+			(justify left bottom)
 		)
-		(uuid "8f0df4a2-c91e-4acd-85af-e6acb4de5082")
+		(uuid "7045e8a4-d471-4882-a979-44d8a76de9a7")
 	)
-	(text "1.59 mA"
+	(text "1 kΩ load"
 		(exclude_from_sim no)
-		(at 138.43 199.39 0)
+		(at 24.13 200.025 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9305 1.9305)
-				(color 32 45 51 1)
+				(size 1.55 1.55)
+				(color 40 46 54 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "948dce32-854e-4d0e-8106-15d49f10ce49")
+		(uuid "74cf7185-dae6-480b-9f2f-d16efe00f190")
+	)
+	(text "Place D12–D15 ESD directly at BNC pads;"
+		(exclude_from_sim no)
+		(at 322.58 187.41 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f4708e8-f22f-4f32-a08a-df9293c14847")
 	)
 	(text "≈ 0 mA"
 		(exclude_from_sim no)
-		(at 138.43 193.04 0)
+		(at 134.62 192.405 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9305 1.9305)
-				(color 32 45 51 1)
+				(size 1.55 1.55)
+				(color 40 46 54 1)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "9a58e83e-9502-43b2-bd45-4ad9e38b4b59")
+		(uuid "80f91ffb-f59e-419f-be07-03b09a4ed6e2")
 	)
-	(text "BENCH USE"
+	(text "+ (82R || 82R = 41 Ω) ≈ 50 Ω launch (1.65 Vpp)."
 		(exclude_from_sim no)
-		(at 220.98 198.12 0)
+		(at 208.28 187.41 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.8135 1.8135)
+				(size 1.6 1.6)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "85108be8-680f-4438-8bde-2cd64f1c1169")
+	)
+	(text "DESIGN NOTE: 50 Ω Source Match"
+		(exclude_from_sim no)
+		(at 208.28 179.705 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.65 1.65)
 				(bold yes)
-				(color 151 76 23 1)
+				(color 52 60 70 1)
 			)
-			(justify left top)
+			(justify left bottom)
 		)
-		(uuid "9b140f86-ffc4-48b1-8a7c-1e46acc774aa")
+		(uuid "86b085e2-eddf-4a41-9cac-721145b09f8a")
 	)
-	(text "3.3 V ideal source; 2 × 82 Ω in parallel = 41 Ω."
+	(text "74LVC2G34 Rout ≈ 18 Ω → 2× parallel (~9 Ω)"
 		(exclude_from_sim no)
-		(at 22.86 224.79 0)
+		(at 208.28 183.76 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.755 1.755)
-				(color 32 45 51 1)
+				(size 1.6 1.6)
+				(color 40 46 54 1)
 			)
-			(justify left top)
+			(justify left bottom)
 		)
-		(uuid "9bec925a-78fb-40d9-af72-dffea7600086")
+		(uuid "8c80539b-6b60-4049-985f-162d57a490ec")
+	)
+	(text "1.57 mA"
+		(exclude_from_sim no)
+		(at 134.62 200.025 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.55 1.55)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae61bcae-08ef-4937-b192-a3bb9389259b")
+	)
+	(text "LAYOUT NOTE: Coax Launch & ESD"
+		(exclude_from_sim no)
+		(at 322.58 179.705 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.65 1.65)
+				(bold yes)
+				(color 22 76 138 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b432108b-0b62-4219-b15e-146b6b57e563")
+	)
+	(text "Keep paired 82R traces symmetric to BNC."
+		(exclude_from_sim no)
+		(at 322.58 183.76 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b9474dd2-1940-4f78-bd0e-c6ec5c4c2298")
 	)
 	(text "R53 holds input low during MCU reset"
 		(exclude_from_sim no)
@@ -1569,72 +1629,45 @@
 		)
 		(uuid "bc082f32-b93c-4333-ad9d-867bc7392bc8")
 	)
-	(text "V high"
+	(text "1.65 V"
 		(exclude_from_sim no)
-		(at 91.44 186.69 0)
+		(at 93.98 207.645 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.9305 1.9305)
+				(size 1.55 1.55)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c46a9fa8-9d35-4f7b-a091-f0321b1b5165")
+	)
+	(text "From Sh. 09"
+		(exclude_from_sim no)
+		(at 31.75 58.166 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.4 1.4)
 				(bold yes)
-				(color 40 79 91 1)
+				(color 45 100 185 1)
 			)
 			(justify left)
 		)
-		(uuid "c023a27e-1a98-4d51-b250-1051f063bfd7")
+		(uuid "ddf35a48-7196-4036-b90e-650c4f178782")
 	)
-	(text "ESTIMATE CONDITIONS"
+	(text "stitch shield vias; local 2u2 per driver IC."
 		(exclude_from_sim no)
-		(at 22.86 219.71 0)
+		(at 322.58 191.06 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.8135 1.8135)
-				(bold yes)
-				(color 76 89 95 1)
+				(size 1.6 1.6)
+				(color 40 46 54 1)
 			)
-			(justify left top)
+			(justify left bottom)
 		)
-		(uuid "c26c591f-21d9-4aff-9d4f-af9f88032d80")
-	)
-	(text "High impedance"
-		(exclude_from_sim no)
-		(at 22.86 193.04 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.9305 1.9305)
-				(color 32 45 51 1)
-			)
-			(justify left)
-		)
-		(uuid "d269370a-aa5c-442f-aa8a-81beb518d2b8")
-	)
-	(text "50 Ω"
-		(exclude_from_sim no)
-		(at 22.86 205.74 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.9305 1.9305)
-				(color 32 45 51 1)
-			)
-			(justify left)
-		)
-		(uuid "e46a8297-43ef-4832-b14d-4336fa233665")
-	)
-	(text "Use correct receiver termination; validate edge timing with intended cables."
-		(exclude_from_sim no)
-		(at 220.98 205.74 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8135 1.8135)
-				(color 32 45 51 1)
-			)
-			(justify left top)
-		)
-		(uuid "e68bb3b4-e101-4d74-a5c8-ab72c2e3959d")
+		(uuid "e7d15844-9656-4dd0-ae95-d350259b393f")
 	)
 	(text "J11  •  Trigger"
 		(exclude_from_sim no)
@@ -1650,6 +1683,19 @@
 		)
 		(uuid "ebec3c0b-4474-443b-8dac-dcfb38a790e6")
 	)
+	(text "High impedance (1 MΩ)"
+		(exclude_from_sim no)
+		(at 24.13 192.405 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.55 1.55)
+				(color 40 46 54 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec0072df-3ea6-43fc-8846-063fe33f5c56")
+	)
 	(text "J3  •  10 MHz reference"
 		(exclude_from_sim no)
 		(at 22.86 33.02 0)
@@ -1664,6 +1710,20 @@
 		)
 		(uuid "ef06e9c6-3e2b-40d6-acbd-23de79b061a0")
 	)
+	(text "10   Coaxial timing outputs (4× 50 Ω BNC drivers)"
+		(exclude_from_sim no)
+		(at 209.55 21.59 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 4.572 4.572)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify bottom)
+		)
+		(uuid "effd761c-9faa-4342-8d3f-ca3344da80a0")
+	)
 	(text "J5  •  Local 1 PPS"
 		(exclude_from_sim no)
 		(at 22.86 105.41 0)
@@ -1677,19 +1737,6 @@
 			(justify left top)
 		)
 		(uuid "f69cd46d-a78c-4833-a668-d8817b0a4b97")
-	)
-	(text "Keep paired 82 Ω paths symmetric; short 50 Ω launch."
-		(exclude_from_sim no)
-		(at 220.98 182.88 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8135 1.8135)
-				(color 32 45 51 1)
-			)
-			(justify left top)
-		)
-		(uuid "f6ab7472-4466-405a-8e0d-0204e47b4f8d")
 	)
 	(junction
 		(at 287.02 73.66)
@@ -1941,6 +1988,17 @@
 		)
 		(uuid "2105f275-88f3-4b89-aae6-22b15527a63d")
 	)
+	(polyline
+		(pts
+			(xy 22.32 187.855) (xy 196.12 187.855)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 115 123 134 1)
+		)
+		(uuid "22c06ffc-ea0a-442a-b345-ba5146795bd4")
+	)
 	(wire
 		(pts
 			(xy 269.24 110.49) (xy 279.4 110.49)
@@ -2011,17 +2069,6 @@
 		)
 		(uuid "36a2374d-c240-45cf-8ddd-d5af735c95d8")
 	)
-	(polyline
-		(pts
-			(xy 22.86 196.85) (xy 199.39 196.85)
-		)
-		(stroke
-			(width 0.17)
-			(type solid)
-			(color 205 213 215 1)
-		)
-		(uuid "3a13244d-3ee6-494d-8f8a-5b72622c9ffd")
-	)
 	(wire
 		(pts
 			(xy 287.02 73.66) (xy 287.02 76.2)
@@ -2032,6 +2079,17 @@
 		)
 		(uuid "3e2d1622-80a3-4002-92a8-0735e0907e76")
 	)
+	(polyline
+		(pts
+			(xy 304.8 175.26) (xy 304.8 152.4)
+		)
+		(stroke
+			(width 0.25)
+			(type dot)
+			(color 110 118 128 1)
+		)
+		(uuid "3f88dc40-38db-4cb3-8529-e069d9fc3328")
+	)
 	(wire
 		(pts
 			(xy 287.02 73.66) (xy 289.56 73.66)
@@ -2041,6 +2099,17 @@
 			(type default)
 		)
 		(uuid "4df244e7-8ce6-4779-84bc-4af9adbf0a4a")
+	)
+	(polyline
+		(pts
+			(xy 22.32 195.825) (xy 196.12 195.825)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 198 205 212 1)
+		)
+		(uuid "5027b66e-6b98-40fb-a27e-30b167cb046d")
 	)
 	(wire
 		(pts
@@ -2112,6 +2181,17 @@
 		)
 		(uuid "74aaccd8-0410-4d06-a172-2a2ebc783f0a")
 	)
+	(polyline
+		(pts
+			(xy 347.98 175.26) (xy 347.98 151.13)
+		)
+		(stroke
+			(width 0.25)
+			(type dot)
+			(color 28 96 168 1)
+		)
+		(uuid "796a6361-c8c4-4067-9e97-68a01bcf39d8")
+	)
 	(wire
 		(pts
 			(xy 269.24 110.49) (xy 269.24 113.03)
@@ -2121,17 +2201,6 @@
 			(type default)
 		)
 		(uuid "7db9ced4-009e-49b9-9765-2ca60d71a047")
-	)
-	(polyline
-		(pts
-			(xy 22.86 203.2) (xy 199.39 203.2)
-		)
-		(stroke
-			(width 0.17)
-			(type solid)
-			(color 205 213 215 1)
-		)
-		(uuid "8232f215-333c-49a8-9ae4-db5a33705134")
 	)
 	(wire
 		(pts
@@ -2375,14 +2444,14 @@
 	)
 	(polyline
 		(pts
-			(xy 22.86 190.5) (xy 199.39 190.5)
+			(xy 22.32 203.445) (xy 196.12 203.445)
 		)
 		(stroke
-			(width 0.25)
+			(width 0.15)
 			(type solid)
-			(color 161 171 174 1)
+			(color 198 205 212 1)
 		)
-		(uuid "bca800ce-0e92-40d1-adc1-4d09b6f8f9c2")
+		(uuid "c0654b23-b467-4bc5-bf0f-ce73c8c36706")
 	)
 	(wire
 		(pts

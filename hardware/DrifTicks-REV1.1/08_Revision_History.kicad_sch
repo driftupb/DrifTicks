@@ -1,0 +1,347 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a1000012-552c-44f7-9135-6f0d8e8e0f01")
+	(paper "A3")
+	(title_block
+		(title "DrifTicks REV1.1 — Revision History")
+		(date "2026-12-27")
+		(rev "1.1")
+		(company "DRIFT")
+		(comment 1 "Designer: Alex Constantinescu  |  Reviewer: N/A")
+		(comment 2 "Sheet 11 of 11  |  08_Revision_History.kicad_sch")
+		(comment 3 "Non-electrical documentation sheet (0 footprints, 0 nets)  |  REV 1.1")
+		(comment 4 "DrifTicks REV1.1  |  GNSS-Disciplined 10 MHz Timebase")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 24.13 42)
+		(end 396.24 100)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 140 150 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "855e9e06-181e-402b-9c57-a24b291dfb0b")
+	)
+	(rectangle
+		(start 24.13 116)
+		(end 396.24 142)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 140 150 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ac0da24f-1167-4be2-a8a2-ec554a184b9e")
+	)
+	(text "Hardware Release Milestones"
+		(exclude_from_sim no)
+		(at 24.13 39 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "04965b95-fcbb-4455-bbdd-152992e2a6b3")
+	)
+	(text "REV 1.1"
+		(exclude_from_sim no)
+		(at 28.63 83.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0509c8cd-7b35-4f23-846a-59d8ba2ef7b1")
+	)
+	(text "REV 1.1 schematic documentation preserves 100% of laid-out component references, footprints, and pin-to-net connectivity."
+		(exclude_from_sim no)
+		(at 28.63 130.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.72 1.72)
+				(color 72 82 92 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0931291c-2059-497b-84e6-7ff19faad848")
+	)
+	(text "bypass, SG-210STF + U23 50 MHz RMII, 14-bit DAC70501 + 2nd-order RC filter, MCP6541."
+		(exclude_from_sim no)
+		(at 172.5 91 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(color 36 42 50 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b29b309-5c77-4179-83bc-c8eda44a1550")
+	)
+	(text "REV 1.0"
+		(exclude_from_sim no)
+		(at 28.63 63.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "0cd494c8-d6a5-4071-9667-9b8848d53731")
+	)
+	(text "Sync consolidated sheets (U5B/U5C/H1–H4/TP55–90 on Sh. 5; CAN-FD & LEDs on Sh. 6) via 'Re-link footprints by reference designator'."
+		(exclude_from_sim no)
+		(at 28.63 137 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.72 1.72)
+				(color 72 82 92 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "16dcb884-08d0-4cdc-8ae8-5eade5da3b90")
+	)
+	(text "Option C 3.3 V-only architecture: dropped +1V8, CDCE913 & PCA9306; added 10 MHz HSE"
+		(exclude_from_sim no)
+		(at 172.5 83.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(color 36 42 50 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e1ca618-a0a0-4e45-befc-cb9dd11e5353")
+	)
+	(text "Revision"
+		(exclude_from_sim no)
+		(at 28.63 49 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.95 1.95)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "413ea1cf-c9d7-4147-8831-ea9c6c08f19e")
+	)
+	(text "11   Revision history"
+		(exclude_from_sim no)
+		(at 209.55 21.59 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 4.8 4.8)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify bottom)
+		)
+		(uuid "610af936-5fa3-4b02-89c0-3392c8775490")
+	)
+	(text "DESIGN NOTE: PCB-Frozen Documentation"
+		(exclude_from_sim no)
+		(at 28.63 123 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.9 1.9)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "669bc7cc-f2d8-44e2-a326-11a998b3ec0b")
+	)
+	(text "Engineering Summary"
+		(exclude_from_sim no)
+		(at 172.5 49 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.95 1.95)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a1651d9-a0d5-4704-be77-959bb8ea720b")
+	)
+	(text "Alex Constantinescu"
+		(exclude_from_sim no)
+		(at 104.5 83.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(color 36 42 50 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c2e3e77-6725-49de-a510-c7daae089251")
+	)
+	(text "2026-12-27"
+		(exclude_from_sim no)
+		(at 62.5 83.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(color 36 42 50 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b45e3056-aa33-45f7-ae89-2384f255ecc9")
+	)
+	(text "Alex Constantinescu"
+		(exclude_from_sim no)
+		(at 104.5 63.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(color 36 42 50 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b51390ae-365e-4e33-9317-99c6e6d6b33b")
+	)
+	(text "Date"
+		(exclude_from_sim no)
+		(at 62.5 49 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.95 1.95)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c40faeb9-d382-4523-b64a-e2d4b298c885")
+	)
+	(text "Author"
+		(exclude_from_sim no)
+		(at 104.5 49 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.95 1.95)
+				(bold yes)
+				(color 22 58 76 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e625353c-067e-431a-b8a0-69774e99bf08")
+	)
+	(text "Initial frozen STM32H725ZET6 (LQFP-144) baseline architecture."
+		(exclude_from_sim no)
+		(at 172.5 63.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(color 36 42 50 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "edcce827-c5e4-4df2-9f03-30fc4ee14d02")
+	)
+	(text "2026-12-26"
+		(exclude_from_sim no)
+		(at 62.5 63.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(color 36 42 50 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fd888973-7411-4537-bd7b-e5cf544e342b")
+	)
+	(polyline
+		(pts
+			(xy 24.13 54) (xy 396.24 54)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 22 58 76 1)
+		)
+		(uuid "131bfe30-134a-4992-97eb-2a1437fd3d1c")
+	)
+	(polyline
+		(pts
+			(xy 100 42) (xy 100 100)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 210 216 222 1)
+		)
+		(uuid "86d70d65-f28e-4466-9957-f00dfd15d1c2")
+	)
+	(polyline
+		(pts
+			(xy 58 42) (xy 58 100)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 210 216 222 1)
+		)
+		(uuid "ab075294-957c-491c-94fc-a2eeaec11aa4")
+	)
+	(polyline
+		(pts
+			(xy 168 42) (xy 168 100)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 210 216 222 1)
+		)
+		(uuid "b19cfb17-213d-4b2f-bcf5-36537606a3f7")
+	)
+	(polyline
+		(pts
+			(xy 24.13 72) (xy 396.24 72)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 210 216 222 1)
+		)
+		(uuid "fc45c084-0db5-4b1c-b134-2e1c1f02e720")
+	)
+	(sheet_instances
+		(path "/"
+			(page "11")
+		)
+	)
+)

@@ -559,7 +559,7 @@
   "net_settings": {
     "classes": [
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.15,
         "diff_pair_gap": 0.15,
         "diff_pair_via_gap": 0.25,
@@ -570,15 +570,15 @@
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgb(50, 90, 50)",
         "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 6
+        "wire_width": 7
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.25,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -588,15 +588,15 @@
         "name": "ANALOG_VC",
         "pcb_color": "rgb(0, 140, 130)",
         "priority": 10,
-        "schematic_color": "rgb(0, 140, 130)",
+        "schematic_color": "rgb(0, 140, 125)",
         "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 16
+        "wire_width": 11
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.35,
@@ -611,10 +611,10 @@
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 18
+        "wire_width": 11
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.15,
         "diff_pair_gap": 0.15,
         "diff_pair_width": 0.15,
@@ -624,15 +624,15 @@
         "name": "ANT_SUP",
         "pcb_color": "rgb(185, 125, 0)",
         "priority": 13,
-        "schematic_color": "rgb(185, 125, 0)",
+        "schematic_color": "rgb(180, 120, 0)",
         "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 12
+        "wire_width": 7
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.1,
@@ -642,15 +642,15 @@
         "name": "CAN_BUS",
         "pcb_color": "rgb(195, 85, 0)",
         "priority": 7,
-        "schematic_color": "rgb(195, 85, 0)",
+        "schematic_color": "rgb(200, 85, 0)",
         "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 16
+        "wire_width": 11
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.155,
@@ -660,15 +660,15 @@
         "name": "CLK_HIGH",
         "pcb_color": "rgb(0, 100, 210)",
         "priority": 5,
-        "schematic_color": "rgb(0, 100, 210)",
+        "schematic_color": "rgb(0, 95, 210)",
         "track_width": 0.155,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 18
+        "wire_width": 11
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.15,
         "diff_pair_gap": 0.15,
         "diff_pair_width": 0.15,
@@ -678,15 +678,15 @@
         "name": "CTRL",
         "pcb_color": "rgb(110, 90, 160)",
         "priority": 17,
-        "schematic_color": "rgb(110, 90, 160)",
+        "schematic_color": "rgb(115, 85, 165)",
         "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 10
+        "wire_width": 7
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.18,
         "diff_pair_gap": 0.18,
         "diff_pair_width": 0.13,
@@ -696,15 +696,15 @@
         "name": "ETH_MDI",
         "pcb_color": "rgb(15, 115, 155)",
         "priority": 8,
-        "schematic_color": "rgb(15, 115, 155)",
+        "schematic_color": "rgb(10, 120, 160)",
         "track_width": 0.13,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 16
+        "wire_width": 11
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.15,
         "diff_pair_gap": 0.15,
         "diff_pair_width": 0.155,
@@ -719,10 +719,10 @@
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 12
+        "wire_width": 7
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.5,
@@ -737,10 +737,10 @@
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 24
+        "wire_width": 18
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.15,
         "diff_pair_gap": 0.15,
         "diff_pair_width": 0.15,
@@ -750,15 +750,15 @@
         "name": "I2C",
         "pcb_color": "rgb(140, 100, 0)",
         "priority": 14,
-        "schematic_color": "rgb(140, 100, 0)",
+        "schematic_color": "rgb(150, 105, 0)",
         "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 12
+        "wire_width": 7
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.5,
@@ -768,15 +768,15 @@
         "name": "PWR_3V3",
         "pcb_color": "rgb(210, 40, 40)",
         "priority": 2,
-        "schematic_color": "rgb(210, 40, 40)",
+        "schematic_color": "rgb(215, 35, 35)",
         "track_width": 0.5,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 24
+        "wire_width": 18
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.6,
@@ -786,15 +786,33 @@
         "name": "PWR_5V",
         "pcb_color": "rgb(180, 0, 40)",
         "priority": 1,
-        "schematic_color": "rgb(180, 0, 40)",
+        "schematic_color": "rgb(175, 0, 35)",
         "track_width": 0.6,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 24
+        "wire_width": 18
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.5,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR_FILT",
+        "pcb_color": "rgb(205, 75, 40)",
+        "priority": 3,
+        "schematic_color": "rgb(205, 75, 40)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 18
+      },
+      {
+        "bus_width": 20,
         "clearance": 0.25,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.155,
@@ -804,15 +822,15 @@
         "name": "RF_50R",
         "pcb_color": "rgb(220, 100, 0)",
         "priority": 0,
-        "schematic_color": "rgb(220, 100, 0)",
+        "schematic_color": "rgb(220, 95, 0)",
         "track_width": 0.155,
         "tuning_profile": "",
         "via_diameter": 0.5,
         "via_drill": 0.25,
-        "wire_width": 24
+        "wire_width": 11
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.15,
         "diff_pair_gap": 0.15,
         "diff_pair_width": 0.15,
@@ -822,15 +840,15 @@
         "name": "SWD",
         "pcb_color": "rgb(70, 90, 150)",
         "priority": 15,
-        "schematic_color": "rgb(70, 90, 150)",
+        "schematic_color": "rgb(80, 90, 155)",
         "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 12
+        "wire_width": 7
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.2,
@@ -840,15 +858,15 @@
         "name": "TIMING_1PPS",
         "pcb_color": "rgb(20, 80, 220)",
         "priority": 12,
-        "schematic_color": "rgb(20, 80, 220)",
+        "schematic_color": "rgb(25, 75, 220)",
         "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 18
+        "wire_width": 11
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.15,
         "diff_pair_gap": 0.15,
         "diff_pair_width": 0.15,
@@ -858,15 +876,15 @@
         "name": "UART",
         "pcb_color": "rgb(0, 145, 165)",
         "priority": 16,
-        "schematic_color": "rgb(0, 145, 165)",
+        "schematic_color": "rgb(0, 140, 165)",
         "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 12
+        "wire_width": 7
       },
       {
-        "bus_width": 12,
+        "bus_width": 20,
         "clearance": 0.15,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.15,
@@ -876,12 +894,12 @@
         "name": "USB_DIFF",
         "pcb_color": "rgb(0, 130, 75)",
         "priority": 6,
-        "schematic_color": "rgb(0, 130, 75)",
+        "schematic_color": "rgb(0, 135, 75)",
         "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
-        "wire_width": 14
+        "wire_width": 11
       }
     ],
     "meta": {
@@ -915,15 +933,15 @@
         "pattern": "+3V3"
       },
       {
-        "netclass": "PWR_3V3",
+        "netclass": "PWR_FILT",
         "pattern": "*/VDD_VCXO"
       },
       {
-        "netclass": "PWR_3V3",
+        "netclass": "PWR_FILT",
         "pattern": "*/VDD_ANT_FILT"
       },
       {
-        "netclass": "PWR_3V3",
+        "netclass": "PWR_FILT",
         "pattern": "*/VDD_ETH_3V3"
       },
       {
@@ -1093,6 +1111,10 @@
       {
         "netclass": "CTRL",
         "pattern": "*/DBG_*"
+      },
+      {
+        "netclass": "PWR_FILT",
+        "pattern": "*/ETH_VDDCR"
       }
     ]
   },
@@ -1204,7 +1226,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
-      "hop_over_size_choice": 0,
+      "hop_over_size_choice": 3,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -1218,7 +1240,7 @@
       "operating_point_overlay_v_range": "~V",
       "overbar_offset_ratio": 1.23,
       "pin_symbol_size": 25.0,
-      "text_offset_ratio": 0.15
+      "text_offset_ratio": 0.28
     },
     "legacy_lib_dir": "",
     "legacy_lib_list": [],
@@ -1237,7 +1259,7 @@
         "uuid": "246c5cb8-552c-44f7-9135-6f0d8e8e0f01"
       }
     ],
-    "used_designators": "R1-2,R20-21,R74-75,L1,#PWR7,#PWR9,#PWR12,#PWR81,#PWR829-830,D5,C2,C6,C44,C63,C79,MES1,Q1-2",
+    "used_designators": "R1-2,R20-21,R74-75,L1,#PWR7,#PWR9,#PWR12,#PWR81,#PWR513,#PWR829-830,D5,C2,C6,C39,C44,C63,C79,MES1,Q1-2,TP10,TP91",
     "variants": []
   },
   "sheets": [
@@ -1256,6 +1278,10 @@
     [
       "a1000004-552c-44f7-9135-6f0d8e8e0f01",
       "Power - OR-ing, eFuse & 3.3V LDO"
+    ],
+    [
+      "a1000005-552c-44f7-9135-6f0d8e8e0f02",
+      "MCU - Power & Decoupling"
     ],
     [
       "a1000005-552c-44f7-9135-6f0d8e8e0f01",
@@ -1278,8 +1304,8 @@
       "Outputs - 4x 50 Ohm BNC Drivers"
     ],
     [
-      "a1000010-552c-44f7-9135-6f0d8e8e0f01",
-      "CAN-FD, Status LEDs & Mechanical"
+      "a1000012-552c-44f7-9135-6f0d8e8e0f01",
+      "[11] Revision History"
     ]
   ],
   "text_variables": {},
