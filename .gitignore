@@ -6,11 +6,12 @@
 *.rar
 *.tar.gz
 
-# Scratch / scrap / local agent working dirs
+# Scratch / scrap / local agent working dirs & local tools
 /scratch/
 /scrap/
 scratch/
 scrap/
+/tools/
 
 # Obvious LLM / AI agent config & notes
 .claude/
