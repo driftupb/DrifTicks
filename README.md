@@ -45,8 +45,6 @@ If we temporarily lose GNSS reception, the local oscillator can carry on running
 
 ## Current status
 
-Hardware design is at **REV 16.0** (`hardware/DriftTicks-REV1/`), built around an **STM32H725ZET6** (LQFP144), u-blox MAX-M10M-20B GNSS receiver, Renesas 10 MHz VCXO + TI DAC60501, TI CDCE913 clock synthesizer, Microchip LAN8742A Ethernet PHY, TCAN1472 CAN-FD transceiver, USB-C + STDC14 debug, and four buffered 50 Ω BNC outputs. The project has a complete 10-sheet hierarchical KiCad schematic and a routed 100 × 100 mm 4-layer PCB awaiting final hardware sign-off.
+Hardware design is at **REV 1.1** (`hardware/DriftTicks-REV1.1/`), built around an **STM32H725ZET6** (LQFP144), u-blox MAX-M10M-20B GNSS receiver, Renesas 10 MHz VCXO + TI DAC60501, Microchip LAN8742A Ethernet PHY, TCAN1472 CAN-FD transceiver, USB-C + STDC14 debug, and four buffered 50 Ω BNC outputs. The project has a complete 1-sheet hierarchical KiCad schematic and a routed 100 × 100 mm 4-layer PCB awaiting final hardware sign-off.
 
-Firmware bring-up (beyond the initial CubeMX `.ioc` scaffold) and mechanical enclosure design are intentionally deferred until hardware sign-off. The acquisition hardware itself is a separate project; timing accuracy, output skew, jitter, and holdover performance will be characterized on the assembled prototype.
-
-See the [REV 16.0 migration audit](hardware/review/REV160_H725_MIGRATION.md) for current MCU, power-tree, and BOM details, and the historical [design checkpoint](docs/internal/DrifTicks-design-checkpoint.md) for the original architecture rationale and component trade-offs.
+The acquisition hardware itself is a separate project; timing accuracy, output skew, jitter, and holdover performance will be characterized on the assembled prototype.
