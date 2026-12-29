@@ -129,8 +129,26 @@ def _test_kicad_pcb() -> None:
     test_unit_offline()
 
 
+def _test_kicad_pcb_author() -> None:
+    from tools.kicad_pcb_author_mcp.test_mcp import test_unit_offline
+
+    test_unit_offline()
+
+
 def _test_kicad_sch_lib() -> None:
     from tools.kicad_sch_lib_mcp.test_mcp import test_unit_offline
+
+    test_unit_offline()
+
+
+def _test_kicad_sch_author() -> None:
+    from tools.kicad_sch_author_mcp.test_mcp import test_unit_offline
+
+    test_unit_offline()
+
+
+def _test_kicad_sch_edit() -> None:
+    from tools.kicad_sch_edit_mcp.test_mcp import test_unit_offline
 
     test_unit_offline()
 
@@ -146,7 +164,10 @@ SUITES = [
     ("cubemx2_mcp", _test_cubemx2),
     ("datasheet_pdf_mcp", _test_datasheet_pdf),
     ("kicad_pcb_mcp", _test_kicad_pcb),
+    ("kicad_pcb_author_mcp", _test_kicad_pcb_author),
     ("kicad_sch_lib_mcp", _test_kicad_sch_lib),
+    ("kicad_sch_author_mcp", _test_kicad_sch_author),
+    ("kicad_sch_edit_mcp", _test_kicad_sch_edit),
     ("mouser_bom_mcp (offline)", _test_mouser_bom_offline),
     ("qspice_mcp", _test_qspice),
 ]

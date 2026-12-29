@@ -1,0 +1,30 @@
+{
+  "file": "hardware/DrifTicks-REV1.1/DrifTicks-REV1.1.kicad_pcb",
+  "pcbnew_version": "10.0.6",
+  "board_outline": {
+    "bbox_mm": [86.475, 24.475, 186.525, 124.525],
+    "width_mm": 100.05,
+    "height_mm": 100.05,
+    "thickness_mm": 1.5842
+  },
+  "copper_layer_count": 4,
+  "copper_layers": ["F.Cu", "In1.Cu", "In2.Cu", "B.Cu"],
+  "counts": {
+    "footprints": 257,
+    "tracks": 2184,
+    "arcs": 166,
+    "vias": 1341,
+    "zones": 4,
+    "groups": 4,
+    "drawings": 36,
+    "nets": 213
+  },
+  "stackup": {
+    "outer_copper_oz": 1.0,
+    "inner_copper_oz": 0.43,
+    "prepreg_mm": 0.0994,
+    "core_mm": 1.265,
+    "epsilon_r": 4.5,
+    "loss_tangent": 0.02
+  }
+}

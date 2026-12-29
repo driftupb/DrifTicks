@@ -19,15 +19,20 @@ from zipfile import ZipFile
 from tools.kicad_common.kicad_env import find_kicad_cli
 from tools.kicad_sch_lib_mcp.server import (
     audit_land_pattern_spec,
+    build_3d_validation_board,
     check_3d_links,
+    clone_kicad_stock_part,
     diff_netlists,
     export_netlist_summary,
     inspect_footprint_pads,
+    inspect_step_3d,
     inspect_symbol_pins,
+    lint_symbol_library,
     mcp,
     plan_vendor_zip_import,
     plot_footprint_overlay,
     render_sch_page,
+    repair_step_materials,
     run_erc_summary,
     search_footprints,
     search_symbols,
@@ -88,6 +93,7 @@ def test_import_order_independence() -> None:
     modules = [
         "tools.kicad_sch_lib_mcp.sch_verify",
         "tools.kicad_sch_lib_mcp.lib_inspect",
+        "tools.kicad_sch_lib_mcp.librarian_tools",
         "tools.kicad_sch_lib_mcp.zip_import",
         "tools.kicad_sch_lib_mcp.config",
         "tools.kicad_sch_lib_mcp.server",
@@ -241,9 +247,114 @@ def test_real_project_libraries_readonly() -> None:
     print("[PASS] Real project library read-only inspection + land-pattern spec audit & overlay plot")
 
 
+def test_librarian_tools() -> None:
+    """Test inspect_step_3d, repair_step_materials, lint_symbol_library, build_3d_validation_board, clone_kicad_stock_part."""
+    with tempfile.TemporaryDirectory(prefix="kc_librarian_test_") as td:
+        tmp = Path(td)
+        # 1. Synthetic uncolored STEP -> inspect_step_3d warns, repair_step_materials injects AP214, re-inspect passes
+        step_file = tmp / "part.step"
+        step_file.write_text(
+            "ISO-10303-21;\nHEADER;\nENDSEC;\nDATA;\n"
+            "#1=CARTESIAN_POINT('',(-1.0,0.0,0.0));\n"
+            "#2=CARTESIAN_POINT('',(1.0,2.5,1.2));\n"
+            "#3=VERTEX_POINT('',#1);\n"
+            "#4=VERTEX_POINT('',#2);\n"
+            "#5=ADVANCED_FACE('',(#3,#4),#6,.T.);\n"
+            "#10=GEOMETRIC_REPRESENTATION_CONTEXT(3);\n"
+            "#11=MANIFOLD_SOLID_BREP('body',#12);\n"
+            "#13=COLOUR_RGB('beige',0.89,0.89,0.81);\n"
+            "ENDSEC;\nEND-ISO-10303-21;\n",
+            encoding="latin1",
+        )
+        info0 = inspect_step_3d(str(step_file))
+        assert info0["ok"] and info0["bbox_mm"]["x"] == [-1.0, 1.0, 2.0]
+        assert any("uncolored_step" in w for w in info0["warnings"])
+
+        rep = repair_step_materials(
+            str(step_file),
+            recolor_map={"0.89,0.89,0.81": [0.7, 0.1, 0.05]},
+            inject_ap214_rules=[{"name": "body", "rgb": [0.15, 0.15, 0.15], "default": True}],
+        )
+        assert rep["ok"] and rep["changes"]["recolored_count"] == 1
+        assert rep["changes"]["injected_faces"]["body"] == 1
+        info1 = inspect_step_3d(str(step_file))
+        assert info1["counts"]["styled_items"] == 1 and info1["counts"]["mdgpr"] == 1
+        assert not any("uncolored_step" in w for w in info1["warnings"])
+
+        # 2. lint_symbol_library on synthetic IC with UP/DOWN power + stacked GND + BOM CSV
+        sym_lib = tmp / "proj.kicad_sym"
+        pretty = tmp / "proj.pretty"
+        pretty.mkdir()
+        (pretty / "IC_4.kicad_mod").write_text(
+            '(footprint "IC_4" (layer "F.Cu")\n'
+            '  (pad "1" smd rect (at -1 0) (size 0.5 0.5) (layers "F.Cu"))\n'
+            '  (pad "2" smd rect (at 1 0) (size 0.5 0.5) (layers "F.Cu"))\n'
+            '  (pad "3" smd rect (at 1 1) (size 0.5 0.5) (layers "F.Cu"))\n'
+            '  (pad "4" smd rect (at -1 1) (size 0.5 0.5) (layers "F.Cu"))\n'
+            f'  (model "${{KIPRJMOD}}/part.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))\n'
+            ')\n',
+            encoding="utf-8",
+        )
+        sym_lib.write_text(
+            '(kicad_symbol_lib (version 20251024) (generator "test")\n'
+            '  (symbol "TEST_IC"\n'
+            '    (property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))\n'
+            '    (property "Value" "TEST_IC" (at 0 0 0) (effects (font (size 1.27 1.27))))\n'
+            '    (property "Footprint" "proj:IC_4" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))\n'
+            '    (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))\n'
+            '    (property "Description" "test" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))\n'
+            '    (property "ki_keywords" "ic" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))\n'
+            '    (property "ki_fp_filters" "IC*" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))\n'
+            '    (property "MPN" "TEST-IC-1" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))\n'
+            '    (symbol "TEST_IC_1_1"\n'
+            '      (pin power_in line (at 0 5.08 270) (length 2.54) (name "VCC") (number "1"))\n'
+            '      (pin power_in line (at 0 -5.08 90) (length 2.54) (name "GND") (number "2"))\n'
+            '      (pin passive line (at 0 -5.08 90) (length 2.54) (hide yes) (name "GND") (number "3"))\n'
+            '      (pin output line (at 5.08 0 180) (length 2.54) (name "OUT") (number "4") (alternate "ALT_OUT" output line))\n'
+            '    )\n'
+            '  )\n'
+            ')\n',
+            encoding="utf-8",
+        )
+        bom = tmp / "bom.csv"
+        bom.write_text("functional_block,mpn\nPower,TEST-IC-1\nTOTAL_FULL,ignored\n", encoding="utf-8")
+        lint = lint_symbol_library(str(sym_lib), pretty_dir=str(pretty), bom_csv=str(bom), kiprjmod_dir=str(tmp), check_kicad_cli=False)
+        assert lint["ok"], f"Unexpected lint errors: {lint}"
+        assert lint["ic_audit"][0]["stacks"] == ["GND(2x)"]
+        assert lint["ic_audit"][0]["pins_with_alternates"] == 1
+
+        # 3. build_3d_validation_board
+        out_pcb = tmp / "val" / "check.kicad_pcb"
+        vb = build_3d_validation_board(str(pretty), str(out_pcb), kiprjmod_dir=str(tmp))
+        assert vb["ok"] and out_pcb.is_file() and vb["footprint_count"] == 1 and not vb["unresolved_models"]
+
+        # 4. clone_kicad_stock_part (dry-run + real clone of Device:R + Resistor_SMD:R_0603_1608Metric)
+        cl = clone_kicad_stock_part(
+            str(tmp / "cloned"),
+            symbol_ref="Device:R",
+            footprint_ref="Resistor_SMD:R_0603_1608Metric",
+            new_symbol_name="R_TEST_0603",
+            sym_lib_name="testlib",
+        )
+        assert cl["ok"] and Path(cl["cloned"]["footprint"]).is_file() and Path(cl["cloned"]["sym_lib_path"]).is_file()
+        assert len(cl["cloned"]["steps"]) == 1 and Path(cl["cloned"]["steps"][0]).is_file()
+
+        # Verify stock missing STEP warning on KiCad 10 SOT-723
+        cl_723 = clone_kicad_stock_part(
+            str(tmp / "cloned"),
+            footprint_ref="Package_TO_SOT_SMD:SOT-723",
+            sym_lib_name="testlib",
+            dry_run=True,
+        )
+        assert cl_723["ok"] and any("stock_step_missing_on_disk" in w for w in cl_723["warnings"])
+
+    print("[PASS] Librarian tools (inspect_step_3d, repair_step_materials, lint_symbol_library, build_3d_validation_board, clone_kicad_stock_part)")
+
+
 def test_unit_offline() -> None:
     test_import_order_independence()
     test_synthetic_library_zip_and_cli()
+    test_librarian_tools()
     test_real_project_libraries_readonly()
 
 

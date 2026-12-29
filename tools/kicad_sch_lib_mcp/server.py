@@ -24,6 +24,13 @@ from .lib_inspect import (
     search_footprints as _search_footprints,
     search_symbols as _search_symbols,
 )
+from .librarian_tools import (
+    build_3d_validation_board as _build_3d_validation_board,
+    clone_kicad_stock_part as _clone_kicad_stock_part,
+    inspect_step_3d as _inspect_step_3d,
+    lint_symbol_library as _lint_symbol_library,
+    repair_step_materials as _repair_step_materials,
+)
 from .sch_verify import (
     audit_schematic_constraints as _audit_schematic_constraints,
     diff_netlists as _diff_netlists,
@@ -198,6 +205,103 @@ def audit_land_pattern_spec(
     return _audit_land_pattern_spec(
         kicad_mod_path=kicad_mod_path,
         expected_spec=expected_spec,
+    )
+
+
+@mcp.tool()
+def inspect_step_3d(
+    step_path: str,
+    kicad_mod_path: str | None = None,
+) -> dict[str, Any]:
+    """Inspect a STEP 3D model's millimeter bounding box, unit declaration, STYLED_ITEM/color health, and optional pad-span fit."""
+    return _inspect_step_3d(step_path=step_path, kicad_mod_path=kicad_mod_path)
+
+
+@mcp.tool()
+def repair_step_materials(
+    step_path: str,
+    out_path: str | None = None,
+    recolor_map: dict[str, list[float]] | None = None,
+    inject_ap214_rules: list[dict[str, Any]] | None = None,
+    dry_run: bool = False,
+) -> dict[str, Any]:
+    """Recolor existing COLOUR_RGB entries or inject AP214 per-face STYLED_ITEM materials into an uncolored STEP without altering geometry."""
+    return _repair_step_materials(
+        step_path=step_path,
+        out_path=out_path,
+        recolor_map=recolor_map,
+        inject_ap214_rules=inject_ap214_rules,
+        dry_run=dry_run,
+    )
+
+
+@mcp.tool()
+def lint_symbol_library(
+    sym_path: str,
+    pretty_dir: str | None = None,
+    bom_csv: str | None = None,
+    kiprjmod_dir: str | None = None,
+    allowed_extra_props: list[str] | None = None,
+    check_kicad_cli: bool = True,
+    max_path_len: int = 255,
+) -> dict[str, Any]:
+    """Lint a `.kicad_sym` library for BOM MPN coverage, strict property hygiene, IC power-pin orientation/stacking, 1-to-1 pad mapping, UTF-8 no-BOM, MAX_PATH, and native kicad-cli parsing."""
+    return _lint_symbol_library(
+        sym_path=sym_path,
+        pretty_dir=pretty_dir,
+        bom_csv=bom_csv,
+        kiprjmod_dir=kiprjmod_dir,
+        allowed_extra_props=allowed_extra_props,
+        check_kicad_cli=check_kicad_cli,
+        max_path_len=max_path_len,
+    )
+
+
+@mcp.tool()
+def build_3d_validation_board(
+    pretty_dir: str,
+    out_pcb: str,
+    kiprjmod_dir: str | None = None,
+    cols: int = 5,
+    pitch_x: float = 24.0,
+    pitch_y: float = 22.0,
+    title: str | None = None,
+) -> dict[str, Any]:
+    """Generate a labeled grid `.kicad_pcb` placing every `.kicad_mod` in `pretty_dir` with portable 3D paths ready for `kicad_pcb.render_pcb_3d`."""
+    return _build_3d_validation_board(
+        pretty_dir=pretty_dir,
+        out_pcb=out_pcb,
+        kiprjmod_dir=kiprjmod_dir,
+        cols=cols,
+        pitch_x=pitch_x,
+        pitch_y=pitch_y,
+        title=title,
+    )
+
+
+@mcp.tool()
+def clone_kicad_stock_part(
+    target_lib_dir: str,
+    symbol_ref: str | None = None,
+    footprint_ref: str | None = None,
+    new_symbol_name: str | None = None,
+    new_footprint_name: str | None = None,
+    sym_lib_name: str = "project",
+    step_subdir: str = "step",
+    model_prefix: str = "${KIPRJMOD}/../libraries/step",
+    dry_run: bool = False,
+) -> dict[str, Any]:
+    """Read-only clone of KiCad 10 stock symbol/footprint/3D STEP into a local project library, flagging missing stock STEP files."""
+    return _clone_kicad_stock_part(
+        target_lib_dir=target_lib_dir,
+        symbol_ref=symbol_ref,
+        footprint_ref=footprint_ref,
+        new_symbol_name=new_symbol_name,
+        new_footprint_name=new_footprint_name,
+        sym_lib_name=sym_lib_name,
+        step_subdir=step_subdir,
+        model_prefix=model_prefix,
+        dry_run=dry_run,
     )
 
 

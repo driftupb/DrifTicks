@@ -1,12 +1,53 @@
+# Archives & compressed bundles
 /archive/
-/hardware/DriftTicks-REV1/DrifTicks-REV1-backups
+**/archive/
 *.zip
-__pycache__/
-*.pyc
+*.7z
+*.rar
+*.tar.gz
+
+# Scratch / scrap / local agent working dirs
+/scratch/
+/scrap/
+scratch/
+scrap/
+
+# Obvious LLM / AI agent config & notes
+.claude/
+.cursor/
+.cursorrules
+.gemini/
+.antigravity/
+.windsurf/
+.copilot/
+.aider*
+CLAUDE.md
+GEMINI.md
+AGENTS.md
+COPILOT.md
+LLM_NOTES.md
+
+# KiCad backups, locks, local state & autorouter jars
+*-backups/
+/hardware/DriftTicks-REV1/DrifTicks-REV1-backups/
 ~*.lck
 *.kicad_prl
 *.bak
+fp-info-cache
+freerouting-*.jar
+*.jar
+
+# Simulation, build & Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
 *.qraw
 *.log
 *.aux
+*.tmp
 
+# OS metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,931 @@
+{
+  "kicad_mcu": {
+    "ref": "U5",
+    "value": "STM32H725ZET6",
+    "footprint": "DrifTicks:QFP50P2200X2200X160-144N"
+  },
+  "ioc2_mcu": "STM32H725ZETx",
+  "package": "LQFP144",
+  "summary": {
+    "total_pins": 144,
+    "power_or_dedicated": 45,
+    "unconnected": 63,
+    "matched": 29,
+    "unconfigured_in_ioc2": 0,
+    "mismatched_or_conflict": 7,
+    "symbol_pin_mismatch": 0
+  },
+  "issues_count": 7,
+  "issues": [
+    {
+      "severity": "error",
+      "position": "43",
+      "pin": "PA4",
+      "net": "STM32_DAC_OUT",
+      "type": "illegal_af",
+      "message": "Assigned signal(s) ['COMP_DAC11_group'] are NOT valid on PA4"
+    },
+    {
+      "severity": "error",
+      "position": "66",
+      "pin": "PB10",
+      "net": "LOCAL_1PPS_IN",
+      "type": "illegal_af",
+      "message": "Assigned signal(s) ['S_TIM2_CH3'] are NOT valid on PB10"
+    },
+    {
+      "severity": "error",
+      "position": "67",
+      "pin": "PB11",
+      "net": "GNSS_1PPS",
+      "type": "illegal_af",
+      "message": "Assigned signal(s) ['S_TIM2_CH4'] are NOT valid on PB11"
+    },
+    {
+      "severity": "error",
+      "position": "108",
+      "pin": "PA15",
+      "net": "CLK_10M_TIM2_ETR",
+      "type": "illegal_af",
+      "message": "Assigned signal(s) ['S_TIM2_CH1_ETR'] are NOT valid on PA15"
+    },
+    {
+      "severity": "error",
+      "position": "114",
+      "pin": "PD2",
+      "net": "CLK_10M_TIM3_ETR",
+      "type": "illegal_af",
+      "message": "Assigned signal(s) ['S_TIM3_ETR'] are NOT valid on PD2"
+    },
+    {
+      "severity": "error",
+      "position": "127",
+      "pin": "PG14",
+      "net": "TRIG_OUT_IN",
+      "type": "illegal_af",
+      "message": "Assigned signal(s) ['S_TIM23_CH3'] are NOT valid on PG14"
+    },
+    {
+      "severity": "error",
+      "position": "132",
+      "pin": "PB5",
+      "net": "SAMP_CLK_IN",
+      "type": "illegal_af",
+      "message": "Assigned signal(s) ['S_TIM3_CH2'] are NOT valid on PB5"
+    }
+  ],
+  "active_pins": [
+    {
+      "position": "1",
+      "pin": "PE2",
+      "die_pad": "PE2",
+      "net": "LED_4_RED",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/LED_4_RED",
+      "series_hops": [
+        {
+          "resistor": "R37",
+          "value": "1k",
+          "far_net": "Net-(D6-A)"
+        }
+      ],
+      "ioc2_signals": [
+        "GPIO"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "LED_4_RED"
+      ],
+      "suggested_signals": [
+        "GPIO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "3",
+      "pin": "PE4",
+      "die_pad": "PE4",
+      "net": "LED_3_YEL",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/LED_3_YEL",
+      "series_hops": [
+        {
+          "resistor": "R38",
+          "value": "1k",
+          "far_net": "Net-(D7-A)"
+        }
+      ],
+      "ioc2_signals": [
+        "GPIO"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "LED_3_YEL"
+      ],
+      "suggested_signals": [
+        "GPIO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "5",
+      "pin": "PE6",
+      "die_pad": "PE6",
+      "net": "LED_2_GRN",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/LED_2_GRN",
+      "series_hops": [
+        {
+          "resistor": "R39",
+          "value": "1k",
+          "far_net": "Net-(D8-A)"
+        }
+      ],
+      "ioc2_signals": [
+        "GPIO"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "LED_2_GRN"
+      ],
+      "suggested_signals": [
+        "GPIO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "9",
+      "pin": "PC13",
+      "die_pad": "PC13",
+      "net": "LED_1_RED",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/LED_1_RED",
+      "series_hops": [
+        {
+          "resistor": "R40",
+          "value": "1k",
+          "far_net": "Net-(D9-A)"
+        }
+      ],
+      "ioc2_signals": [
+        "GPIO"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "LED_1_RED"
+      ],
+      "suggested_signals": [
+        "GPIO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "25",
+      "pin": "PH0",
+      "die_pad": "PH0-OSC_IN",
+      "net": "CLK_10M_HSE",
+      "raw_net": "CLK_10M_HSE",
+      "series_hops": [
+        {
+          "resistor": "R16",
+          "value": "33R",
+          "far_net": "Net-(R16-Pad1)"
+        }
+      ],
+      "ioc2_signals": [
+        "RCC_OSC_IN"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "CLK_10M_HSE"
+      ],
+      "suggested_signals": [
+        "RCC_OSC_IN"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "29",
+      "pin": "PC1",
+      "die_pad": "PC1",
+      "net": "ETH_MDC",
+      "raw_net": "ETH_MDC",
+      "series_hops": [],
+      "ioc2_signals": [
+        "ETH_MDC"
+      ],
+      "ioc2_afs": [
+        "AF11"
+      ],
+      "ioc2_labels": [
+        "ETH_MDC"
+      ],
+      "suggested_signals": [
+        "ETH_MDC",
+        "MDIOS_MDC"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "37",
+      "pin": "PA0",
+      "die_pad": "PA0",
+      "net": "ETH_NRST",
+      "raw_net": "ETH_NRST",
+      "series_hops": [
+        {
+          "resistor": "R76",
+          "value": "0R",
+          "far_net": "Net-(U19-nRST)"
+        }
+      ],
+      "ioc2_signals": [
+        "GPIO"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "ETH_NRST"
+      ],
+      "suggested_signals": [
+        "GPIO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "38",
+      "pin": "PA1",
+      "die_pad": "PA1",
+      "net": "CLK_50M_MAC",
+      "raw_net": "CLK_50M_MAC",
+      "series_hops": [
+        {
+          "resistor": "R15",
+          "value": "33R",
+          "far_net": "Net-(R15-Pad1)"
+        }
+      ],
+      "ioc2_signals": [
+        "ETH_REF_CLK"
+      ],
+      "ioc2_afs": [
+        "AF11"
+      ],
+      "ioc2_labels": [
+        "CLK_50M_MAC"
+      ],
+      "suggested_signals": [],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "39",
+      "pin": "PA2",
+      "die_pad": "PA2",
+      "net": "ETH_MDIO",
+      "raw_net": "ETH_MDIO",
+      "series_hops": [],
+      "ioc2_signals": [
+        "ETH_MDIO"
+      ],
+      "ioc2_afs": [
+        "AF11"
+      ],
+      "ioc2_labels": [
+        "ETH_MDIO"
+      ],
+      "suggested_signals": [
+        "ETH_MDIO",
+        "MDIOS_MDIO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "43",
+      "pin": "PA4",
+      "die_pad": "PA4",
+      "net": "STM32_DAC_OUT",
+      "raw_net": "STM32_DAC_OUT",
+      "series_hops": [
+        {
+          "resistor": "R56",
+          "value": "0R (DNP)",
+          "far_net": "/[3] Project Architecture/Clock Tree - DAC, VCXO & 50MHz XO/DAC_VOUT"
+        }
+      ],
+      "ioc2_signals": [
+        "COMP_DAC11_group"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "STM32_DAC_OUT"
+      ],
+      "suggested_signals": [
+        "DAC1_OUT1"
+      ],
+      "status": "illegal_af",
+      "note": "Assigned signal(s) ['COMP_DAC11_group'] are NOT valid on PA4"
+    },
+    {
+      "position": "46",
+      "pin": "PA7",
+      "die_pad": "PA7",
+      "net": "ETH_CRS_DV",
+      "raw_net": "ETH_CRS_DV",
+      "series_hops": [],
+      "ioc2_signals": [
+        "ETH_CRS_DV"
+      ],
+      "ioc2_afs": [
+        "AF11"
+      ],
+      "ioc2_labels": [
+        "ETH_CRS_DV"
+      ],
+      "suggested_signals": [],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "47",
+      "pin": "PC4",
+      "die_pad": "PC4",
+      "net": "ETH_RXD0",
+      "raw_net": "ETH_RXD0",
+      "series_hops": [],
+      "ioc2_signals": [
+        "ETH_RXD0"
+      ],
+      "ioc2_afs": [
+        "AF11"
+      ],
+      "ioc2_labels": [
+        "ETH_RXD0"
+      ],
+      "suggested_signals": [],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "48",
+      "pin": "PC5",
+      "die_pad": "PC5",
+      "net": "ETH_RXD1",
+      "raw_net": "ETH_RXD1",
+      "series_hops": [],
+      "ioc2_signals": [
+        "ETH_RXD1"
+      ],
+      "ioc2_afs": [
+        "AF11"
+      ],
+      "ioc2_labels": [
+        "ETH_RXD1"
+      ],
+      "suggested_signals": [],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "57",
+      "pin": "PE7",
+      "die_pad": "PE7",
+      "net": "GNSS_TXD",
+      "raw_net": "GNSS_TXD",
+      "series_hops": [],
+      "ioc2_signals": [
+        "UART7_RX"
+      ],
+      "ioc2_afs": [
+        "AF7"
+      ],
+      "ioc2_labels": [
+        "GNSS_TXD"
+      ],
+      "suggested_signals": [
+        "UART7_RX"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "58",
+      "pin": "PE8",
+      "die_pad": "PE8",
+      "net": "GNSS_RXD",
+      "raw_net": "GNSS_RXD",
+      "series_hops": [],
+      "ioc2_signals": [
+        "UART7_TX"
+      ],
+      "ioc2_afs": [
+        "AF7"
+      ],
+      "ioc2_labels": [
+        "GNSS_RXD"
+      ],
+      "suggested_signals": [
+        "UART7_TX"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "66",
+      "pin": "PB10",
+      "die_pad": "PB10",
+      "net": "LOCAL_1PPS_IN",
+      "raw_net": "LOCAL_1PPS_IN",
+      "series_hops": [],
+      "ioc2_signals": [
+        "S_TIM2_CH3"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "LOCAL_1PPS_IN"
+      ],
+      "suggested_signals": [
+        "TIM2_CH3"
+      ],
+      "status": "illegal_af",
+      "note": "Assigned signal(s) ['S_TIM2_CH3'] are NOT valid on PB10"
+    },
+    {
+      "position": "67",
+      "pin": "PB11",
+      "die_pad": "PB11",
+      "net": "GNSS_1PPS",
+      "raw_net": "GNSS_1PPS",
+      "series_hops": [
+        {
+          "resistor": "R57",
+          "value": "0R",
+          "far_net": "Net-(U1-TIMEPULSE)"
+        }
+      ],
+      "ioc2_signals": [
+        "S_TIM2_CH4"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "GNSS_1PPS"
+      ],
+      "suggested_signals": [
+        "TIM2_CH4"
+      ],
+      "status": "illegal_af",
+      "note": "Assigned signal(s) ['S_TIM2_CH4'] are NOT valid on PB11"
+    },
+    {
+      "position": "72",
+      "pin": "PB12",
+      "die_pad": "PB12",
+      "net": "GNSS_EXTINT",
+      "raw_net": "GNSS_EXTINT",
+      "series_hops": [],
+      "ioc2_signals": [
+        "GPIO"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "GNSS_EXTINT"
+      ],
+      "suggested_signals": [
+        "GPIO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "73",
+      "pin": "PB13",
+      "die_pad": "PB13",
+      "net": "GNSS_RESET_N",
+      "raw_net": "GNSS_RESET_N",
+      "series_hops": [
+        {
+          "resistor": "R79",
+          "value": "0R",
+          "far_net": "Net-(U1-~{RESET})"
+        }
+      ],
+      "ioc2_signals": [
+        "GPIO"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "GNSS_RESET_N"
+      ],
+      "suggested_signals": [
+        "GPIO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "82",
+      "pin": "PD12",
+      "die_pad": "PD12",
+      "net": "CAN_RX",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/CAN_RX",
+      "series_hops": [],
+      "ioc2_signals": [
+        "FDCAN3_RX"
+      ],
+      "ioc2_afs": [
+        "AF5"
+      ],
+      "ioc2_labels": [
+        "CAN_RX"
+      ],
+      "suggested_signals": [
+        "FDCAN3_RX"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "83",
+      "pin": "PD13",
+      "die_pad": "PD13",
+      "net": "CAN_TX",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/CAN_TX",
+      "series_hops": [],
+      "ioc2_signals": [
+        "FDCAN3_TX"
+      ],
+      "ioc2_afs": [
+        "AF5"
+      ],
+      "ioc2_labels": [
+        "CAN_TX"
+      ],
+      "suggested_signals": [
+        "FDCAN3_TX"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "85",
+      "pin": "PD15",
+      "die_pad": "PD15",
+      "net": "CAN_STB",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/CAN_STB",
+      "series_hops": [],
+      "ioc2_signals": [
+        "GPIO"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "CAN_STB"
+      ],
+      "suggested_signals": [
+        "GPIO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "100",
+      "pin": "PA11",
+      "die_pad": "PA11",
+      "net": "USB_DN",
+      "raw_net": "Net-(U5A-PA11)",
+      "series_hops": [
+        {
+          "resistor": "R74",
+          "value": "22R",
+          "far_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/USB_DN"
+        }
+      ],
+      "ioc2_signals": [
+        "USB_OTG_HS_DM"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "USB_DM"
+      ],
+      "suggested_signals": [],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "101",
+      "pin": "PA12",
+      "die_pad": "PA12",
+      "net": "USB_DP",
+      "raw_net": "Net-(U5A-PA12)",
+      "series_hops": [
+        {
+          "resistor": "R75",
+          "value": "22R",
+          "far_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/USB_DP"
+        }
+      ],
+      "ioc2_signals": [
+        "USB_OTG_HS_DP"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "USB_DP"
+      ],
+      "suggested_signals": [],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "102",
+      "pin": "PA13",
+      "die_pad": "PA13(JTMS/SWDIO)",
+      "net": "SWDIO",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/SWDIO",
+      "series_hops": [],
+      "ioc2_signals": [
+        "DEBUG_JTMS-SWDIO"
+      ],
+      "ioc2_afs": [
+        "AF0"
+      ],
+      "ioc2_labels": [
+        "SWDIO"
+      ],
+      "suggested_signals": [
+        "DEBUG_JTMS-SWDIO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "107",
+      "pin": "PA14",
+      "die_pad": "PA14(JTCK/SWCLK)",
+      "net": "SWCLK",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/SWCLK",
+      "series_hops": [],
+      "ioc2_signals": [
+        "DEBUG_JTCK-SWCLK"
+      ],
+      "ioc2_afs": [
+        "AF0"
+      ],
+      "ioc2_labels": [
+        "SWCLK"
+      ],
+      "suggested_signals": [
+        "DEBUG_JTCK-SWCLK"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "108",
+      "pin": "PA15",
+      "die_pad": "PA15(JTDI)",
+      "net": "CLK_10M_TIM2_ETR",
+      "raw_net": "CLK_10M_TIM2_ETR",
+      "series_hops": [
+        {
+          "resistor": "R54",
+          "value": "0R (DNP)",
+          "far_net": "CLK_10M_VCXO"
+        }
+      ],
+      "ioc2_signals": [
+        "S_TIM2_CH1_ETR"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "CLK_10M_TIM2_ETR"
+      ],
+      "suggested_signals": [
+        "TIM2_ETR"
+      ],
+      "status": "illegal_af",
+      "note": "Assigned signal(s) ['S_TIM2_CH1_ETR'] are NOT valid on PA15"
+    },
+    {
+      "position": "114",
+      "pin": "PD2",
+      "die_pad": "PD2",
+      "net": "CLK_10M_TIM3_ETR",
+      "raw_net": "CLK_10M_TIM3_ETR",
+      "series_hops": [
+        {
+          "resistor": "R55",
+          "value": "0R (DNP)",
+          "far_net": "CLK_10M_VCXO"
+        }
+      ],
+      "ioc2_signals": [
+        "S_TIM3_ETR"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "CLK_10M_TIM5_ETR"
+      ],
+      "suggested_signals": [
+        "TIM3_ETR"
+      ],
+      "status": "illegal_af",
+      "note": "Assigned signal(s) ['S_TIM3_ETR'] are NOT valid on PD2"
+    },
+    {
+      "position": "124",
+      "pin": "PG11",
+      "die_pad": "PG11",
+      "net": "ETH_TXEN",
+      "raw_net": "ETH_TXEN",
+      "series_hops": [],
+      "ioc2_signals": [
+        "ETH_TX_EN"
+      ],
+      "ioc2_afs": [
+        "AF11"
+      ],
+      "ioc2_labels": [
+        "ETH_TXEN"
+      ],
+      "suggested_signals": [],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "125",
+      "pin": "PG12",
+      "die_pad": "PG12",
+      "net": "ETH_TXD1",
+      "raw_net": "ETH_TXD1",
+      "series_hops": [],
+      "ioc2_signals": [
+        "ETH_TXD1"
+      ],
+      "ioc2_afs": [
+        "AF11"
+      ],
+      "ioc2_labels": [
+        "ETH_TXD1"
+      ],
+      "suggested_signals": [],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "126",
+      "pin": "PG13",
+      "die_pad": "PG13",
+      "net": "ETH_TXD0",
+      "raw_net": "ETH_TXD0",
+      "series_hops": [],
+      "ioc2_signals": [
+        "ETH_TXD0"
+      ],
+      "ioc2_afs": [
+        "AF11"
+      ],
+      "ioc2_labels": [
+        "ETH_TXD0"
+      ],
+      "suggested_signals": [],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "127",
+      "pin": "PG14",
+      "die_pad": "PG14",
+      "net": "TRIG_OUT_IN",
+      "raw_net": "TRIG_OUT_IN",
+      "series_hops": [],
+      "ioc2_signals": [
+        "S_TIM23_CH3"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "TRIG_OUT_IN"
+      ],
+      "suggested_signals": [
+        "TIM23_CH3"
+      ],
+      "status": "illegal_af",
+      "note": "Assigned signal(s) ['S_TIM23_CH3'] are NOT valid on PG14"
+    },
+    {
+      "position": "130",
+      "pin": "PB3",
+      "die_pad": "PB3(JTDO/TRACESWO)",
+      "net": "SWO",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/SWO",
+      "series_hops": [],
+      "ioc2_signals": [
+        "DEBUG_JTDO-SWO"
+      ],
+      "ioc2_afs": [
+        "AF0"
+      ],
+      "ioc2_labels": [
+        "SWO"
+      ],
+      "suggested_signals": [
+        "DEBUG_JTDO-SWO"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "132",
+      "pin": "PB5",
+      "die_pad": "PB5",
+      "net": "SAMP_CLK_IN",
+      "raw_net": "SAMP_CLK_IN",
+      "series_hops": [],
+      "ioc2_signals": [
+        "S_TIM3_CH2"
+      ],
+      "ioc2_afs": [],
+      "ioc2_labels": [
+        "SAMP_CLK_IN"
+      ],
+      "suggested_signals": [
+        "TIM3_CH2"
+      ],
+      "status": "illegal_af",
+      "note": "Assigned signal(s) ['S_TIM3_CH2'] are NOT valid on PB5"
+    },
+    {
+      "position": "135",
+      "pin": "BOOT0",
+      "die_pad": "BOOT0",
+      "net": "BOOT0",
+      "raw_net": "/[3] Project Architecture/MCU - STM32H725, USB-C & STDC14/BOOT0",
+      "series_hops": [],
+      "ioc2_signals": [],
+      "ioc2_afs": [],
+      "ioc2_labels": [],
+      "suggested_signals": [],
+      "status": "boot_pin",
+      "note": "Dedicated BOOT0 pin (external pulldown/boot strap)"
+    },
+    {
+      "position": "136",
+      "pin": "PB8",
+      "die_pad": "PB8",
+      "net": "I2C_3V3_SCL",
+      "raw_net": "Net-(U5A-PB8)",
+      "series_hops": [
+        {
+          "resistor": "R77",
+          "value": "0R",
+          "far_net": "I2C_3V3_SCL"
+        }
+      ],
+      "ioc2_signals": [
+        "I2C1_SCL"
+      ],
+      "ioc2_afs": [
+        "AF4"
+      ],
+      "ioc2_labels": [
+        "I2C_3V3_SCL"
+      ],
+      "suggested_signals": [
+        "I2C1_SCL",
+        "I2C4_SCL"
+      ],
+      "status": "matched",
+      "note": ""
+    },
+    {
+      "position": "137",
+      "pin": "PB9",
+      "die_pad": "PB9",
+      "net": "I2C_3V3_SDA",
+      "raw_net": "Net-(U5A-PB9)",
+      "series_hops": [
+        {
+          "resistor": "R78",
+          "value": "0R",
+          "far_net": "I2C_3V3_SDA"
+        }
+      ],
+      "ioc2_signals": [
+        "I2C1_SDA"
+      ],
+      "ioc2_afs": [
+        "AF4"
+      ],
+      "ioc2_labels": [
+        "I2C_3V3_SDA"
+      ],
+      "suggested_signals": [
+        "I2C1_SDA",
+        "I2C4_SDA"
+      ],
+      "status": "matched",
+      "note": ""
+    }
+  ]
+}
