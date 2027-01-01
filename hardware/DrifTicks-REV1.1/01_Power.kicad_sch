@@ -2640,7 +2640,7 @@
 		(uuid "1c913f7e-c393-4ac2-8dcb-fb45ccef39c2")
 	)
 	(junction
-		(at 295.91 71.12)
+		(at 289.56 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1dfeafa7-bbbf-4e4b-92d1-36c229731a92")
@@ -2742,6 +2742,12 @@
 		(uuid "c0919db5-e3f2-484b-ad2f-8a2c61067649")
 	)
 	(junction
+		(at 297.18 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c11200db-2d10-4024-85e6-4bd7c91fa54c")
+	)
+	(junction
 		(at 276.86 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2764,6 +2770,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cdd3f344-c2c4-446e-a437-639b4354d959")
+	)
+	(junction
+		(at 332.74 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf9894d8-938c-4917-82a3-e82821d6484e")
 	)
 	(junction
 		(at 226.06 91.44)
@@ -2899,6 +2911,16 @@
 		)
 		(uuid "1b740f42-fa73-4d2a-b4ba-d6cb5e9b5510")
 	)
+	(wire
+		(pts
+			(xy 332.74 50.8) (xy 332.74 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2aba3957-23f2-4066-a6ab-2696cc48f705")
+	)
 	(polyline
 		(pts
 			(xy 144.78 30.48) (xy 144.78 69.12)
@@ -2909,16 +2931,6 @@
 			(color 122 134 146 1)
 		)
 		(uuid "2fb9d880-d9bc-42c2-9a13-7f06cf4dcc87")
-	)
-	(wire
-		(pts
-			(xy 292.1 71.12) (xy 295.91 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38e23709-25ef-47dc-9939-da026ccd63e4")
 	)
 	(wire
 		(pts
@@ -3096,6 +3108,16 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 50.8) (xy 332.74 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6394b47f-26c0-4469-9241-f9283cc0cc54")
+	)
+	(wire
+		(pts
 			(xy 292.1 81.28) (xy 295.91 81.28)
 		)
 		(stroke
@@ -3146,16 +3168,6 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 71.12) (xy 299.72 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f606a40-8d6c-4638-902f-fb2dba47abdf")
-	)
-	(wire
-		(pts
 			(xy 276.86 66.04) (xy 276.86 71.12)
 		)
 		(stroke
@@ -3186,7 +3198,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 71.12) (xy 292.1 71.12)
+			(xy 276.86 71.12) (xy 299.72 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3337,16 +3349,6 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 71.12) (xy 345.44 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95cedb7a-30c6-4bd0-b176-368967d741e9")
-	)
-	(wire
-		(pts
 			(xy 256.54 71.12) (xy 266.7 71.12)
 		)
 		(stroke
@@ -3490,6 +3492,16 @@
 	)
 	(wire
 		(pts
+			(xy 297.18 71.12) (xy 297.18 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdda52b7-2480-4987-b199-e177601b4d08")
+	)
+	(wire
+		(pts
 			(xy 127 111.76) (xy 134.62 111.76)
 		)
 		(stroke
@@ -3527,6 +3539,16 @@
 			(type default)
 		)
 		(uuid "bfdc3b41-c559-4a2d-b68f-36a824fb93c1")
+	)
+	(wire
+		(pts
+			(xy 297.18 50.8) (xy 311.15 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c83e63ad-8c8e-4adb-bfa4-783dfd6940e1")
 	)
 	(wire
 		(pts
@@ -3733,13 +3755,23 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 66.04) (xy 295.91 71.12)
+			(xy 289.56 66.04) (xy 289.56 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ef030a40-1421-4966-af76-c83ade6a3288")
+	)
+	(wire
+		(pts
+			(xy 330.2 71.12) (xy 345.44 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef1df132-7faa-4ac5-baa2-286a4f8dd919")
 	)
 	(wire
 		(pts
@@ -29693,7 +29725,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 295.91 66.04 0)
+		(at 289.56 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29703,7 +29735,7 @@
 		(dnp no)
 		(uuid "91ea743d-f6e8-4491-99f8-e62515452a34")
 		(property "Reference" "#PWR420"
-			(at 295.91 66.04 0)
+			(at 289.56 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29715,7 +29747,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 295.91 62.738 0)
+			(at 289.56 62.738 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29725,7 +29757,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 295.91 66.04 0)
+			(at 289.56 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29737,7 +29769,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 295.91 66.04 0)
+			(at 289.56 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29749,7 +29781,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 295.91 66.04 0)
+			(at 289.56 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30539,6 +30571,106 @@
 			(project "DrifTicks-REV1.1"
 				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01/a1000004-552c-44f7-9135-6f0d8e8e0f01"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 314.96 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc1e7dd0-ab49-45ef-a38d-3f44a9693485")
+		(property "Reference" "D19"
+			(at 314.96 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PMEG3050EP"
+			(at 314.96 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-128"
+			(at 314.96 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG3050EP.pdf"
+			(at 314.96 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PMEG3050EP,115"
+			(at 314.96 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 314.96 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "672d85b5-7164-4cdc-bc88-5a019ffe4555")
+		)
+		(pin "2"
+			(uuid "14fbf0f0-eaf4-4a0d-8f35-62df590cb3b2")
+		)
+		(instances
+			(project "DrifTicks-REV1.1"
+				(path "/246c5cb8-552c-44f7-9135-6f0d8e8e0f01/a1000003-552c-44f7-9135-6f0d8e8e0f01/a1000004-552c-44f7-9135-6f0d8e8e0f01"
+					(reference "D19")
 					(unit 1)
 				)
 			)

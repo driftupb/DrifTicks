@@ -1,0 +1,341 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{amssymb}
+
+% Checkbox style
+\newcommand{\checkbox}{\makebox[0pt][l]{$\square$}\raisebox{.15ex}{\hspace{0.1em}$\square$}}
+
+% Section formatting
+\titleformat{\section}
+  {\normalfont\Large\bfseries}{\thesection}{1em}{}[\titlerule]
+\titleformat{\subsection}
+  {\normalfont\large\bfseries}{\thesubsection}{1em}{}
+
+% Reduce spacing
+\titlespacing*{\section}{0pt}{1.5ex plus 1ex minus .2ex}{0.8ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.2ex plus 1ex minus .2ex}{0.5ex plus .2ex}
+
+% Custom list spacing
+\setlist[itemize]{leftmargin=*, topsep=2pt, itemsep=1pt, parsep=0pt}
+\setlist[enumerate]{leftmargin=*, topsep=2pt, itemsep=1pt, parsep=0pt}
+
+\begin{document}
+
+\begin{center}
+\LARGE\textbf{PCB Layout Checklist}\\[0.3cm]
+\normalsize Project: \underline{\hspace{6cm}} Rev: \underline{\hspace{2cm}} Date: \underline{\hspace{3cm}}
+\end{center}
+
+\section*{Pre-Layout Phase}
+\begin{itemize}
+    \item[\checkbox] \textbf{Schematic Finalized}: No changes allowed after layout starts (freeze schematic)
+    \item[\checkbox] \textbf{Component Footprints Verified}: Every component's footprint matches physical part
+    \begin{itemize}
+        \item Measure with calipers if uncertain
+        \item Check manufacturer drawings (not just distributor listings)
+    \end{itemize}
+    \item[\checkbox] \textbf{Mounting Holes Planned}: Know mounting points before starting layout
+    \item[\checkbox] \textbf{Enclosure Constraints}: Board dimensions, height restrictions, connector locations
+    \item[\checkbox] \textbf{Thermal Analysis}: Identify high-power components needing thermal management
+\end{itemize}
+
+\section*{Board Specifications}
+
+\subsection*{Layer Count}
+\begin{itemize}
+    \item[\checkbox] \textbf{Minimum 4 Layers}: Use 4-layer for ALL boards except trivial breakouts
+    \begin{itemize}
+        \item Stack-up: Signal / GND / PWR / Signal
+        \item Same cost as 2-layer on JLCPCB/PCBWay for $<$100×100mm
+    \end{itemize}
+    \item[\checkbox] \textbf{Copper Weight}: 1oz standard, 2oz for power boards ($>$5A traces)
+\end{itemize}
+
+\subsection*{Design Rules (Set Before Layout)}
+\begin{itemize}
+    \item[\checkbox] \textbf{Trace Width Minimum}: 0.15mm (6 mil) or larger
+    \item[\checkbox] \textbf{Trace Spacing Minimum}: 0.15mm (6 mil) clearance
+    \item[\checkbox] \textbf{Via Size}: 0.3mm drill, 0.6mm pad (typical)
+    \item[\checkbox] \textbf{Power Trace Width}: Calculate per current (see trace width calculator)
+    \begin{itemize}
+        \item 5A continuous: $\sim$2mm trace (1oz copper, 10°C rise) → use 4mm for safety factor
+    \end{itemize}
+\end{itemize}
+
+\section*{Component Placement}
+
+\subsection*{General Rules}
+\begin{itemize}
+    \item[\checkbox] \textbf{Logical Grouping}: Place related components together (MCU + decoupling + crystal)
+    \item[\checkbox] \textbf{Signal Flow}: Place components in signal flow order (input → process → output)
+    \item[\checkbox] \textbf{No Components Under Components}: Avoid placing parts on opposite sides directly facing each other
+    \item[\checkbox] \textbf{Adequate Spacing}: Leave room for soldering iron access (0603 is minimum size)
+    \item[\checkbox] \textbf{Orientation Consistency}: ICs face same direction when possible (easier to inspect)
+\end{itemize}
+
+\subsection*{Critical Components}
+\begin{itemize}
+    \item[\checkbox] \textbf{Bypass Caps Next to IC}: 0.1$\mu$F cap within 5mm of EACH power pin
+    \begin{itemize}
+        \item Cap's power pin side closest to IC power pin (minimize loop area)
+    \end{itemize}
+    \item[\checkbox] \textbf{Crystal/Oscillator Near MCU}: Keep traces short, same layer (no vias in crystal circuit)
+    \item[\checkbox] \textbf{IMU Vibration Isolation}: Mount sensor board on rubber grommets (mark on layout)
+    \item[\checkbox] \textbf{TVS Diodes at Connectors}: Place before any other circuitry (first line of defense)
+    \item[\checkbox] \textbf{Power Converters Separated}: Keep switching regulators away from sensitive analog circuits
+\end{itemize}
+\newpage
+\section*{Silkscreen \& Labeling}
+
+\subsection*{Component Identification}
+\begin{itemize}
+    \item[\checkbox] \textbf{Pin 1 Indicators}: Dot, triangle, or arrow at pin 1 of every IC, connector
+    \begin{itemize}
+        \item On BOTH sides of board for through-hole parts
+    \end{itemize}
+    \item[\checkbox] \textbf{Polarity Markings}: ``+'' next to positive pin of polarized capacitors
+    \item[\checkbox] \textbf{Diode/LED Polarity}: Line on cathode side OR ``A''/``K'' labels
+    \item[\checkbox] \textbf{Transistor Pin Labels}: ``G''/``D''/``S'' or ``B''/``C''/``E'' for large packages (TO-220, etc.)
+    \item[\checkbox] \textbf{Voltage Regulator Pins}: ``I''/``G''/``O'' labels (input/ground/output)
+\end{itemize}
+
+\subsection*{Board Information}
+\begin{itemize}
+    \item[\checkbox] \textbf{Board Name}: Clear, readable board identifier
+    \item[\checkbox] \textbf{Version Number}: Revision letter or number (v1.0, Rev A, etc.)
+    \item[\checkbox] \textbf{Date}: Design date
+    \item[\checkbox] \textbf{Test Points Labeled}: TP\_5V, TP\_GND, TP\_CAN\_H, etc.
+    \item[\checkbox] \textbf{Connector Pinouts}: Label each pin on connector (especially power: mark +/-)
+    \item[\checkbox] \textbf{Team Logo}: Optional but nice (small, unobtrusive)
+\end{itemize}
+
+\subsection*{Functional Labels}
+\begin{itemize}
+    \item[\checkbox] \textbf{LEDs Labeled}: ``PWR'', ``STATUS'', ``ERROR'', etc.
+    \item[\checkbox] \textbf{Buttons Labeled}: ``RESET'', ``BOOT'', etc.
+    \item[\checkbox] \textbf{Jumpers Labeled}: Function and position settings (e.g., ``CAN TERM: 1-2=ON, OPEN=OFF'')
+\end{itemize}
+
+\subsection*{Cleanup}
+\begin{itemize}
+    \item[\checkbox] \textbf{No Silkscreen Over Pads}: Move text away from pads (manufacturer will cut it anyway)
+    \item[\checkbox] \textbf{No Silkscreen Over Vias}: Avoid if possible
+    \item[\checkbox] \textbf{Readable Text Size}: Minimum 1mm height (0.8mm line width)
+\end{itemize}
+
+\section*{Mounting \& Mechanical}
+
+\subsection*{Mounting Holes}
+\begin{itemize}
+    \item[\checkbox] \textbf{Hole Diameter Correct}: Verify with calipers on actual hardware
+    \begin{itemize}
+        \item M3: 3.2mm hole (clearance fit)
+        \item M2.5: 2.75mm hole
+    \end{itemize}
+    \item[\checkbox] \textbf{Keepout Around Holes}: No components within screw head/nut diameter + margin
+    \begin{itemize}
+        \item M3: $\sim$7.5mm diameter keepout (top and bottom)
+    \end{itemize}
+    \item[\checkbox] \textbf{Hole Plating}: Specify plated vs. non-plated (usually non-plated for mounting)
+    \item[\checkbox] \textbf{Grounding}: If using metal standoffs, connect to ground plane (or isolate if needed)
+\end{itemize}
+
+\subsection*{Board Outline}
+\begin{itemize}
+    \item[\checkbox] \textbf{Dimensions Verified}: Matches mechanical requirements (measure twice, cut once)
+    \item[\checkbox] \textbf{Rounded Corners}: 2-3mm radius (prevents sharp corners from causing damage)
+    \item[\checkbox] \textbf{Cutouts/Slots}: All marked in Edge.Cuts layer
+    \item[\checkbox] \textbf{Connector Overhang}: Connectors at edge align with external case cutouts
+\end{itemize}
+\newpage
+\section*{Routing}
+
+\subsection*{Power Traces}
+\begin{itemize}
+    \item[\checkbox] \textbf{Wide Power Traces}: Calculate width for current + safety factor
+    \begin{itemize}
+        \item Use trace width calculator (Saturn PCB Toolkit or similar)
+    \end{itemize}
+    \item[\checkbox] \textbf{Star Ground}: Single-point connection for analog/digital ground (if mixed-signal design)
+    \item[\checkbox] \textbf{Ground Plane}: Solid, unbroken ground pour on all layers (except intentional splits)
+    \item[\checkbox] \textbf{Power Plane}: Use copper pour for power distribution (not just traces)
+    \item[\checkbox] \textbf{Via Stitching}: Ground vias every 5-10mm in high-speed areas (connects planes)
+\end{itemize}
+
+\subsection*{Signal Traces}
+\begin{itemize}
+    \item[\checkbox] \textbf{Short Traces}: Minimize length, especially for high-speed signals
+    \item[\checkbox] \textbf{Avoid Right Angles}: Use 45° bends (reduces reflections, looks cleaner)
+    \item[\checkbox] \textbf{No Acute Angles}: Avoid sharp corners ($<$90°)
+    \item[\checkbox] \textbf{Return Path}: High-speed signals need adjacent ground plane (same layer or next layer)
+\end{itemize}
+
+\subsection*{Differential Pairs (USB3, MIPI CSI, Ethernet)}
+\begin{itemize}
+    \item[\checkbox] \textbf{Length Matched}: Traces within pair matched to $<$1mm (tighter for USB3: $<$0.5mm)
+    \item[\checkbox] \textbf{Coupled Routing}: Keep traces parallel and close together
+    \item[\checkbox] \textbf{Impedance Controlled}: Specify stack-up for 90$\Omega$ (USB3) or 100$\Omega$ (MIPI) differential
+    \begin{itemize}
+        \item Use impedance calculator or manufacturer's tool
+    \end{itemize}
+    \item[\checkbox] \textbf{No Vias If Possible}: Route on single layer (vias change impedance)
+\end{itemize}
+
+\subsection*{CAN Bus}
+\begin{itemize}
+    \item[\checkbox] \textbf{Twisted Pair}: CAN\_H and CAN\_L routed together on PCB (coupled routing)
+    \item[\checkbox] \textbf{Termination Resistors}: 120$\Omega$ at both ends (selectable via jumper or permanent)
+    \item[\checkbox] \textbf{Short Stubs}: Keep node connection stubs 0.3m (on cable, not critical on PCB)
+\end{itemize}
+
+\subsection*{SPI/I2C}
+\begin{itemize}
+    \item[\checkbox] \textbf{Ground Return}: Place ground trace or pour adjacent to signal traces
+    \item[\checkbox] \textbf{Trace Length}: Keep $<$10cm for SPI (especially SCLK), $<$30cm for I2C
+    \item[\checkbox] \textbf{Pull-Ups Close to Bus}: I2C pull-up resistors near master or distributed
+\end{itemize}
+
+\section*{Thermal Management}
+\begin{itemize}
+    \item[\checkbox] \textbf{Thermal Vias Under Power ICs}: Array of vias connects thermal pad to ground plane
+    \begin{itemize}
+        \item 0.3mm drill, 0.6mm pad, 0.6-1.0mm pitch spacing
+        \item 10-20 vias per thermal pad
+    \end{itemize}
+    \item[\checkbox] \textbf{Thermal Relief on Ground Plane}: For hand-soldering pads (2-4 spokes, not full connection)
+    \begin{itemize}
+        \item NOT for thermal pads (use full connection for heat spreading)
+    \end{itemize}
+    \item[\checkbox] \textbf{Heat Sink Mounting}: If heatsink required, provide mounting holes or clips
+    \item[\checkbox] \textbf{Copper Pour for Heat Spreading}: Large copper areas under hot components
+    \item[\checkbox] \textbf{Component Placement}: Hot components away from temperature-sensitive parts (IMU, etc.)
+    \item[\checkbox] \textbf{Airflow Path}: Orient components for cooling fan airflow (if used)
+\end{itemize}
+
+\section*{High-Current Design (Power Distribution Board)}
+\begin{itemize}
+    \item[\checkbox] \textbf{Thick Copper}: Specify 2oz or 3oz copper in order
+    \item[\checkbox] \textbf{Multiple Layers for Current}: Use both top and bottom (or inner layers) in parallel
+    \item[\checkbox] \textbf{Fusing/Protection}: Fuse or circuit breaker per branch (mark rating on silkscreen)
+    \item[\checkbox] \textbf{Voltage Drop Calculation}: $<$1\% drop on power rails (e.g., $<$0.24V on 24V bus)
+    \item[\checkbox] \textbf{Connector Current Rating}: Verify connectors rated for actual current (with derating)
+\end{itemize}
+
+\section*{Grounding \& EMI}
+\begin{itemize}
+    \item[\checkbox] \textbf{Solid Ground Plane}: No breaks except intentional splits (analog/digital isolation)
+    \item[\checkbox] \textbf{Ground Vias}: Liberally place vias connecting ground layers (reduce impedance)
+    \item[\checkbox] \textbf{Shield Ground Connection}: RF shields/cans connected to ground plane at multiple points
+    \item[\checkbox] \textbf{Ferrite Bead Placement}: If using for power filtering, place close to noisy source
+    \item[\checkbox] \textbf{Decoupling Strategy}: Multiple capacitor values (0.1$\mu$F + 1$\mu$F + 10$\mu$F) for broadband filtering
+\end{itemize}
+
+\section*{Design Rule Check (DRC)}
+\begin{itemize}
+    \item[\checkbox] \textbf{Run DRC Before Order}: Zero errors required (warnings OK if understood)
+    \item[\checkbox] \textbf{Clearance Violations}: No traces too close to board edge, other traces, or pads
+    \item[\checkbox] \textbf{Unrouted Nets}: All signals routed (no ``ratsnest'' lines remaining)
+    \item[\checkbox] \textbf{Isolated Copper}: No floating copper islands (unless intentional shielding)
+    \item[\checkbox] \textbf{Footprint Mismatches}: Schematic symbols match PCB footprints (pin numbers correct)
+\end{itemize}
+
+\section*{Pre-Manufacturing Checks}
+\begin{itemize}
+    \item[\checkbox] \textbf{Footprint Verification}: Compare footprints to physical parts or datasheets
+    \begin{itemize}
+        \item Measure critical dimensions with calipers
+    \end{itemize}
+    \item[\checkbox] \textbf{Pin Number Verification}: For every IC, verify schematic pin numbers match PCB footprint
+    \begin{itemize}
+        \item This is where silent mistakes happen (E-C-B vs. E-B-C transistors, etc.)
+    \end{itemize}
+    \item[\checkbox] \textbf{Polarity Check}: All polarized components (caps, diodes, connectors) oriented correctly
+    \item[\checkbox] \textbf{Power Net Names}: Verify all power nets named correctly (no GND shorted to VCC)
+    \item[\checkbox] \textbf{Test Point Access}: All critical signals have accessible test points
+    \item[\checkbox] \textbf{Programming Header}: SWD/JTAG header accessible, correctly pinned
+\end{itemize}
+
+\section*{Export for Review}
+
+\subsection*{2D Views (REQUIRED)}
+\begin{itemize}
+    \item[\checkbox] \textbf{PNG Format}: Lossless PNG (never JPG)
+    \item[\checkbox] \textbf{White Background}: Disable dark mode, use light background
+    \item[\checkbox] \textbf{No Grid}: Disable grid before exporting
+    \item[\checkbox] \textbf{One Layer Per Image}: Separate files for top copper, bottom copper, top+bottom combined
+    \item[\checkbox] \textbf{Layers Shown}: Copper + silkscreen + board outline + drill holes
+    \item[\checkbox] \textbf{Layers Hidden}: Courtyard, documentation, pin numbers, net names
+\end{itemize}
+
+\subsection*{3D View (OPTIONAL but helpful)}
+\begin{itemize}
+    \item[\checkbox] \textbf{Same Orientation as 2D}: Top view, matching 2D layer orientation
+    \item[\checkbox] \textbf{Straight Down View}: Not tilted (so small parts not hidden behind tall parts)
+    \item[\checkbox] \textbf{Components Visible}: At least major components have 3D models
+\end{itemize}
+\newpage
+\section*{Manufacturing Specifications}
+
+\subsection*{PCB Order Parameters}
+\begin{itemize}
+    \item[\checkbox] \textbf{Dimensions}: Verify X/Y dimensions (100mm × 100mm for cheap JLCPCB price?)
+    \item[\checkbox] \textbf{Layer Count}: 4-layer specified
+    \item[\checkbox] \textbf{Copper Weight}: 1oz (standard) or 2oz (power boards)
+    \item[\checkbox] \textbf{Surface Finish}: HASL (cheap) or ENIG (better for fine-pitch, more expensive)
+    \item[\checkbox] \textbf{Solder Mask Color}: Green (standard/cheapest)
+    \item[\checkbox] \textbf{Silkscreen Color}: White (standard)
+    \item[\checkbox] \textbf{Controlled Impedance}: Specify if needed (USB3, MIPI) + provide stack-up
+    \item[\checkbox] \textbf{Panelization}: If ordering multiple small boards, panel them (but not necessary for prototypes)
+\end{itemize}
+
+\subsection*{Gerber Files}
+\begin{itemize}
+    \item[\checkbox] \textbf{Generated \& Checked}: Use Gerber viewer to verify (KiCAD built-in or online viewer)
+    \item[\checkbox] \textbf{All Layers Included}: Copper, soldermask, silkscreen, drill files, board outline
+    \item[\checkbox] \textbf{Drill File Format}: Excellon (most common)
+\end{itemize}
+
+% \section*{ERC-Specific Reminders}
+% 
+% \subsection*{Rover Environment Considerations}
+% \begin{itemize}
+%     \item[\checkbox] \textbf{Vibration}: Use locking connectors, strain relief, conformal coating on critical boards
+%     \item[\checkbox] \textbf{Dust/Sand}: Seal enclosures (IP rating?), consider conformal coating
+%     \item[\checkbox] \textbf{Temperature Range}: -10°C to +50°C expected (check component ratings)
+%     \item[\checkbox] \textbf{Outdoor Use}: UV-resistant enclosures, weatherproofing for external connectors
+% \end{itemize}
+
+% \subsection*{Mission-Critical Boards}
+% \begin{itemize}
+%     \item[\checkbox] \textbf{Redundancy}: If board fails, can rover still operate? (Add backup systems)
+%     \item[\checkbox] \textbf{Repairability}: Use hand-solderable components (0603 minimum, no BGA)
+%     \item[\checkbox] \textbf{Spare Boards}: Order 5-10 per design (allows for mistakes, testing, spares)
+% \end{itemize}
+
+% \subsection*{Integration}
+% \begin{itemize}
+%     \item[\checkbox] \textbf{Connector Locations}: Match mechanical CAD (no interference with chassis/arms)
+%     \item[\checkbox] \textbf{Cable Routing}: Leave space for cables, cable chains, strain relief
+%     \item[\checkbox] \textbf{Mounting Height}: Verify PCB + components fit within enclosure height
+% \end{itemize}
+
+\section*{Post-Manufacturing Testing}
+\begin{itemize}
+    \item[\checkbox] \textbf{Visual Inspection}: Check for shorts, missing components, solder bridges
+    \item[\checkbox] \textbf{Power-On Test}: Apply power, measure voltages at test points (NO SMOKE)
+    \item[\checkbox] \textbf{Continuity Check}: Verify critical nets with multimeter (power, ground, signals)
+    \item[\checkbox] \textbf{Functional Test}: Load firmware, verify communication, test peripherals
+    \item[\checkbox] \textbf{Document Issues}: Log bugs for Rev B (assume Rev A will have issues)
+\end{itemize}
+
+\vspace{1em}
+\noindent\textbf{Philosophy: Measure Twice, Order Once}\\
+PCB revisions take 2-3 weeks. Catch errors before ordering, not after.
+
+\vspace{2em}
+\noindent Reviewer: \underline{\hspace{5cm}} \hspace{2cm} Date: \underline{\hspace{3cm}}
+
+\end{document}

@@ -108,14 +108,6 @@
         [
           "silk_edge_clearance|171324999|124500000|80812764-2ba2-408e-908f-70d25dded632|084b75cc-7382-4169-aea7-287328ea6d86",
           ""
-        ],
-        [
-          "silk_overlap|152272499|54076142|46c7416c-c8cd-4fde-879b-5278b9a5d881|dbd468d5-b999-45ba-a993-b8476afee4aa",
-          ""
-        ],
-        [
-          "silk_overlap|153032497|53768860|afd30682-0853-4bc8-a1f5-b0e0ac297c6c|dbd468d5-b999-45ba-a993-b8476afee4aa",
-          ""
         ]
       ],
       "meta": {
@@ -1277,7 +1269,7 @@
         "uuid": "246c5cb8-552c-44f7-9135-6f0d8e8e0f01"
       }
     ],
-    "used_designators": "R1-2,R20-21,R74-75,L1,#PWR7,#PWR9,#PWR12,#PWR81,#PWR513,#PWR829-830,D5,C2,C6,C39,C44,C63,C79,MES1,Q1-2,TP10,TP91",
+    "used_designators": "R1-2,R20-21,R74-75,L1,#PWR7,#PWR9,#PWR12,#PWR81,#PWR513,#PWR829-830,D5,D19,C2,C6,C39,C44,C63,C79,MES1,Q1-2,TP10,TP91",
     "variants": []
   },
   "sheets": [
